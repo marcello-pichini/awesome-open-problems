@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="bar">
+<header class="bar"><div class="bar-inner">
   <div class="brand"><span class="logo">∞</span> Big Problems</div>
   <nav class="tabs" role="tablist">
     <button data-tab="overview">Overview</button>
@@ -36,7 +36,7 @@
     <span id="stamp" class="stamp"></span>
     <button id="theme-toggle" class="ghost" aria-label="Toggle theme"><span class="theme-toggle-label">Dark mode</span></button>
   </div>
-</header>
+</div></header>
 
 <main>
 <!-- OVERVIEW -->
@@ -147,8 +147,9 @@
 </section>
 
 <!-- ABOUT -->
-<section class="panel-tab narrow" id="p-about" data-panel="about">
+<section class="panel-tab" id="p-about" data-panel="about">
   <h1>About this catalog</h1>
+  <div class="cols2">
   <div class="card">
     <h2>How entries are chosen</h2>
     <p>We include named open problems and conjectures that a field treats as important, problems resolved
@@ -195,9 +196,11 @@
     <p>Click ☆ beside an entry to bookmark it. Bookmarks are kept in your browser's local storage, which is tied to the
       exact address you opened: a different address or browser starts with none. Use Export and Import on the Bookmarks tab to carry them across. Rebuilding the data never removes them.</p>
   </div>
+  </div>
 </section>
 </main>
 
+<div id="scrim" class="scrim" hidden></div>
 <aside id="drawer" class="drawer" hidden>
   <button id="drawer-close" class="ghost close" aria-label="Close">✕</button>
   <div id="drawer-body"></div>

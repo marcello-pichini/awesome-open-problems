@@ -40,9 +40,10 @@
   const fmtMoney = (p, v) => `${p.currency && p.currency !== 'USD' ? p.currency + ' ' : '$'}${Number(v).toLocaleString('en')}`;
   const fmtPaid = p => p.amount_paid == null ? '' : (p.amount_paid === 0 ? ' (none paid)' : ` (paid ${fmtMoney(p, p.amount_paid)})`);
   const fmtAmt = p => p.amount == null ? (p.amount_paid ? `Paid ${fmtMoney(p, p.amount_paid)}` : '') : fmtMoney(p, p.amount) + fmtPaid(p);
-  const statusPill = s => `<span class="pill" data-tip="${esc(STATUS_TIP[s])}"><span class="sw" style="background:var(--s-${s})"></span>${esc(STATUS_LABEL[s] || s)}</span>`;
+  const statusPill = s => `<span class="pill" data-tip="${esc(STATUS_TIP[s])}"><span class="mark s-${s}"></span>${esc(STATUS_LABEL[s] || s)}</span>`;
   const latestEvent = e => (e.events || []).reduce((m, ev) => (!m || ev.date > m.date ? ev : m), null);
   const dom = d => DOMAIN[d] || d;
+  const cap = s => s ? String(s)[0].toUpperCase() + String(s).slice(1) : '';
   // Same thresholds as scripts/refresh.py: claims move fastest, so they go stale sooner.
   const staleLimit = e => ['claimed', 'under_review'].includes(e.status) ? 30 : 90;
   const ageDays = e => Math.max(0, Math.floor((Date.now() - Date.parse(e.last_verified)) / 864e5));
@@ -50,7 +51,7 @@
     const a = ageDays(e), stale = a > staleLimit(e);
     return `<span class="verified${stale ? ' stale' : ''}" data-tip="Last verified ${esc(e.last_verified)}. ${stale
       ? `Past the ${staleLimit(e)}-day re-check interval for this status, so the status may have moved.`
-      : `Entries with this status are re-checked every ${staleLimit(e)} days.`}">${stale ? '⚠ ' : ''}verified ${
+      : `Entries with this status are re-checked every ${staleLimit(e)} days.`}">${stale ? '⚠ ' : ''}Verified ${
       a === 0 ? 'today' : a === 1 ? 'yesterday' : `${a} days ago`}</span>`;
   };
   const issueUrl = (tpl, e) => !DATA?.repo ? '#' : `${DATA.repo}/issues/new?template=${tpl}` +
@@ -140,7 +141,7 @@
       <h2>${star(e.id)} ${esc(e.title)}</h2>
       ${e.aliases?.length ? `<div class="hint">Also: ${e.aliases.map(esc).join(' · ')}</div>` : ''}
       <div class="meta">${statusPill(e.status)}<span>${esc(dom(e.domain))}${e.subdomain ? ' · ' + esc(e.subdomain) : ''}</span>
-        <span data-tip="${esc(KIND[e.kind])}" class="dotted">${esc(e.kind)}</span>
+        <span data-tip="${esc(KIND[e.kind])}" class="dotted">${esc(cap(e.kind))}</span>
         ${e.posed_by || e.year_posed ? `<span>Posed ${esc(e.posed_by || '')}${e.year_posed ? ' (' + e.year_posed + ')' : ''}</span>` : ''}
         ${e.ai_involvement && e.ai_involvement !== 'none' ? `<span class="ai">${AI_LABEL[e.ai_involvement]}</span>` : ''}
         ${verifiedPill(e)}</div>
@@ -153,7 +154,7 @@
           ${p.url ? `<div><a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">Prize rules</a></div>` : ''}</div>` : ''}
       ${evs.length ? `<h3>Events</h3><ul class="timeline">${evs.map(ev => `<li><span class="date">${esc(ev.date)}</span>
           <span class="kind ${esc(ev.kind)}">${esc(ev.kind)}${ev.ai_involved ? ' · AI' : ''}</span>
-          <span>${ev.who ? `<b>${esc(ev.who)}</b>: ` : ''}${esc(ev.note)}
+          <span class="body">${ev.who ? `<b>${esc(ev.who)}</b>: ` : ''}${esc(ev.note)}
           ${ev.url ? ` <a href="${esc(safeUrl(ev.url))}" target="_blank" rel="noopener">source</a>` : ''}</span></li>`).join('')}</ul>` : ''}
       ${e.confidence ? `<h3>Confidence</h3><div class="conf">${esc(e.confidence)}</div>` : ''}
       <h3>Links</h3><ul>${e.links.map(l => `<li><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join('')}</ul>
@@ -165,10 +166,10 @@
       <h3>Record</h3><div class="hint">Last verified ${esc(e.last_verified)} · id <code>${esc(e.id)}</code>${DATA.repo ? `
         · <a href="${esc(issueUrl('correction.yml', e))}" target="_blank" rel="noopener">Report a correction</a>
         · <a href="${esc(`${DATA.repo}/blob/main/data/problems/${e._file}`)}" target="_blank" rel="noopener">source file</a>` : ''}</div>`;
-    $('#drawer').hidden = false; $('#drawer').scrollTop = 0;
+    $('#drawer').hidden = false; $('#scrim').hidden = false; $('#drawer').scrollTop = 0;
   }
   function closeDrawer(push = true) {
-    $('#drawer').hidden = true;
+    $('#drawer').hidden = true; $('#scrim').hidden = true;
     if (push && location.hash.includes(':')) location.hash = location.hash.split(':')[0];
   }
   $('#drawer-close').addEventListener('click', () => closeDrawer());
@@ -231,7 +232,7 @@
       return out;
     }
     function renderHead() {
-      el.innerHTML = `<thead><tr>${cols.map(c => `<th data-col="${c.key}"${c.tip ? ` data-tip="${esc(c.tip)}"` : ''}>${esc(c.label)}${
+      el.innerHTML = `<thead><tr>${cols.map(c => `<th data-col="${c.key}"${c.cls === 'num' ? ' class="num"' : ''}${c.tip ? ` data-tip="${esc(c.tip)}"` : ''}>${esc(c.label)}${
         state.sort.key === c.key ? `<span class="arrow">${state.sort.dir === 'asc' ? '▲' : '▼'}</span>` : ''}</th>`).join('')}</tr>
         <tr class="frow">${cols.map(c => `<td>${filterControl(c)}</td>`).join('')}</tr></thead><tbody></tbody>`;
       el.querySelectorAll('th[data-col]').forEach(th => th.addEventListener('click', () => {
@@ -278,7 +279,8 @@
     render: e => `<b>${esc(e.title)}</b><span class="sub">${esc(e.subdomain || '')}</span>`, cls: 'title' };
   const colDomain = { key: 'domain', label: 'Field', tip: 'Top-level field. Cross-field entries sit in the field where they are usually posed.',
     fmt: dom, render: e => esc(dom(e.domain)) };
-  const colKind = { key: 'kind', label: 'Kind', tip: 'problem · conjecture · prize · challenge · benchmark (see About).' };
+  const colKind = { key: 'kind', label: 'Kind', tip: 'Problem · conjecture · prize · challenge · benchmark (see About).',
+    fmt: cap, render: e => esc(cap(e.kind)) };
   const colStatus = { key: 'status', label: 'Status', tip: 'Current status as of the last verification date. Hover a status for its meaning.',
     fmt: s => STATUS_LABEL[s] || s, render: e => statusPill(e.status),
     get: e => STATUS.findIndex(s => s[0] === e.status), setValues: e => [e.status] };
@@ -291,7 +293,7 @@
   ];
   const colPrize = { key: 'prize', label: 'Prize (≈USD)', tip: 'Headline prize value converted to approximate US dollars. Struck-through = no longer active.',
     get: prizeUSD, firstDir: 'desc', cls: 'num', filter: { tiers: prizeTiers },
-    render: e => e.prize ? (prizeUSD(e) != null ? (e.prize.active ? fmtUSD(prizeUSD(e)) : `<s>${fmtUSD(prizeUSD(e))}</s>`) : (e.prize.active ? 'yes' : '<s>yes</s>')) : '' };
+    render: e => e.prize ? (prizeUSD(e) != null ? (e.prize.active ? fmtUSD(prizeUSD(e)) : `<s>${fmtUSD(prizeUSD(e))}</s>`) : (e.prize.active ? 'Yes' : '<s>Yes</s>')) : '' };
   const colAI = { key: 'ai_involvement', label: 'AI', tip: 'Whether AI systems materially contributed to a claim or result recorded in the events.',
     get: e => e.ai_involvement || 'none', fmt: v => AI_LABEL[v] === '—' ? 'none' : AI_LABEL[v],
     render: e => e.ai_involvement && e.ai_involvement !== 'none' ? `<span class="ai">${AI_LABEL[e.ai_involvement]}</span>` : '' };
@@ -317,7 +319,7 @@
     const recent = E.filter(e => latestDate(e) >= '2026');
     const aiN = E.filter(e => e.ai_involvement && e.ai_involvement !== 'none').length;
     $('#ov-stats').innerHTML = [
-      [E.length, 'entries'], [new Set(E.map(e => e.domain)).size, 'fields'],
+      [E.length, 'entries'],
       [E.filter(e => e.status === 'open').length, 'open'], [claimed.length, 'claimed / under review'],
       [active.length, 'active prizes'], [fmtUSD(pot), 'active prize money'], [DATA.catalogs.length, 'linked catalogs'],
     ].map(([v, l]) => `<div class="stat"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
@@ -336,9 +338,9 @@
     const used = STATUS.filter(([s]) => E.some(e => e.status === s));
     $('#ov-legend').innerHTML = used.map(([s, l]) => `<span><span class="sw" style="background:var(--s-${s})"></span>${l}</span>`).join('');
     $('#ov-domain-chart').innerHTML = doms.map(x => `<span class="lab" data-dom="${x.d}">${esc(dom(x.d))}</span>
-      <span class="track" style="width:${(100 * x.n / maxN).toFixed(1)}%">${used.filter(([s]) => x.counts[s]).map(([s, l]) =>
+      <span class="barcell"><span class="track" style="--w:${(x.n / maxN).toFixed(3)}">${used.filter(([s]) => x.counts[s]).map(([s, l]) =>
         `<span class="seg" style="flex:${x.counts[s]};background:var(--s-${s})" data-tip="${esc(dom(x.d))} · ${l}: ${x.counts[s]}"></span>`).join('')}</span>
-      <span class="num">${x.n}</span>`).join('');
+      <span class="num">${x.n}</span></span>`).join('');
     const top = doms[0];
     if (top) $('#ov-dom-read').textContent = `${dom(top.d)} has the most entries (${top.n}); ${top.counts.open} of them are open and ${top.counts.claimed + top.counts.under_review} carry an unaccepted claim. Click a field name to open it in the catalog.`;
 
@@ -346,9 +348,9 @@
       n: active.filter(e => e.domain === d).length })).filter(x => x.v > 0).sort((a, b) => b.v - a.v);
     const maxV = Math.max(...pd.map(x => x.v), 1);
     $('#ov-prize-chart').innerHTML = pd.map(x => `<span class="lab" data-dom="${x.d}">${esc(dom(x.d))}</span>
-      <span class="track" style="width:${Math.max(1, 100 * x.v / maxV).toFixed(1)}%"><span class="seg" style="flex:1;background:var(--bar)"
+      <span class="barcell"><span class="track" style="--w:${(x.v / maxV).toFixed(3)}"><span class="seg bar" style="flex:1"
         data-tip="${esc(dom(x.d))}: ${fmtUSD(x.v)} across ${x.n} active prize${x.n > 1 ? 's' : ''}"></span></span>
-      <span class="num">${fmtUSD(x.v)}</span>`).join('') || '<span class="hint">No active prizes yet.</span>';
+      <span class="num">${fmtUSD(x.v)}</span></span>`).join('') || '<span class="hint">No active prizes yet.</span>';
     document.querySelectorAll('#p-overview .lab[data-dom]').forEach(l => l.addEventListener('click', () => {
       pendingDomain = l.dataset.dom; problemsTable?.setFilter('domain', pendingDomain); location.hash = 'problems';
     }));
@@ -359,6 +361,10 @@
 
   // ---------- claims per month by AI involvement (stacked columns, inline SVG) ----------
   const AI_SERIES = [['none', 'No AI'], ['assisted', 'AI-assisted'], ['primary', 'AI-led']];   // bottom to top
+  let aiChartW = 0, aiTimer = null;
+  window.addEventListener('resize', () => { clearTimeout(aiTimer); aiTimer = setTimeout(() => {
+    const w = $('#ov-ai-chart').clientWidth; if (DATA && w && Math.round(w) !== aiChartW) drawAiChart();
+  }, 150); });
   function drawAiChart() {
     const START = '2024-01', MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     const evs = DATA.entries.flatMap(e => (e.events || [])
@@ -374,9 +380,12 @@
     rows.forEach(r => { r.n = r.none + r.assisted + r.primary; });
     const label = m => `${MON[+m.slice(5) - 1]} ${m.slice(0, 4)}`;
 
-    const W = 920, H = 250, L = 34, R = 10, T = 18, B = 34, pw = W - L - R, ph = H - T - B;
+    const W = Math.max(280, Math.round($('#ov-ai-chart').clientWidth)), H = W < 500 ? 200 : 260;
+    aiChartW = W;
+    const L = 30, R = 4, T = 18, B = 34, pw = W - L - R, ph = H - T - B;
     const max = Math.max(...rows.map(r => r.n)), step = max <= 10 ? 2 : max <= 25 ? 5 : 10, top = Math.ceil(max / step) * step;
-    const band = pw / rows.length, bw = Math.min(24, band - 4), y = v => T + ph - ph * v / top;
+    const band = pw / rows.length, bw = Math.max(3, Math.min(24, band - (band < 12 ? 2 : 4))), y = v => T + ph - ph * v / top;
+    const every = band >= 22 ? 3 : band >= 11 ? 6 : 12;       // month labels thin out as the columns narrow
     let g = '';
     for (let v = 0; v <= top; v += step) g += `<line class="grid${v ? '' : ' base'}" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/>
       <text class="ax" x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
@@ -384,7 +393,7 @@
     rows.forEach((r, i) => {
       const cx = L + band * i + band / 2, x = cx - bw / 2;
       if (r.m.endsWith('-01')) g += `<text class="ax yr" x="${cx}" y="${H - 6}" text-anchor="middle">${r.m.slice(0, 4)}</text>`;
-      if (+r.m.slice(5) % 3 === 1) g += `<text class="ax" x="${cx}" y="${H - 20}" text-anchor="middle">${MON[+r.m.slice(5) - 1]}</text>`;
+      if ((+r.m.slice(5) - 1) % every === 0) g += `<text class="ax" x="${cx}" y="${H - 20}" text-anchor="middle">${MON[+r.m.slice(5) - 1]}</text>`;
       let acc = 0; const present = AI_SERIES.filter(([k]) => r[k]);
       present.forEach(([k], j) => {
         const y0 = y(acc), y1 = y(acc + r[k]); acc += r[k];
@@ -397,7 +406,7 @@
       g += `<rect class="hit" x="${L + band * i}" y="${T}" width="${band}" height="${ph}" data-tip="${esc(
         `${label(r.m)}: ${r.n} claim${r.n === 1 ? '' : 's'}` + (r.n ? ' (' + AI_SERIES.filter(([k]) => r[k]).reverse().map(([k, l]) => `${l} ${r[k]}`).join(', ') + ')' : ''))}"/>`;
     });
-    $('#ov-ai-chart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Stacked columns: recorded claims per month since January 2024 by AI involvement. The table below holds the same numbers.">${g}</svg>`;
+    $('#ov-ai-chart').innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Stacked columns: recorded claims per month since January 2024 by AI involvement. The table below holds the same numbers.">${g}</svg>`;
     $('#ov-ai-legend').innerHTML = [...AI_SERIES].reverse().map(([k, l]) => `<span><span class="sw ai-${k}"></span>${l}</span>`).join('');
     const tot = k => rows.reduce((s, r) => s + r[k], 0), all = tot('none') + tot('assisted') + tot('primary');
     const aiAll = tot('assisted') + tot('primary'), firstAi = rows.find(r => r.assisted + r.primary);
@@ -424,10 +433,12 @@
       ${big ? `The largest open one is <a href="#" data-open="${esc(big.id)}">${esc(big.title)}</a> at about ${fmtUSD(prizeUSD(big))}.` : ''}`;
     const cols = [colStar, colTitle, colDomain,
       { key: 'sponsor', label: 'Sponsor', get: e => e.prize.sponsor || '', filter: 'contains', tip: 'Who pays.' },
-      { key: 'amount', label: 'Amount', tip: 'Advertised amount in its own currency, with the amount paid out where it differs and is known.', get: e => e.prize.amount, firstDir: 'desc', cls: 'num', filter: false,
-        render: e => esc(fmtAmt(e.prize)) },
-      colPrize,
-      { key: 'active', label: 'Active', tip: 'Whether the prize can still be won.', get: e => e.prize.active ? 'yes' : 'no' },
+      { key: 'prize', label: 'Amount', tip: 'Advertised amount in its own currency, with the amount paid out where it differs and is known. Sorted by approximate US dollar value; muted = no longer active.',
+        get: prizeUSD, firstDir: 'desc', cls: 'num', filter: false,
+        render: e => `<span class="${e.prize.active ? '' : 'off'}">${esc(fmtAmt(e.prize)) || '—'}</span>` +
+          (e.prize.currency && e.prize.currency !== 'USD' && prizeUSD(e) != null ? `<span class="sub">≈ ${fmtUSD(prizeUSD(e))}</span>` : '') },
+      { key: 'active', label: 'Active', tip: 'Whether the prize can still be won.', get: e => e.prize.active ? 'yes' : 'no', fmt: cap,
+        render: e => e.prize.active ? 'Yes' : 'No' },
       { key: 'deadline', label: 'Deadline', tip: 'Last date to claim or submit, where one exists.', get: e => e.prize.deadline || '', cls: 'num', filter: false },
       colStatus];
     makeTable($('#pz-table'), cols, P, { metaEl: $('#pz-meta'), clearBtn: $('#pz-clear'), onRow: openEntry, noun: 'prizes',
@@ -438,8 +449,8 @@
     return DATA.entries.flatMap(e => (e.events || []).filter(ev => ev.kind !== 'posed').map(ev => ({ ...ev, e })))
       .sort((a, b) => b.date.localeCompare(a.date));
   }
-  const eventLi = ev => `<li><span class="date">${esc(ev.date)}</span><span class="kind ${esc(ev.kind)}">${esc(ev.kind)}${ev.ai_involved ? ' · AI' : ''}</span>
-    <span>${star(ev.e.id)} <span class="t" data-open="${esc(ev.e.id)}">${esc(ev.e.title)}</span> ${statusPill(ev.e.status)}<br>
+  const eventLi = ev => `<li class="ev"><span class="date">${esc(ev.date)}</span><span class="kind ${esc(ev.kind)}">${esc(ev.kind)}${ev.ai_involved ? ' · AI' : ''}</span>
+    ${star(ev.e.id)}<span class="body"><span class="t" data-open="${esc(ev.e.id)}">${esc(ev.e.title)}</span>${statusPill(ev.e.status)}<br>
     ${ev.who ? `<span class="who">${esc(ev.who)}:</span> ` : ''}${esc(ev.note)}
     ${ev.url ? ` <a href="${esc(safeUrl(ev.url))}" target="_blank" rel="noopener">source</a>` : ''}</span></li>`;
 
@@ -450,7 +461,7 @@
     $('#ac-filters').innerHTML = `
       <label>Since <select id="ac-since"><option value="2026">2026</option><option value="2025" selected>2025</option>
         <option value="2020">2020</option><option value="">all time</option></select></label>
-      <label>Kind <select id="ac-kind"><option value="">all</option>${kinds.map(k => `<option>${k}</option>`).join('')}</select></label>
+      <label>Kind <select id="ac-kind"><option value="">all</option>${kinds.map(k => `<option value="${k}">${cap(k)}</option>`).join('')}</select></label>
       <label>Field <select id="ac-dom"><option value="">all</option>${doms.map(d => `<option value="${d}">${esc(dom(d))}</option>`).join('')}</select></label>
       <label><input type="checkbox" id="ac-ai"> AI involved only</label>
       <span class="hint" id="ac-meta"></span>`;
@@ -468,11 +479,11 @@
       { key: 'name', label: 'Catalog', filter: 'contains', search: c => `${c.name} ${c.scope} ${c.notes || ''}`,
         render: c => `<b><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}</a></b><span class="sub">${esc(c.scope)}</span>`, cls: 'title',
         tip: 'Name and scope of the external catalog.' },
-      { key: 'kind', label: 'Type', tip: 'problems · prizes · formal (machine-checkable statements) · dataset · list' },
+      { key: 'kind', label: 'Type', tip: 'Problems · prizes · formal (machine-checkable statements) · dataset · list', fmt: cap, render: c => esc(cap(c.kind)) },
       { key: 'fields', label: 'Fields', get: c => (c.fields || []).join(', '), setValues: c => c.fields || [], fmt: dom,
         render: c => (c.fields || []).map(f => `<span class="tag">${esc(dom(f))}</span>`).join(''), tip: 'Fields it covers.' },
       { key: 'size', label: 'Size', get: c => c.size || '', filter: false, tip: 'Approximate number of items, as reported by the catalog itself.' },
-      { key: 'machine_readable', label: 'Machine-readable', get: c => c.machine_readable || 'no', tip: 'Whether the catalog offers a download, API or structured file we could import later.' },
+      { key: 'machine_readable', label: 'Machine-readable', get: c => c.machine_readable || 'no', fmt: cap, render: c => esc(cap(c.machine_readable || 'no')), tip: 'Whether the catalog offers a download, API or structured file we could import later.' },
       { key: 'maintainer', label: 'Maintainer', get: c => c.maintainer || '', filter: 'contains' },
       { key: 'notes', label: 'Notes', get: c => c.notes || '', filter: false },
     ];
@@ -482,7 +493,7 @@
 
   inits.about = () => {
     $('#ab-status').innerHTML = STATUS.map(([s, l, t]) => `<dt>${statusPill(s)}</dt><dd>${esc(t)}</dd>`).join('');
-    $('#ab-kind').innerHTML = Object.entries(KIND).map(([k, t]) => `<dt>${k}</dt><dd>${esc(t)}</dd>`).join('');
+    $('#ab-kind').innerHTML = Object.entries(KIND).map(([k, t]) => `<dt>${cap(k)}</dt><dd>${esc(t)}</dd>`).join('');
     if (DATA.repo) { $('#ab-correct').href = issueUrl('correction.yml'); $('#ab-suggest').href = issueUrl('new-entry.yml'); $('#ab-repo').href = DATA.repo; }
   };
 
@@ -496,7 +507,7 @@
     $('#bm-list').innerHTML = rows.length ? rows.map(e => {
       const ev = latestEvent(e);
       return `<li class="bm-item">${star(e.id)}
-        <div><span class="t" data-open="${esc(e.id)}">${esc(e.title)}</span> ${statusPill(e.status)}
+        <div><span class="t" data-open="${esc(e.id)}">${esc(e.title)}</span>${statusPill(e.status)}
           <div class="hint">${esc(dom(e.domain))}${e.prize ? ` · prize ${e.prize.active ? '' : '(closed) '}${esc(fmtAmt(e.prize) || 'yes')}` : ''}
           ${BM.get(e.id) ? ` · bookmarked ${esc(BM.get(e.id))}` : ''}</div>
           ${ev ? `<div class="bm-ev"><span class="date">${esc(ev.date)}</span> <span class="kind ${esc(ev.kind)}">${esc(ev.kind)}</span>
