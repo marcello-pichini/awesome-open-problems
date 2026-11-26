@@ -1,0 +1,3570 @@
+- id: abc-conjecture
+  title: abc conjecture
+  domain: mathematics
+  subdomain: Diophantine geometry
+  kind: conjecture
+  status: claimed
+  posed_by: Joseph Oesterlé, David Masser
+  year_posed: 1985
+  summary: 'For coprime a + b = c, the radical of abc is rarely much smaller than c: for each epsilon only finitely
+    many triples have c > rad(abc)^(1+epsilon). Shinichi Mochizuki posted a claimed proof via inter-universal Teichmüller
+    (IUT) theory in 2012 and published it in 2021 in the journal of his own institute. Peter Scholze and Jakob Stix
+    reported a gap in 2018 and the papers have not been widely accepted; the LANA project, which is studying the
+    argument with a view to Lean formalization, gave no verdict in its July 2026 interim report. Nobuo Kawakami
+    offers 1 million USD for a peer-reviewed paper showing a serious flaw in the proof.'
+  why_it_matters: It would imply a long list of Diophantine results, including an effective form of Fermat's Last
+    Theorem for large exponents.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Nobuo Kawakami (DWANGO founder)
+    active: true
+    deadline: null
+    conditions: Awarded for a peer-reviewed paper showing a serious flaw in Mochizuki's IUT proof; Kawakami decides
+      the winner. He separately funds 20,000-100,000 USD a year for ten years for papers advancing IUT.
+    url: https://www.scientificamerican.com/article/1-million-will-go-to-the-mathematician-who-busts-the-abc-conjecture-theory/
+  events:
+  - date: 2012-08
+    kind: claim
+    who: Shinichi Mochizuki
+    url: https://en.wikipedia.org/wiki/Abc_conjecture
+    note: Four IUT papers posted claiming a proof of the abc conjecture.
+  - date: '2018'
+    kind: update
+    who: Peter Scholze, Jakob Stix
+    url: https://en.wikipedia.org/wiki/Abc_conjecture
+    note: After discussions with Mochizuki in Kyoto in March 2018, their report "Why abc is still a conjecture"
+      describes a gap at Corollary 3.12 of the third IUT paper. Mochizuki rejects the objection.
+  - date: 2021-03
+    kind: update
+    who: Shinichi Mochizuki
+    url: https://doi.org/10.4171/PRIMS/57-1-4
+    note: The IUT papers appear in Publications of the Research Institute for Mathematical Sciences. Mochizuki is
+      the journal's chief editor and recused himself from the review.
+  - date: 2023-07
+    kind: launched
+    who: Nobuo Kawakami
+    url: https://www.scientificamerican.com/article/1-million-will-go-to-the-mathematician-who-busts-the-abc-conjecture-theory/
+    note: Scientific American reports (2023-07-28) a 1 million USD prize for a peer-reviewed paper exposing a flaw;
+      annual IUT research awards of 20,000 to 100,000 USD were announced in June 2023.
+  - date: '2025-04-29'
+    kind: update
+    who: Kirti Joshi
+    url: https://arxiv.org/abs/2505.10568
+    note: Eight-page "Final Report on the Mochizuki-Scholze-Stix Controversy" giving his own mathematical findings
+      on the dispute.
+  - date: '2026-07-16'
+    kind: update
+    who: LANA Project
+    url: https://ncatlab.org/nlab/files/LANAProject-Report-July2026.pdf
+    note: 'Interim report: the project has not yet reconstructed a proof of the compatibility needed between Theorem
+      3.11 and Corollary 3.12 of IUT III and offers no final verdict on the validity of IUT.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Abc_conjecture
+  - label: Scientific American on the Kawakami prize (2023)
+    url: https://www.scientificamerican.com/article/1-million-will-go-to-the-mathematician-who-busts-the-abc-conjecture-theory/
+  - label: Joshi, Final report on the Mochizuki-Scholze-Stix controversy
+    url: https://arxiv.org/abs/2505.10568
+  - label: LANA Project interim report on IUT theory (July 2026)
+    url: https://ncatlab.org/nlab/files/LANAProject-Report-July2026.pdf
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - diophantine
+  - iut
+  - controversy
+  - cash-prize
+  confidence: 'Wikipedia article, the Scientific American prize report, Joshi''s arXiv listing and the LANA interim
+    report (last updated 2026-07-16) read 2026-11-26, plus one web search. Status stays "claimed": the proof is
+    published but disputed, and no source reports a settlement or an award of the Kawakami prize. The date of the
+    1 million USD offer is taken from the 2023-07-28 report; the exact announcement day was not found.'
+  last_verified: '2026-11-26'
+- id: anderson-model-extended-states
+  title: Extended states in the Anderson model (Simon problem)
+  domain: mathematics
+  subdomain: mathematical physics / spectral theory
+  kind: problem
+  status: claimed
+  posed_by: Barry Simon
+  year_posed: 1984
+  summary: Prove that the Anderson model of a disordered lattice has absolutely continuous spectrum at weak disorder
+    in dimension 3 or more, and pure point spectrum in dimension 2. The question appears on both of Barry Simon's
+    lists. OpenAI's October 2026 release includes two manuscripts claiming both statements for uniform site potentials.
+    The accompanying Lean file proves only a supporting statement that identifies the spectrum as a set, not the
+    claimed spectral types.
+  why_it_matters: It is the mathematical form of the metal-insulator transition in disordered materials.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 261: two manuscripts dated 2026-09-23 claim pure-point spectrum in 2D at every positive disorder
+      and purely absolutely continuous spectrum on an energy interval at weak disorder for d >= 3. The repository''s
+      Lean scope note says the formal statement does not assert the pure-point spectral type.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Simon problems
+    url: https://en.wikipedia.org/wiki/Simon_problems
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  in_catalogs:
+  - simon-problems
+  - wikipedia-unsolved-physics
+  tags:
+  - simon
+  - random-schrodinger
+  - ai-proof
+  confidence: OpenAI repository catalogue and Lean scope note for family 261 read 2026-11-26. One web search found
+    no outside assessment of the proof. The Simon problems Wikipedia page (edited 2026-11-09) does not mark the
+    problem solved.
+  last_verified: '2026-11-26'
+- id: beal-conjecture
+  title: Beal conjecture
+  domain: mathematics
+  subdomain: Diophantine equations
+  kind: conjecture
+  status: open
+  posed_by: Andrew Beal
+  year_posed: 1993
+  summary: If A^x + B^y = C^z with positive integers and x, y, z all greater than 2, must A, B and C share a prime
+    factor? It generalizes Fermat's Last Theorem. The American Mathematical Society holds a 1 million USD prize
+    for a proof or counterexample.
+  why_it_matters: It sits at the boundary of what modular methods from the proof of Fermat's Last Theorem can reach.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Andrew Beal (held by the American Mathematical Society)
+    active: true
+    deadline: null
+    conditions: Proof or counterexample published in a refereed, respected journal, as recommended by the AMS Beal
+      Prize Committee.
+    url: https://ams.org/beal-prize
+  events:
+  - date: '1997'
+    kind: launched
+    who: Andrew Beal
+    url: https://ams.org/beal-prize
+    note: Prize first offered at 5,000 USD.
+  - date: 2013-06
+    kind: update
+    who: Andrew Beal
+    url: https://ams.org/beal-prize
+    note: Prize raised to 1 million USD.
+  ai_involvement: none
+  links:
+  - label: AMS Beal Prize
+    url: https://ams.org/beal-prize
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Beal_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - diophantine
+  - cash-prize
+  confidence: AMS prize page fetched 2026-11-26 (it redirects to the AMS prizes site and loads). One search found
+    only unrefereed 2025-26 proof claims and no report of an award. The 1997 and 2013 prize dates come from Wikipedia.
+  last_verified: '2026-11-26'
+- id: birch-swinnerton-dyer-conjecture
+  title: Birch and Swinnerton-Dyer conjecture
+  aliases:
+  - BSD conjecture
+  domain: mathematics
+  subdomain: arithmetic geometry
+  kind: conjecture
+  status: open
+  posed_by: Bryan Birch, Peter Swinnerton-Dyer
+  year_posed: 1965
+  summary: The rank of the group of rational points on an elliptic curve should equal the order of vanishing of
+    its L-function at s = 1, with a precise formula for the leading coefficient. OpenAI's October 2026 release claims
+    the full formula for curves with Selmer corank 0 or 1 at some prime, and full BSD for a density-one set of quadratic
+    twists. The general conjecture is open.
+  why_it_matters: It would give an analytic route to deciding when cubic equations have infinitely many rational
+    solutions.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Clay Mathematics Institute
+    active: true
+    deadline: null
+    conditions: Published in a qualifying journal, two years of acceptance, then CMI review.
+    url: https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: Family 002 claims the full BSD leading-term formula for curves over Q whose q-power Selmer group has corank
+      0 or 1 at some prime, and family 006 claims Goldfeld's conjecture for quadratic twists. Partial results, not
+      independently verified.
+  ai_involvement: assisted
+  links:
+  - label: Clay problem page
+    url: https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture
+  - label: openai/math manuscript map
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  in_catalogs:
+  - clay-millennium
+  - wikipedia-unsolved-math
+  tags:
+  - millennium
+  - elliptic-curves
+  - l-functions
+  confidence: openai/math README, CONTENTS.md (families 002 and 006) and history.md read 2026-11-26; history.md
+    records a citation fix to the BSD paper on 2026-10-07, not a withdrawal. One search found no independent confirmation
+    of the partial claims. General conjecture open.
+  last_verified: '2026-11-26'
+- id: brocard-problem
+  title: Brocard's problem
+  domain: mathematics
+  subdomain: Diophantine equations
+  kind: problem
+  status: open
+  posed_by: Henri Brocard
+  year_posed: 1876
+  summary: Are there integer solutions to n! + 1 = m^2 beyond n = 4, 5 and 7? Searches have found none up to very
+    large n, and finiteness is known only conditionally on the abc conjecture.
+  why_it_matters: It is a test case for mixing factorial growth with Diophantine methods.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Brocard%27s_problem
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - diophantine
+  - factorials
+  confidence: Wikipedia read 2026-11-26; one search found no proof and no accepted new result.
+  last_verified: '2026-11-26'
+- id: bunkbed-conjecture
+  title: Bunkbed conjecture
+  domain: mathematics
+  subdomain: probability / graph theory
+  kind: conjecture
+  status: refuted
+  posed_by: Pieter Kasteleyn
+  year_posed: 1985
+  summary: In a bunkbed graph (two copies of a graph joined by vertical edges) with random edge deletion, is a vertex
+    always at least as likely to connect to a vertex on its own level as to the copy above it? Nikita Gladkov, Igor
+    Pak and Aleksandr Zimin posted a counterexample in October 2024, and PNAS published it in June 2025.
+  why_it_matters: It was a widely believed intuition about percolation, and its failure warns against trusting simulations
+    for such statements.
+  events:
+  - date: '2024-10-03'
+    kind: refuted
+    who: Nikita Gladkov, Igor Pak, Aleksandr Zimin
+    url: https://arxiv.org/abs/2410.02545
+    note: Preprint with an explicit counterexample, a planar graph on 7222 vertices built on a hypergraph example
+      by Lawrence Hollom.
+  - date: '2025-06-17'
+    kind: accepted
+    url: https://doi.org/10.1073/pnas.2420725122
+    note: Published in Proceedings of the National Academy of Sciences 122(24), article e2420725122 (online 2025-06-13).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Bunkbed_conjecture
+  - label: PNAS article
+    url: https://doi.org/10.1073/pnas.2420725122
+  - label: arXiv 2410.02545
+    url: https://arxiv.org/abs/2410.02545
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - percolation
+  - counterexample
+  - recent-result
+  confidence: arXiv record and Crossref record of the PNAS article read 2026-11-26 (dates and author spelling taken
+    from them).
+  last_verified: '2026-11-26'
+- id: cerny-conjecture
+  title: Černý conjecture
+  domain: mathematics
+  subdomain: automata theory / combinatorics
+  kind: conjecture
+  status: open
+  posed_by: Ján Černý
+  year_posed: 1969
+  summary: Does every synchronizing deterministic automaton with n states have a synchronizing word of length at
+    most (n-1)^2? Černý's own automata show the bound would be tight; the best proven bounds are cubic.
+  why_it_matters: It is the main open problem on synchronizing automata, used in testing and robotics.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Synchronizing word
+    url: https://en.wikipedia.org/wiki/Synchronizing_word
+  in_catalogs:
+  - wikipedia-unsolved-math
+  - wikipedia-unsolved-cs
+  tags:
+  - automata
+  - combinatorics-on-words
+  confidence: Wikipedia read 2026-11-26; one search found 2026 surveys and special-case preprints on arXiv and no
+    accepted proof or refutation. I did not read those preprints.
+  last_verified: '2026-11-26'
+- id: collatz-conjecture
+  title: Collatz conjecture
+  aliases:
+  - 3x+1 problem
+  - Erdős problem 1135
+  domain: mathematics
+  subdomain: number theory / dynamical systems
+  kind: conjecture
+  status: open
+  posed_by: Lothar Collatz
+  year_posed: 1937
+  summary: Repeatedly halve even numbers and send odd n to 3n + 1; does every starting value reach 1? It has been
+    checked by computer for all starting values up to 2^71, and Tao (2019) showed almost all orbits reach almost
+    bounded values. The Tokyo company Bakuage has offered 120 million yen for a solution since 2021, and Erdős attached
+    a 500 USD bounty.
+  why_it_matters: It is the best-known example of a simply defined dynamical system whose long-term behaviour no
+    current method can control.
+  prize:
+    amount: 120000000
+    currency: JPY
+    usd_approx: null
+    sponsor: Bakuage Co., Ltd.
+    active: true
+    deadline: null
+    conditions: Prize rules on mathprize.net take precedence; requires revealing the truth of the conjecture (proof
+      or counterexample).
+    url: https://prnewswire.com/news-releases/bakuage-offers-prize-of-120-million-jpy-to-whoever-solves-collatz-conjecture-math-problem-unsolved-for-84-years-301326629.html
+  events:
+  - date: '2021-07-07'
+    kind: launched
+    who: Bakuage
+    url: https://prnewswire.com/news-releases/bakuage-offers-prize-of-120-million-jpy-to-whoever-solves-collatz-conjecture-math-problem-unsolved-for-84-years-301326629.html
+    note: 120 million JPY prize announced.
+  - date: '2025'
+    kind: record
+    url: https://en.wikipedia.org/wiki/Collatz_conjecture
+    note: Best known lower bound on the length of a nontrivial cycle reached 217,976,794,617.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Collatz_conjecture
+  - label: Bakuage prize announcement
+    url: https://prnewswire.com/news-releases/bakuage-offers-prize-of-120-million-jpy-to-whoever-solves-collatz-conjecture-math-problem-unsolved-for-84-years-301326629.html
+  - label: MathPrize (Bakuage prize site)
+    url: https://mathprize.net/
+  in_catalogs:
+  - erdos-problems
+  - wikipedia-unsolved-math
+  tags:
+  - iteration
+  - dynamical-systems
+  - cash-prize
+  confidence: mathprize.net fetched 2026-11-26 and still offers 120 million JPY. teorth/erdosproblems lists problem
+    1135 open with a 500 USD prize. One search found only unrefereed 2026 proof claims. No JPY to USD conversion
+    because I had no sourced rate. The 2^71 limit and the cycle bound are from Wikipedia, citing David Barina's
+    2025 paper.
+  last_verified: '2026-11-26'
+- id: conway-99-graph-problem
+  title: Conway's 99-graph problem
+  domain: mathematics
+  subdomain: graph theory
+  kind: problem
+  status: open
+  posed_by: John Horton Conway
+  year_posed: 1975
+  summary: Is there a graph on 99 vertices in which every edge lies in exactly one triangle and every non-adjacent
+    pair is the diagonal of exactly one 4-cycle? Equivalently, does a strongly regular graph with parameters (99,14,1,2)
+    exist? Conway offered 1000 USD for the answer.
+  why_it_matters: It is the smallest open case in a family of strongly regular graph existence questions.
+  prize:
+    amount: 1000
+    currency: USD
+    usd_approx: 1000
+    sponsor: John Horton Conway
+    active: false
+    conditions: Conway died in 2020; I found no documented successor sponsor.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Conway%27s_99-graph_problem
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - strongly-regular-graphs
+  - cash-prize
+  confidence: Wikipedia read 2026-11-26; one search found 2026 preprints on SAT search and search-space reduction,
+    none settling existence. Whether Conway's prize would be honoured is unclear.
+  last_verified: '2026-11-26'
+- id: conway-thrackle-conjecture
+  title: Conway's thrackle conjecture
+  domain: mathematics
+  subdomain: graph drawing / topological graph theory
+  kind: conjecture
+  status: open
+  posed_by: John Horton Conway
+  summary: A thrackle is a drawing in which every pair of edges meets exactly once. Conway conjectured that a thrackle
+    never has more edges than vertices, and offered 1000 USD for a proof or disproof. In October 2026 Truman Scoppetto
+    and Dániel Gábor Simon posted preprints lowering the upper bound, Simon's to floor(4(n-1)/3) edges; the conjectured
+    bound of n is open.
+  why_it_matters: It is a simple, well-known question in topological graph theory with a long record of partial
+    bounds.
+  prize:
+    amount: 1000
+    currency: USD
+    usd_approx: 1000
+    sponsor: John Horton Conway
+    active: false
+    conditions: Conway died in 2020; I found no documented successor sponsor.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Thrackle
+    url: https://en.wikipedia.org/wiki/Thrackle
+  - label: arXiv 2610.31589 (4n/3 bound)
+    url: https://arxiv.org/abs/2610.31589
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - graph-drawing
+  - cash-prize
+  confidence: Wikipedia and the arXiv records of both October 2026 preprints read 2026-11-26; neither is peer reviewed.
+    A search summary said Scoppetto used ChatGPT for code and checking; I did not confirm that in the paper, so
+    ai_involvement stays none.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-10-13'
+    kind: partial
+    who: Truman Scoppetto
+    url: https://arxiv.org/abs/2610.17508
+    note: Preprint with a computationally assisted proof of at most 1.385(n-1) edges for n >= 4; not peer reviewed.
+  - date: '2026-10-22'
+    kind: partial
+    who: Dániel Gábor Simon
+    url: https://arxiv.org/abs/2610.31589
+    note: Preprint proving at most floor(4(n-1)/3) edges for n >= 4, using Pammer's computer check of graphs on
+      at most twelve vertices; not peer reviewed.
+- id: cramer-conjecture
+  title: Cramér's conjecture (maximal prime gaps)
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: conjecture
+  status: open
+  posed_by: Harald Cramér
+  year_posed: 1936
+  summary: Are gaps between consecutive primes always O((log p)^2)? Even the Riemann hypothesis gives only about
+    sqrt(p) log p. In August 2026 a manuscript listing GPT-5.6 Sol as its author gave a larger lower bound for infinitely
+    many prime gaps, which Boris Alexeev formalized in Lean, and in September 2026 OpenAI posted a further lower-bound
+    manuscript credited to GPT-6 Astra. Both concern how large gaps get; Cramér's upper bound is open.
+  why_it_matters: It is the sharpest standard prediction for how far apart consecutive primes can be.
+  events:
+  - date: '2026-08-25'
+    kind: record
+    who: GPT-5.6 Sol (OpenAI model, listed as author)
+    ai_involved: true
+    url: https://github.com/plby/lean-proofs/blob/20b8b276b518c99ea5da3f4e3e76ee202a836373/output/pdf/Erdos_4_GPT_5.6_Sol.tex
+    note: Manuscript 'A tilted residue-class construction for long prime-free intervals' with an improved lower
+      bound on large prime gaps; Lean formalization by Boris Alexeev on 2026-08-27; not peer reviewed.
+  - date: '2026-09-03'
+    kind: record
+    who: OpenAI
+    ai_involved: true
+    url: https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/long_gaps.pdf
+    note: Manuscript 'Improved long gaps between primes', whose abstract says the proof is due to GPT-6 Astra, released
+      with the model's launch page; not peer reviewed.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_conjecture
+  - label: OpenAI, Improved long gaps between primes
+    url: https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/long_gaps.pdf
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - primes
+  - prime-gaps
+  confidence: Wikipedia, the GPT-5.6 Sol manuscript source on GitHub, the OpenAI PDF and the GPT-6 Astra launch
+    page (dated 2026-09-03) read 2026-11-26. One search found no statement on either manuscript from Ford, Green,
+    Konyagin, Maynard or Tao. The conjecture itself is open; both AI records are on the lower-bound side.
+  last_verified: '2026-11-26'
+- id: crouzeix-conjecture
+  title: Crouzeix's conjecture
+  domain: mathematics
+  subdomain: matrix analysis / operator theory
+  kind: conjecture
+  status: resolved
+  posed_by: Michel Crouzeix
+  year_posed: 2004
+  summary: For any square matrix A and polynomial p, is the norm of p(A) at most twice the maximum of |p| on the
+    numerical range of A? The constant 1 + sqrt(2) had been known since 2017. On 2026-07-27 Shanmu Jin posted a
+    proof of the constant 2 obtained with GPT-5.6 Sol; Anne Greenbaum, Alex Townsend and Michel Crouzeix checked
+    it and reported it correct, and Emiel Lorist and Felix Schwenninger posted an independent proof on 2026-08-04.
+    No journal publication yet.
+  why_it_matters: It gives a sharp, computable bound for functions of nonnormal matrices used in numerical analysis.
+  events:
+  - date: '2026-07-27'
+    kind: preprint
+    who: Shanmu Jin
+    ai_involved: true
+    url: https://www.preprints.org/manuscript/202607.1919
+    note: Preprint 'The Numerical Range Is a 2-Spectral Set'. Jin reported that the key theorem came from a roughly
+      sixteen-hour autonomous run of GPT-5.6 Sol, after which he checked the argument.
+  - date: '2026-08-04'
+    kind: preprint
+    who: Emiel Lorist, Felix Schwenninger
+    ai_involved: true
+    url: https://arxiv.org/abs/2608.03841
+    note: Independent proof by a different argument (arXiv 2608.03841); the authors state that GPT-5.6 Sol was used
+      to explore proof strategies.
+  - date: '2026-08-15'
+    kind: update
+    who: Alex Townsend, Anne Greenbaum
+    url: https://alextownsend.net/essays/SIAMNews_CrouzeixConjecture.pdf
+    note: Essay stating that both authors and Michel Crouzeix checked Jin's proof thoroughly and believe it correct.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: Family 325 of the OpenAI release claims the complete Crouzeix conjecture (matrix-valued polynomials, infinite
+      dimensions) and lists a Lean formalization.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Crouzeix%27s_conjecture
+  - label: Lorist and Schwenninger, arXiv 2608.03841
+    url: https://arxiv.org/abs/2608.03841
+  - label: Townsend and Greenbaum essay
+    url: https://alextownsend.net/essays/SIAMNews_CrouzeixConjecture.pdf
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - matrices
+  - numerical-range
+  - ai-assisted
+  - recent-result
+  confidence: Townsend-Greenbaum essay (PDF dated 2026-08-15), arXiv record 2608.03841 and openai/math CONTENTS.md
+    read 2026-11-26; Jin's preprint page returns 403 to scripts, so its date is from Wikipedia and the essay. One
+    search found no journal acceptance and no reported error. Status resolved rests on the check by Greenbaum, Townsend
+    and Crouzeix plus the independent proof, not on a journal; under_review would also be defensible.
+  last_verified: '2026-11-26'
+- id: erdos-arithmetic-progressions-conjecture
+  title: Erdős conjecture on arithmetic progressions (Erdős problem 3)
+  aliases:
+  - Erdős-Turán conjecture on arithmetic progressions
+  - Erdős reciprocal-sum conjecture
+  domain: mathematics
+  subdomain: additive combinatorics
+  kind: conjecture
+  status: claimed
+  posed_by: Paul Erdős
+  year_posed: 1936
+  summary: If a set of positive integers has a divergent sum of reciprocals, must it contain arithmetic progressions
+    of every length? Green and Tao covered the primes and Bloom and Sisask the 3-term case. OpenAI's October 2026
+    release claims the full conjecture via quasipolynomial Szemerédi bounds. The Lean formalization covers the reciprocal-sum
+    statement but not the quantitative bound, and the Erdős problems database keeps the informal status open because
+    no human reader has digested the proof.
+  why_it_matters: It was Erdős's best-funded problem and would give near-optimal quantitative forms of Szemerédi's
+    theorem.
+  prize:
+    amount: 5000
+    currency: USD
+    usd_approx: 5000
+    sponsor: Paul Erdős (bounty)
+    active: true
+    deadline: null
+    conditions: Erdős offered 3000 USD in 1976 and raised it to 5000 USD in 1996. Payment practice for AI-produced
+      proofs is unreported.
+    url: https://www.erdosproblems.com/
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 159: the manuscript "Quasipolynomial Bounds for Arithmetic Progressions", dated 2026-09-23, claims
+      quasipolynomial bounds for k-term progressions and the reciprocal-sum conjecture. The repository''s Lean scope
+      note says the formal theorem is the reciprocal-sum statement and the quantitative bound is outside it.'
+  - date: '2026-10-16'
+    kind: formalized
+    who: Erdős problems database and formal-conjectures maintainers
+    ai_involved: true
+    url: https://github.com/teorth/erdosproblems
+    note: The community database records OpenAI's Lean theorem as the formal proof of erdos_3 (formal status "Lean")
+      and keeps the informal status open, "not yet digested by a human reader".
+  - date: '2026-10-27'
+    kind: update
+    who: formal-conjectures contributors
+    ai_involved: true
+    url: https://github.com/google-deepmind/formal-conjectures/issues/7642
+    note: Issue 7642, filed by an AI system, notes that the linked OpenAI theorem is not literally the erdos_3 statement
+      and supplies a Lean proof that the two are equivalent; it credits an earlier equivalence proof dated 2026-10-08.
+      Closed 2026-11-10.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Erd%C5%91s_conjecture_on_arithmetic_progressions
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Erdős problems community database
+    url: https://github.com/teorth/erdosproblems
+  - label: Gasarch blog post, 2026-10-11
+    url: https://blog.computationalcomplexity.org/2026/10/conjecture-that-i-thought-would-not-be.html
+  in_catalogs:
+  - erdos-problems
+  - formal-conjectures
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - arithmetic-progressions
+  - szemeredi
+  - ai-proof
+  - lean
+  confidence: 'OpenAI repository catalogue and Lean scope note for family 159, the teorth/erdosproblems data file
+    (problem 3: "open (Lean)", prize 5000 USD, formal status updated 2026-10-16) and formal-conjectures issue 7642
+    read 2026-11-26. erdosproblems.com refused automated fetches. A news report says Thomas Bloom remarked that
+    the Lean file proves a weaker bound; I did not find his own statement, so the summary relies on the repository
+    scope note. No independent human review of the proof found.'
+  last_verified: '2026-11-26'
+- id: erdos-distinct-distances-problem
+  title: Erdős distinct distances problem (Erdős problem 89)
+  domain: mathematics
+  subdomain: discrete geometry
+  kind: problem
+  status: partially_resolved
+  posed_by: Paul Erdős
+  year_posed: 1946
+  summary: How few distinct distances can n points in the plane determine? Guth and Katz (2010) proved the lower
+    bound n/log n, matching the grid up to a square-root-of-log factor, which is still open. OpenAI's October 2026
+    release claims a weak pinned version in the plane and the sharp order n^(2/d) in every dimension d >= 3.
+  why_it_matters: The problem drove the polynomial method in incidence geometry.
+  prize:
+    amount: 500
+    currency: USD
+    usd_approx: 500
+    sponsor: Paul Erdős (bounty)
+    active: true
+    deadline: null
+    url: https://www.erdosproblems.com/
+  events:
+  - date: '2010'
+    kind: partial
+    who: Larry Guth, Nets Katz
+    url: https://en.wikipedia.org/wiki/Erd%C5%91s_distinct_distances_problem
+    note: Lower bound of order n/log n in the plane.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: Family 166 claims the bound c_d n^(2/d) in every dimension d >= 3 (no Lean file listed) and family 167
+      a weak pinned version in the plane (Lean file listed). Not independently verified.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Erd%C5%91s_distinct_distances_problem
+  - label: Erdős problems community database
+    url: https://github.com/teorth/erdosproblems
+  in_catalogs:
+  - erdos-problems
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - discrete-geometry
+  confidence: teorth/erdosproblems lists problem 89 open with a 500 USD prize (fetched 2026-11-26). openai/math
+    CONTENTS.md read for families 166 and 167; two searches found no independent check of them. The Guth-Katz date
+    is from Wikipedia.
+  last_verified: '2026-11-26'
+- id: erdos-hajnal-conjecture
+  title: Erdős-Hajnal conjecture
+  domain: mathematics
+  subdomain: graph theory / Ramsey theory
+  kind: conjecture
+  status: open
+  posed_by: Paul Erdős, András Hajnal
+  year_posed: 1989
+  summary: For each graph H, do H-free graphs on n vertices contain a clique or independent set of size n^c for
+    some c depending on H? It is known for all graphs on at most five vertices; Tung Nguyen, Alex Scott and Paul
+    Seymour settled the last such case, the five-vertex path, in a paper published in 2026. In October 2026 Nguyen
+    posted a preprint proving it for every path. The general conjecture is open.
+  why_it_matters: It asks whether forbidding any fixed pattern forces far more structure than random graphs have.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Hajnal_conjecture
+  - label: Nguyen, Erdős-Hajnal for excluding paths (arXiv 2610.24887)
+    url: https://arxiv.org/abs/2610.24887
+  in_catalogs:
+  - erdos-problems
+  - open-problem-garden
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - ramsey-theory
+  confidence: Wikipedia, the arXiv records and the Crossref record of the 2026 journal article read 2026-11-26.
+    One search found no claim of the general conjecture. A June 2026 preprint on two six-vertex graphs (arXiv 2606.06258)
+    is not listed as an event.
+  last_verified: '2026-11-26'
+  events:
+  - date: 2026-03
+    kind: partial
+    who: Tung Nguyen, Alex Scott, Paul Seymour
+    url: https://doi.org/10.1112/plms.70133
+    note: Proof for the five-vertex path published in Proceedings of the London Mathematical Society (arXiv 2312.15333),
+      completing all five-vertex graphs.
+  - date: '2026-10-17'
+    kind: preprint
+    who: Tung H. Nguyen
+    url: https://arxiv.org/abs/2610.24887
+    note: Preprint proving the conjecture for excluding an arbitrary path; not peer reviewed.
+- id: erdos-large-prime-gaps
+  title: Erdős-Rankin large prime gaps problem (Erdős problem 4)
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: problem
+  status: resolved
+  posed_by: Paul Erdős
+  summary: Erdős offered 10000 USD to show that the largest prime gaps exceed the Rankin bound by an arbitrarily
+    large constant factor. Ford, Green, Konyagin and Tao, and independently James Maynard, proved it in 2014. In
+    August 2026 a manuscript listing GPT-5.6 Sol as author improved the lower bound further, with a Lean formalization
+    by Boris Alexeev, and in September 2026 OpenAI posted another improvement credited to GPT-6 Astra.
+  why_it_matters: It was Erdős's largest single bounty and its solution showed how sieve methods could control large
+    prime gaps.
+  prize:
+    amount: 10000
+    currency: USD
+    usd_approx: 10000
+    sponsor: Paul Erdős (bounty)
+    active: false
+    conditions: Problem solved in 2014.
+    url: https://www.erdosproblems.com/
+  events:
+  - date: '2014'
+    kind: accepted
+    who: Kevin Ford, Ben Green, Sergei Konyagin, Terence Tao; James Maynard
+    url: https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_conjecture
+    note: Two independent proofs that large prime gaps exceed the Rankin bound by any constant factor, both published
+      in Annals of Mathematics 183 (2016).
+  - date: '2026-08-25'
+    kind: record
+    who: GPT-5.6 Sol (OpenAI model, listed as author)
+    ai_involved: true
+    url: https://github.com/plby/lean-proofs/blob/20b8b276b518c99ea5da3f4e3e76ee202a836373/output/pdf/Erdos_4_GPT_5.6_Sol.tex
+    note: Manuscript 'A tilted residue-class construction for long prime-free intervals' with an improved lower
+      bound on large prime gaps; Lean formalization by Boris Alexeev on 2026-08-27; not peer reviewed.
+  - date: '2026-09-03'
+    kind: record
+    who: OpenAI
+    ai_involved: true
+    url: https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/long_gaps.pdf
+    note: Manuscript 'Improved long gaps between primes', whose abstract says the proof is due to GPT-6 Astra, released
+      with the model's launch page; not peer reviewed.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, List of conjectures by Paul Erdős
+    url: https://en.wikipedia.org/wiki/List_of_conjectures_by_Paul_Erd%C5%91s
+  - label: Erdős problems community database
+    url: https://github.com/teorth/erdosproblems
+  - label: OpenAI, Improved long gaps between primes
+    url: https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/long_gaps.pdf
+  in_catalogs:
+  - erdos-problems
+  tags:
+  - erdos
+  - primes
+  - prime-gaps
+  confidence: teorth/erdosproblems lists problem 4 as proved with a 10000 USD prize (fetched 2026-11-26). The 2014
+    proofs and their 2016 publication are from Wikipedia. The two 2026 AI manuscripts were read at source and are
+    not peer reviewed.
+  last_verified: '2026-11-26'
+- id: erdos-problem-728
+  title: Erdős problem 728 (factorial divisibility)
+  domain: mathematics
+  subdomain: number theory
+  kind: problem
+  status: resolved
+  posed_by: Paul Erdős
+  summary: Erdős asked whether a! b! can divide n! (a+b-n)! with a and b at least epsilon n and a+b exceeding n
+    by more than a constant times log n. In early January 2026 Kevin Barreto and Liam Price obtained a proof with
+    GPT-5.2 Pro, and Barreto used Harmonic's Aristotle to produce a Lean proof. Nat Sothanaphan's write-up calls
+    it the first Erdős problem regarded as fully resolved autonomously by an AI system.
+  why_it_matters: It marked the start of the 2026 run of AI-produced solutions to catalogued Erdős problems.
+  events:
+  - date: '2026-01-05'
+    kind: formalized
+    who: Kevin Barreto, Liam Price
+    ai_involved: true
+    url: https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems
+    note: Proof generated with GPT-5.2 Pro and formalized in Lean by Aristotle; the community database lists the
+      problem as proved (Lean) from this date.
+  - date: '2026-01-12'
+    kind: preprint
+    who: Nat Sothanaphan
+    ai_involved: true
+    url: https://arxiv.org/abs/2601.07421
+    note: Informal write-up of the Lean proof (arXiv 2601.07421); it describes the system as GPT-5.2 Pro and Aristotle
+      operated by Kevin Barreto.
+  ai_involvement: primary
+  links:
+  - label: Write-up of Aristotle's Lean proof (arXiv 2601.07421)
+    url: https://arxiv.org/abs/2601.07421
+  - label: AI contributions to Erdős problems (wiki)
+    url: https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems
+  - label: Quanta Magazine, 2026-08-03
+    url: https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/
+  in_catalogs:
+  - erdos-problems
+  - formal-conjectures
+  tags:
+  - erdos
+  - ai-proof
+  - lean
+  - recent-result
+  confidence: teorth/erdosproblems data (proved, Lean, 2026-01-05), its AI-contributions wiki, the arXiv record
+    and the Quanta article of 2026-08-03 read 2026-11-26. Quanta names both Barreto and Price and dates the informal
+    proof to 2026-01-04; the arXiv abstract names Barreto as operator. The problem statement is taken from Quanta
+    and the arXiv abstract.
+  last_verified: '2026-11-26'
+- id: erdos-sidon-set-problem
+  title: Erdős problem on Sidon sets (Erdős problem 30)
+  domain: mathematics
+  subdomain: additive combinatorics
+  kind: problem
+  status: open
+  posed_by: Paul Erdős, Pál Turán
+  year_posed: 1941
+  summary: How large can a Sidon set in {1,...,N} be, one in which all pairwise sums are distinct? It is known to
+    be about sqrt(N), and Erdős asked whether the error term is N^(1/2) + O(N^epsilon). The problem carries a 1000
+    USD bounty and is listed open.
+  why_it_matters: Sidon sets appear in coding theory, harmonic analysis and additive combinatorics.
+  prize:
+    amount: 1000
+    currency: USD
+    usd_approx: 1000
+    sponsor: Paul Erdős (bounty)
+    active: true
+    deadline: null
+    url: https://www.erdosproblems.com/
+  ai_involvement: none
+  links:
+  - label: Erdős problems community database
+    url: https://github.com/teorth/erdosproblems
+  in_catalogs:
+  - erdos-problems
+  - formal-conjectures
+  tags:
+  - erdos
+  - sidon-sets
+  confidence: teorth/erdosproblems lists problem 30 open with a 1000 USD prize and two forum proof claims (fetched
+    2026-11-26). One search found 2026 preprints improving the constant in the N^(1/4) term, which do not settle
+    the question; I did not read them.
+  last_verified: '2026-11-26'
+- id: erdos-straus-conjecture
+  title: Erdős-Straus conjecture
+  domain: mathematics
+  subdomain: number theory / Egyptian fractions
+  kind: conjecture
+  status: open
+  posed_by: Paul Erdős, Ernst Straus
+  year_posed: 1948
+  summary: For every integer n >= 2, can 4/n be written as 1/x + 1/y + 1/z with positive integers x, y, z? It has
+    been checked to very large bounds and holds for all n outside a few residue classes, but no proof is known.
+  why_it_matters: It is a simply stated Diophantine question that has resisted covering-congruence and sieve methods.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Straus_conjecture
+  in_catalogs:
+  - erdos-problems
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - egyptian-fractions
+  confidence: Wikipedia article and one web search run 2026-11-26. The search found several unrefereed 2026 preprints
+    claiming proofs or partial results and no accepted proof; the OpenAI October 2026 collection has no entry on
+    this conjecture.
+  last_verified: '2026-11-26'
+- id: erdos-szemeredi-rk-asymptotics
+  title: Asymptotics of r_k(N), the largest progression-free set (Erdős problem 142)
+  domain: mathematics
+  subdomain: additive combinatorics
+  kind: problem
+  status: open
+  posed_by: Paul Erdős
+  summary: Find an asymptotic formula for r_k(N), the size of the largest subset of {1,...,N} with no k-term arithmetic
+    progression. Erdős attached a 10000 USD bounty to it. The October 2026 OpenAI release claims upper bounds of
+    the form N exp(-c (log N)^epsilon) for every k; such bounds would sharpen what is known but would not give an
+    asymptotic formula.
+  why_it_matters: Precise growth rates for r_k(N) are the quantitative core of Szemerédi's theorem.
+  prize:
+    amount: 10000
+    currency: USD
+    usd_approx: 10000
+    sponsor: Paul Erdős (bounty)
+    active: true
+    deadline: null
+    url: https://www.erdosproblems.com/
+  ai_involvement: assisted
+  links:
+  - label: Erdős problems community database
+    url: https://github.com/teorth/erdosproblems
+  in_catalogs:
+  - erdos-problems
+  - formal-conjectures
+  tags:
+  - erdos
+  - arithmetic-progressions
+  confidence: teorth/erdosproblems lists problem 142 open with a 10000 USD prize (fetched 2026-11-26). openai/math
+    CONTENTS.md read for family 159. A search summary reported Thomas Bloom saying the Lean file proves a weaker
+    bound; I did not see that statement at source.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-10-06'
+    kind: update
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: Family 159 claims quasipolynomial-type upper bounds on r_k(N) for every k >= 3 and Erdős's reciprocal-sum
+      conjecture (a Lean file is listed). Not a claim of an asymptotic formula; not independently verified.
+- id: erdos-turan-additive-bases
+  title: Erdős-Turán conjecture on additive bases (Erdős problem 28)
+  domain: mathematics
+  subdomain: additive number theory
+  kind: conjecture
+  status: open
+  posed_by: Paul Erdős, Pál Turán
+  year_posed: 1941
+  summary: If every sufficiently large integer is a sum of two elements of a set A, must the number of representations
+    be unbounded? No counterexample or proof is known.
+  why_it_matters: It asks whether an additive basis can be economical, a basic question about how sums cover the
+    integers.
+  prize:
+    amount: 500
+    currency: USD
+    usd_approx: 500
+    sponsor: Paul Erdős (bounty)
+    active: true
+    deadline: null
+    url: https://www.erdosproblems.com/
+  ai_involvement: none
+  links:
+  - label: Wikipedia, List of conjectures by Paul Erdős
+    url: https://en.wikipedia.org/wiki/List_of_conjectures_by_Paul_Erd%C5%91s
+  - label: Erdős problems community database
+    url: https://github.com/teorth/erdosproblems
+  in_catalogs:
+  - erdos-problems
+  - formal-conjectures
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - additive-bases
+  confidence: teorth/erdosproblems lists problem 28 open with a 500 USD prize (fetched 2026-11-26); neither AI repository
+    lists it. No search run.
+  last_verified: '2026-11-26'
+- id: erdos-unit-distance-conjecture
+  title: Erdős unit distance conjecture (Erdős problem 90)
+  domain: mathematics
+  subdomain: discrete geometry
+  kind: conjecture
+  status: refuted
+  posed_by: Paul Erdős
+  year_posed: 1946
+  summary: Erdős conjectured that n points in the plane determine at most n^(1+o(1)) unit distances. On 2026-05-20
+    OpenAI announced that an internal model had built point sets with n^(1+epsilon) unit distances for a fixed epsilon
+    > 0, using algebraic number fields. Nine outside mathematicians posted a human-verified version the same day,
+    with epsilon near 6e-38, and Will Sawin raised the exponent to 1.014. Where the true exponent lies below 4/3
+    is open.
+  why_it_matters: It was one of Erdős's favourite problems, and Quanta Magazine called the disproof the first historically
+    significant proof to come from an AI model.
+  prize:
+    amount: 500
+    currency: USD
+    usd_approx: 500
+    sponsor: Paul Erdős (bounty)
+    active: false
+    conditions: Problem disproved; whether the bounty was paid is not reported.
+    url: https://www.erdosproblems.com/
+  events:
+  - date: '2026-05-20'
+    kind: refuted
+    who: OpenAI
+    ai_involved: true
+    url: https://openai.com/index/model-disproves-discrete-geometry-conjecture/
+    note: Infinite family with n^(1+epsilon) unit distances; OpenAI states that a group of external mathematicians
+      checked the proof.
+  - date: '2026-05-20'
+    kind: accepted
+    who: Noga Alon, Thomas F. Bloom, W. T. Gowers, Daniel Litt, Will Sawin, Arul Shankar, Jacob Tsimerman, Victor
+      Wang, Melanie Matchett Wood
+    url: https://arxiv.org/abs/2605.20695
+    note: '''Remarks on the disproof of the unit distance conjecture'' (arXiv 2605.20695), a short human-verified
+      version of the counterexample.'
+  - date: '2026-05-20'
+    kind: partial
+    who: Will Sawin
+    url: https://arxiv.org/abs/2605.20579
+    note: Preprint with the explicit lower bound n^1.014 (arXiv 2605.20579).
+  - date: '2026-06-07'
+    kind: formalized
+    url: https://github.com/teorth/erdosproblems
+    note: Listed as disproved with a Lean formalization in the community database.
+  - date: '2026-09-23'
+    kind: update
+    who: OpenAI
+    ai_involved: true
+    url: https://teorth.github.io/optimizationproblems/constants/84a.html
+    note: OpenAI manuscript claiming the upper bound O(n^(4/3-delta)) for an absolute delta > 0 (family 167 of the
+      October release); not independently verified.
+  ai_involvement: primary
+  links:
+  - label: OpenAI announcement
+    url: https://openai.com/index/model-disproves-discrete-geometry-conjecture/
+  - label: Wikipedia, Unit distance graph
+    url: https://en.wikipedia.org/wiki/Unit_distance_graph
+  - label: Quanta Magazine, 2026-08-03
+    url: https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/
+  - label: Remarks on the disproof (arXiv 2605.20695)
+    url: https://arxiv.org/abs/2605.20695
+  in_catalogs:
+  - erdos-problems
+  - formal-conjectures
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - discrete-geometry
+  - ai-proof
+  - recent-result
+  confidence: OpenAI announcement, arXiv records 2605.20695 and 2605.20579, the teorth database (disproved, Lean,
+    2026-06-07) and Tao's optimization-constants page read 2026-11-26. One search found no journal publication.
+    Later forum-posted exponents above 1.014 are marked unverified there and are not listed. Whether the bounty
+    was paid is not reported.
+  last_verified: '2026-11-26'
+- id: euler-blowup-3d
+  title: Finite-time blowup for the 3D incompressible Euler equations
+  aliases:
+  - Euler singularity problem
+  domain: mathematics
+  subdomain: partial differential equations / fluid dynamics
+  kind: problem
+  status: claimed
+  summary: Can smooth, finite-energy solutions of the inviscid 3D incompressible Euler equations develop a singularity
+    in finite time without external forcing? On 2026-11-20 Levent Alpöge, Tristan Buckmaster and Matei Coiculescu
+    announced a proof for smooth odd data on the three-torus (arXiv 2611.26772), with a Lean formalization. Terence
+    Tao described it as written with heavy AI assistance and as the most digested of three results announced that
+    day; no referee report or independent check has been published.
+  why_it_matters: The Euler question is the inviscid sibling of the Navier-Stokes Millennium problem; two of the
+    three authors announced a Navier-Stokes blowup claim on the same day.
+  events:
+  - date: '2026-11-20'
+    kind: claim
+    who: Levent Alpöge, Tristan Buckmaster, Matei Coiculescu
+    ai_involved: true
+    url: https://cims.nyu.edu/~tristanb/cc.pdf
+    note: Paper "Finite-time singularity formation for the three-dimensional Euler equations" with a Lean formalization;
+      the Lean repository gives 2026-11-18 as the date of the frozen manuscript and says the periodic Beale-Kato-Majda
+      criterion behind Corollary 8.3 is not formalized. Tao lists it as the most digested of the three results announced
+      that day.
+  - date: '2026-11-23'
+    kind: update
+    who: Matei Coiculescu
+    url: https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/
+    note: Guest post on Tao's blog stating the theorem and sketching the proof. The post says its text was written
+      without AI assistance and that LLM tools assisted the technical proofs.
+  ai_involvement: assisted
+  links:
+  - label: Paper (Alpöge, Buckmaster, Coiculescu)
+    url: https://cims.nyu.edu/~tristanb/cc.pdf
+  - label: arXiv 2611.26772
+    url: https://arxiv.org/abs/2611.26772
+  - label: Lean formalization
+    url: https://github.com/mcoiculescu/EulerBlowupPublic
+  - label: Tao blog post, 2026-11-20
+    url: https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/
+  - label: Coiculescu guest post on Tao's blog, 2026-11-23
+    url: https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - pde
+  - blowup
+  - fluid-dynamics
+  - lean
+  - ai-proof
+  confidence: Tao's 2026-11-20 post, Coiculescu's 2026-11-23 guest post and the Lean repository README read 2026-11-26.
+    The claim is six days old; no independent review found. I did not open the paper PDF itself.
+  last_verified: '2026-11-26'
+- id: free-group-factor-isomorphism
+  title: Free group factor isomorphism problem
+  domain: mathematics
+  subdomain: operator algebras
+  kind: problem
+  status: claimed
+  posed_by: Richard Kadison (question in the von Neumann algebra literature)
+  summary: Are the group von Neumann algebras L(F_2) and L(F_3) of free groups isomorphic? Voiculescu's free probability
+    showed the interpolated factors are either all isomorphic or all distinct. OpenAI's October 2026 release claims
+    they are all isomorphic, with a Lean formalization and a released reasoning summary. D. Shlyakhtenko posted
+    a paper building on the OpenAI preprint on 2026-10-14; no independent verification has been published.
+  why_it_matters: It is the best-known open question about von Neumann algebras and motivated free probability.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 287: manuscript dated 2026-09-23 claims L(F_2) is isomorphic to L(F_3), hence all interpolated
+      free group factors coincide. The Lean scope note says the formal theorem is the isomorphism of interpolated
+      free group factors for all parameters above 1.'
+  - date: '2026-10-14'
+    kind: preprint
+    who: D. Shlyakhtenko
+    url: https://arxiv.org/abs/2610.19590
+    note: '"On the Isomorphism of Semicircular Algebras" builds on the OpenAI preprint to treat C*-algebras generated
+      by semicircular families. The arXiv abstract does not report a check of the OpenAI proof.'
+  ai_involvement: primary
+  links:
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Shlyakhtenko, On the Isomorphism of Semicircular Algebras
+    url: https://arxiv.org/abs/2610.19590
+  in_catalogs: []
+  tags:
+  - von-neumann-algebras
+  - ai-proof
+  - lean
+  confidence: OpenAI repository catalogue and Lean scope note for family 287 and the Shlyakhtenko arXiv listing
+    read 2026-11-26; one web search found no independent review. The posed_by attribution to Kadison was not checked
+    against a source.
+  last_verified: '2026-11-26'
+- id: gauss-circle-problem
+  title: Gauss circle problem
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: problem
+  status: open
+  posed_by: Carl Friedrich Gauss
+  summary: How far can the number of integer points in a circle of radius r differ from pi r^2? The error is conjectured
+    to be O(r^(1/2 + epsilon)), and the known upper bounds are well above that exponent. An October 2026 preprint
+    by Xi Cen, Xitao Gao, Cheng Zhang and Junyong Zhang claims the exponent 209/335, about 0.624.
+  why_it_matters: It is the prototype lattice-point counting problem and a test bed for exponential sum methods.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Gauss_circle_problem
+  - label: arXiv 2610.21730
+    url: https://arxiv.org/abs/2610.21730
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - lattice-points
+  - exponential-sums
+  confidence: Wikipedia and the arXiv record of the October 2026 preprint read 2026-11-26; the preprint is unrefereed
+    and I found no independent check. Conjecture open.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-10-15'
+    kind: preprint
+    who: Xi Cen, Xitao Gao, Cheng Zhang, Junyong Zhang
+    url: https://arxiv.org/abs/2610.21730
+    note: Preprint claiming error O(X^(209/670+epsilon)) for X = r^2, below the 5/16 threshold; not peer reviewed.
+- id: generalized-riemann-hypothesis
+  title: Generalized Riemann hypothesis
+  aliases:
+  - GRH
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: conjecture
+  status: under_review
+  posed_by: Adolf Piltz (Dirichlet L-function form)
+  year_posed: 1884
+  summary: GRH asserts that the nontrivial zeros of Dirichlet L-functions, and in broader usage of all global L-functions,
+    lie on the critical line. Levent Alpöge's Lean release of 2026-11-20 includes GRH for Dirichlet L-functions,
+    and Andrew Sutherland and Michael Rubinstein report that those theorems pass independent kernel and comparator
+    checks. The Lean FRO and Mathlib Initiative statement certifies the Riemann hypothesis statement only, and Dedekind,
+    Hecke and automorphic L-functions are not covered. On the same day Ravi Vakil announced a human-written proposed
+    proof by Alessandro Masullo, in which mathematicians have since reported problems.
+  why_it_matters: Many results in algorithmic number theory, primality testing and the distribution of primes in
+    arithmetic progressions are proved assuming GRH.
+  events:
+  - date: '2026-11-20'
+    kind: claim
+    who: Levent Alpöge
+    ai_involved: true
+    url: https://alpo.ge/remark.pdf
+    note: Announcement of a Lean-only proof, found working with Claude, of RH and of GRH for Dirichlet L-functions.
+      He writes that he expects the extended Riemann hypothesis to follow with more time.
+  - date: '2026-11-20'
+    kind: claim
+    who: Alessandro Masullo (announced by Ravi Vakil)
+    ai_involved: false
+    url: https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/
+    note: Vakil's blog post announces Masullo's proposed proof of GRH, written without AI and examined for months
+      by Brian Conrad. Vakil makes no claim about its correctness; his 2026-11-22 update says several people have
+      identified problems, which must be resolved before the proof could be accepted. Quanta gives the length as
+      940 pages.
+  - date: '2026-11-21'
+    kind: update
+    who: Michael Rubinstein
+    ai_involved: true
+    url: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+    note: 'Independent compilation and kernel replay of the Lean development: all 175,187 modules compile, and the
+      five headline theorems, including GRH for Dirichlet L-functions, use only Lean''s three standard axioms. The
+      check was run with Claude Code.'
+  - date: '2026-11-25'
+    kind: formalized
+    who: Andrew Sutherland
+    url: https://math.mit.edu/~drew/grh/
+    note: 'Verification page (last updated 2026-11-25): the five headline theorems, three of them GRH statements
+      for Dirichlet L-functions, are accepted by Lean''s kernel, nanoda, lean4lean and comparator runs. The page
+      states that only Dirichlet L-functions are covered.'
+  - date: '2026-11-25'
+    kind: update
+    who: Luke Sernau and Anthropic colleagues
+    ai_involved: true
+    url: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+    note: A much shorter Lean proof of the same five theorems is posted; Rubinstein reports on 2026-11-26 that its
+      compact edition passes his checks.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis
+  - label: Alpöge's announcement
+    url: https://alpo.ge/remark.pdf
+  - label: Sutherland's verification page
+    url: https://math.mit.edu/~drew/grh/
+  - label: Rubinstein's independent check
+    url: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+  - label: Vakil blog post on the Masullo manuscript
+    url: https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/
+  - label: Lean Zulip discussion thread
+    url: https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Discussion.3A.20Alp.C3.B6ge.20Proves.20the.20Riemann.20Hypothesis
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - l-functions
+  - lean
+  - ai-proof
+  confidence: 'Alpöge''s announcement, the Sutherland and Rubinstein pages, the Lean community post, Tao''s post
+    and Vakil''s post read 2026-11-26. Machine checks of the Dirichlet-L-function theorems are reported by two independent
+    people; the Lean FRO post names RH only. Status is under_review: there is no human-readable proof and no journal
+    or prize decision. The 940-page figure for the Masullo manuscript comes from Quanta; I did not open the manuscript.'
+  last_verified: '2026-11-26'
+- id: geometric-langlands-conjecture
+  title: Geometric Langlands conjecture (categorical, unramified)
+  domain: mathematics
+  subdomain: algebraic geometry / representation theory
+  kind: conjecture
+  status: resolved
+  posed_by: Vladimir Drinfeld, Gérard Laumon, Alexander Beilinson (formulations)
+  summary: The geometric Langlands conjecture predicts an equivalence between categories of sheaves on the moduli
+    of G-bundles on a curve and categories on the moduli of local systems for the dual group. On 2024-05-06 a nine-person
+    team led by Dennis Gaitsgory and Sam Raskin announced a proof of the categorical unramified version over characteristic-zero
+    fields, in five papers. Gaitsgory received the 2025 Breakthrough Prize and Raskin a New Horizons Prize for the
+    work, and Peter Scholze presented it at the Bourbaki seminar in March 2026.
+  why_it_matters: It is the most complete instance of Langlands-type duality proved so far.
+  events:
+  - date: '2024-05-06'
+    kind: preprint
+    who: Dennis Gaitsgory, Sam Raskin and seven coauthors
+    url: https://people.mpim-bonn.mpg.de/gaitsgde/GLC/
+    note: Proof announced in a series of five papers; the first (arXiv 2405.03599) was posted this day.
+  - date: '2025-04-05'
+    kind: award
+    who: Breakthrough Prize Foundation
+    url: https://en.wikipedia.org/wiki/Breakthrough_Prize_in_Mathematics
+    note: Breakthrough Prize in Mathematics to Dennis Gaitsgory 'for his central role in the proof of the geometric
+      Langlands conjecture'; New Horizons Prize to Sam Raskin (recognition awards).
+  - date: 2026-03
+    kind: accepted
+    who: Peter Scholze (Bourbaki seminar)
+    url: https://www.bourbaki.fr/TEXTES/Exp1252-Scholze.pdf
+    note: Bourbaki seminar exposé 1252, 'Geometric Langlands [after Gaitsgory, Raskin, ...]', presents the proof.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Geometric_Langlands_correspondence
+  - label: Wikipedia, Langlands program
+    url: https://en.wikipedia.org/wiki/Langlands_program
+  - label: Proof homepage (five papers)
+    url: https://people.mpim-bonn.mpg.de/gaitsgde/GLC/
+  in_catalogs: []
+  tags:
+  - langlands
+  - recent-result
+  confidence: Proof homepage, arXiv record of the first paper (v3, 2025-09-30, no journal reference), the Wikipedia
+    prize table and the first pages of the Bourbaki exposé read 2026-11-26. One search found no journal publication.
+    Status resolved rests on the prize citation and the Bourbaki exposé; Wikipedia's article still says 'claimed
+    proof'.
+  last_verified: '2026-11-26'
+- id: goldbach-conjecture
+  title: Goldbach's conjecture
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: conjecture
+  status: open
+  posed_by: Christian Goldbach
+  year_posed: 1742
+  summary: Every even integer greater than 2 is the sum of two primes. It has been checked for all even numbers
+    below 4 x 10^18; the weak (ternary) version was proved by Harald Helfgott in 2013.
+  why_it_matters: It is the best-known additive problem about primes and one of Landau's four problems.
+  events:
+  - date: '1742'
+    kind: posed
+    who: Christian Goldbach
+    note: Letter to Leonhard Euler of 7 June 1742.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Goldbach%27s_conjecture
+  - label: Wikipedia, Landau's problems
+    url: https://en.wikipedia.org/wiki/Landau%27s_problems
+  in_catalogs:
+  - landau-problems
+  - hilbert-problems
+  - wikipedia-unsolved-math
+  tags:
+  - primes
+  - additive-number-theory
+  confidence: Wikipedia read 2026-11-26; neither AI repository claims the binary conjecture (openai/math family
+    013 concerns Ostmann's inverse Goldbach conjecture, a different statement). One search found no accepted proof.
+  last_verified: '2026-11-26'
+- id: graceful-tree-conjecture
+  title: Graceful tree conjecture (Ringel-Kotzig)
+  domain: mathematics
+  subdomain: graph theory
+  kind: conjecture
+  status: open
+  posed_by: Gerhard Ringel, Anton Kotzig
+  year_posed: 1964
+  summary: Does every tree admit a graceful labelling, with vertex labels 0..n giving all edge differences 1..n
+    exactly once? Ringel's related decomposition conjecture was proved in 2020 by other means, but the graceful
+    version is open.
+  why_it_matters: It would give a uniform way to decompose complete graphs into copies of any tree.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Graceful labeling
+    url: https://en.wikipedia.org/wiki/Graceful_labeling
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - graph-labelling
+  - trees
+  confidence: Wikipedia read 2026-11-26; one search found special-case preprints and an asymptotic 'almost graceful'
+    preprint (arXiv 2511.11331, not read), and no proof of the conjecture.
+  last_verified: '2026-11-26'
+- id: hadamard-conjecture
+  title: Hadamard conjecture
+  domain: mathematics
+  subdomain: combinatorial design theory
+  kind: conjecture
+  status: open
+  posed_by: Raymond Paley (formulation)
+  year_posed: 1933
+  summary: Does a Hadamard matrix of order 4k exist for every positive integer k? On 2026-08-12 Levent Alpöge, Philippe
+    Voinov and Saul Reynolds-Haertle, assisted by Claude, announced constructions for all twelve previously unknown
+    orders below 2000, including 668, which had been the smallest open case. Ronan Egan, Ilias Kotsireas, Stephen
+    London and Pádraig Ó Catháin report verifying those matrices in an October 2026 preprint that lists 85 orders
+    up to 10,000 as still open.
+  why_it_matters: Hadamard matrices are used in error-correcting codes, experimental design and signal processing.
+  events:
+  - date: '2026-08-12'
+    kind: record
+    who: Levent Alpöge, Philippe Voinov, Saul Reynolds-Haertle
+    ai_involved: true
+    url: https://en.wikipedia.org/wiki/Hadamard_matrix
+    note: Constructions announced for all twelve unknown orders below 2000, including 668; Epoch AI marked its order-668
+      problem solved the same day.
+  - date: '2026-10-19'
+    kind: update
+    who: Ronan Egan, Ilias Kotsireas, Stephen London, Pádraig Ó Catháin
+    url: https://arxiv.org/abs/2610.27175
+    note: Survey preprint (arXiv 2610.27175) whose authors verify and analyse the twelve claimed matrices and list
+      85 open orders up to 10,000.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia, Hadamard matrix
+    url: https://en.wikipedia.org/wiki/Hadamard_matrix
+  - label: Recent progress in the construction of Hadamard matrices (arXiv 2610.27175)
+    url: https://arxiv.org/abs/2610.27175
+  - label: Epoch AI open problems log
+    url: https://epoch.ai/frontiermath/open-problems
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - combinatorial-design
+  - ai-assisted
+  - computation
+  confidence: Wikipedia, the Epoch AI open-problems log (entry of 2026-08-12) and the arXiv record of the October
+    survey read 2026-11-26. The announcement was a post on X whose id decodes to 2026-08-12; I found no paper by
+    the three authors. The general conjecture is open. openai/math family 179 concerns the circulant Hadamard conjecture,
+    a different statement.
+  last_verified: '2026-11-26'
+- id: hadwiger-conjecture-graph-theory
+  title: Hadwiger conjecture (graph colouring and clique minors)
+  domain: mathematics
+  subdomain: graph theory
+  kind: conjecture
+  status: claimed
+  posed_by: Hugo Hadwiger
+  year_posed: 1943
+  summary: Does every graph with no K_t minor admit a proper colouring with t - 1 colours? Known for t <= 6. OpenAI's
+    October 2026 release claims a disproof using graphs with independence number at most two, with a Lean formalization
+    of the counterexamples to the ordinary form. Separately, Sergey Norin and Raphael Steiner posted a proof of
+    the weaker linear Hadwiger conjecture on 2026-10-04, which their abstract says GPT-6 Astra found under their
+    direction.
+  why_it_matters: Bollobás, Catlin and Erdős called it one of the deepest unsolved problems in graph theory; it
+    generalizes the four colour theorem.
+  events:
+  - date: '2026-10-04'
+    kind: preprint
+    who: Sergey Norin, Raphael Steiner
+    ai_involved: true
+    url: https://arxiv.org/abs/2610.05291
+    note: '"A Proof of the Linear Hadwiger Conjecture" (arXiv 2610.05291): K_t-minor-free graphs are Ct-colourable
+      for a constant C. The abstract says the proof was found by GPT-6 Astra following the authors'' directions.'
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 157: manuscript dated 2026-09-23 claims arbitrarily large counterexamples, even for fractional
+      colouring. The Lean scope note says the formal theorem disproves the ordinary chromatic form and that the
+      fractional strengthening is outside it.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hadwiger_conjecture_(graph_theory)
+  - label: Norin and Steiner, A Proof of the Linear Hadwiger Conjecture
+    url: https://arxiv.org/abs/2610.05291
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - graph-colouring
+  - minors
+  - ai-proof
+  confidence: Norin-Steiner arXiv listing, OpenAI repository catalogue and Lean scope note for family 157, and the
+    Wikipedia article read 2026-11-26. One web search found no independent check of either claim; Wikipedia still
+    lists the conjecture as unsolved.
+  last_verified: '2026-11-26'
+- id: hadwiger-nelson-problem
+  title: Hadwiger-Nelson problem (chromatic number of the plane)
+  domain: mathematics
+  subdomain: discrete geometry / graph colouring
+  kind: problem
+  status: claimed
+  posed_by: Edward Nelson, Hugo Hadwiger
+  year_posed: 1950
+  summary: How many colours are needed to colour the plane so that no two points at distance 1 match? The answer
+    was known to be 5, 6 or 7 after Aubrey de Grey's 2018 five-chromatic unit-distance graph. OpenAI's October 2026
+    release claims that no 5-colouring exists, for arbitrary colourings and with a Lean formalization, which would
+    leave 6 or 7.
+  why_it_matters: It is a famous geometric colouring question whose answer may depend on the axioms of set theory.
+  events:
+  - date: 2018-04
+    kind: partial
+    who: Aubrey de Grey
+    url: https://arxiv.org/abs/1804.02385
+    note: Unit-distance graph needing 5 colours (arXiv 1804.02385), so the answer is at least 5; others confirmed
+      the computation with SAT solvers.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 158: manuscript dated 2026-09-23 claims every 5-colouring of the plane has a monochromatic unit
+      pair. The Lean scope note says the formal lower bound applies to arbitrary colourings, with no measurability
+      assumption.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem
+  - label: Gasarch blog post, 2026-10-11
+    url: https://blog.computationalcomplexity.org/2026/10/conjecture-that-i-thought-would-not-be.html
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - colouring
+  - unit-distance
+  - ai-proof
+  - lean
+  confidence: OpenAI repository catalogue and Lean scope note for family 158, the Gasarch post and the Wikipedia
+    article read 2026-11-26. Gasarch and the repository agree that the claim covers all colourings (a measurable
+    colouring appears only as a step in the proof). One web search found no independent check; the Wikipedia article
+    does not mention the claim.
+  last_verified: '2026-11-26'
+- id: happy-ending-problem
+  title: Happy ending problem (Erdős-Szekeres conjecture, Erdős problem 107)
+  domain: mathematics
+  subdomain: discrete geometry
+  kind: conjecture
+  status: open
+  posed_by: Paul Erdős, George Szekeres
+  year_posed: 1935
+  summary: Does every set of 2^(n-2) + 1 points in general position in the plane contain the vertices of a convex
+    n-gon? Known exactly for n <= 6; Andrew Suk proved 2^(n + o(n)) in 2016. A related 2024 SAT computation by Heule
+    and Scheucher showed every set of 30 points contains an empty hexagon.
+  why_it_matters: It is a founding problem of Ramsey-type discrete geometry.
+  prize:
+    amount: 500
+    currency: USD
+    usd_approx: 500
+    sponsor: Paul Erdős (bounty)
+    active: true
+    deadline: null
+    url: https://www.erdosproblems.com/
+  events:
+  - date: '2024'
+    kind: record
+    who: Marijn Heule, Manfred Scheucher
+    url: https://en.wikipedia.org/wiki/Happy_ending_problem
+    note: SAT proof that 30 points always contain an empty convex hexagon (a related variant).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Happy_ending_problem
+  in_catalogs:
+  - erdos-problems
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - convex-geometry
+  - ramsey-theory
+  confidence: teorth/erdosproblems lists problem 107 as 'falsifiable' with a 500 USD prize (fetched 2026-11-26).
+    Wikipedia read; one search found no 2026 change to the bounds.
+  last_verified: '2026-11-26'
+- id: hilbert-sixteenth-problem
+  title: Hilbert's sixteenth problem (limit cycles)
+  domain: mathematics
+  subdomain: dynamical systems / real algebraic geometry
+  kind: problem
+  status: claimed
+  posed_by: David Hilbert
+  year_posed: 1900
+  summary: The second part asks for an upper bound on the number of limit cycles of planar polynomial vector fields
+    of degree n; no bound is known for any n > 1. The first part, on the topology of real algebraic curves, is unsolved
+    for degree 8. OpenAI's October 2026 release claims a uniform bound depending only on the degree. The accompanying
+    Lean formalization covers a companion result on quintic Liénard systems, not the uniform bound.
+  why_it_matters: Limit cycles describe self-sustained oscillations, and the question has resisted attack since
+    1900; Smale listed it as his 13th problem.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 143: two manuscripts dated 2026-09-24 claim that the number of limit cycles is bounded by a constant
+      depending only on the degree, and that classical quintic Liénard systems have at most two. The Lean scope
+      note covers the Liénard statement only.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hilbert%27s_sixteenth_problem
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  in_catalogs:
+  - hilbert-problems
+  - smale-problems
+  - wikipedia-unsolved-math
+  tags:
+  - hilbert
+  - limit-cycles
+  - ai-proof
+  - lean
+  confidence: OpenAI repository catalogue and Lean scope note for family 143 and the Wikipedia article (edited 2026-10-07,
+    no mention of the claim) read 2026-11-26. One web search found no expert assessment.
+  last_verified: '2026-11-26'
+- id: hilbert-sixth-problem
+  title: Hilbert's sixth problem (axiomatizing physics; Boltzmann to fluids)
+  domain: mathematics
+  subdomain: mathematical physics / kinetic theory
+  kind: problem
+  status: partially_resolved
+  posed_by: David Hilbert
+  year_posed: 1900
+  summary: Hilbert asked for an axiomatic treatment of physics, including a rigorous passage from atomistic mechanics
+    to continuum equations. In March 2025 Yu Deng, Zaher Hani and Xiao Ma derived the compressible Euler and incompressible
+    Navier-Stokes-Fourier equations from hard-sphere particle dynamics, completing the particle-to-fluid chain for
+    dilute gases.
+  why_it_matters: It links Newtonian particle dynamics, Boltzmann's kinetic equation and fluid equations in one
+    rigorous chain, at least for idealized gases.
+  events:
+  - date: '2025-03-03'
+    kind: preprint
+    who: Yu Deng, Zaher Hani, Xiao Ma
+    url: https://arxiv.org/abs/2503.01800
+    note: arXiv 2503.01800 derives the compressible Euler and incompressible Navier-Stokes-Fourier equations from
+      hard-sphere dynamics via the Boltzmann equation.
+  - date: '2025-04-07'
+    kind: update
+    who: Shan Gao
+    url: https://arxiv.org/abs/2504.06297
+    note: Comment arguing that the result covers dilute gases only and that Hilbert's broader programme is open.
+  - date: '2026-07-23'
+    kind: award
+    who: Yu Deng
+    url: https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2026
+    note: Fields Medal 2026; the citation names the rigorous derivation of the Boltzmann equation from hard-sphere
+      dynamics for rarefied gases (recognition award, not an inducement prize).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hilbert%27s_sixth_problem
+  - label: Quanta Magazine, June 2025
+    url: https://www.quantamagazine.org/epic-effort-to-ground-physics-in-math-opens-up-the-secrets-of-time-20250611/
+  - label: arXiv 2503.01800
+    url: https://arxiv.org/abs/2503.01800
+  in_catalogs:
+  - hilbert-problems
+  - wikipedia-unsolved-physics
+  tags:
+  - hilbert
+  - kinetic-theory
+  - fluid-dynamics
+  confidence: arXiv records (2503.01800 has no journal reference), the IMU Fields Medals 2026 page and Wikipedia
+    read 2026-11-26; one search found no journal publication of the 2025 paper. The medal date is the day of the
+    IMU announcement as archived by Wikipedia. Hilbert's problem is broad, so partially_resolved is a judgment call.
+  last_verified: '2026-11-26'
+- id: hilbert-smith-conjecture
+  title: Hilbert-Smith conjecture
+  domain: mathematics
+  subdomain: topology / topological groups
+  kind: conjecture
+  status: claimed
+  posed_by: David Hilbert (fifth problem), Paul Smith
+  summary: If a locally compact group acts faithfully and continuously on a connected manifold, must it be a Lie
+    group? Known in dimensions up to 3. OpenAI's October 2026 release includes a manuscript claiming all finite
+    dimensions; the OpenAI catalogue lists no Lean formalization for it. According to Wikipedia, a separate Lean
+    proof was entered in the Palomar Registry on 2026-10-16.
+  why_it_matters: It is the main surviving form of Hilbert's fifth problem on the structure of transformation groups.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 304: manuscript dated 2026-09-23 claims the conjecture in every finite dimension for second-countable
+      groups and manifolds. No Lean formalization is listed for this family.'
+  - date: '2026-10-16'
+    kind: formalized
+    url: https://en.wikipedia.org/wiki/Hilbert%E2%80%93Smith_conjecture
+    note: Wikipedia cites a Palomar Registry entry titled "Hilbert-Smith and p-adic exclusion with second countability"
+      as a separate Lean proof. The article does not say who registered it.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hilbert%E2%80%93Smith_conjecture
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  in_catalogs:
+  - hilbert-problems
+  - wikipedia-unsolved-math
+  tags:
+  - hilbert
+  - topological-groups
+  - ai-proof
+  confidence: OpenAI repository catalogue for family 304 and the Wikipedia article read 2026-11-26. The Palomar
+    Registry page did not load, so the Lean entry is reported from Wikipedia only. One web search found no expert
+    assessment.
+  last_verified: '2026-11-26'
+- id: hilbert-tenth-problem-number-rings
+  title: Hilbert's tenth problem for rings of integers of number fields
+  domain: mathematics
+  subdomain: logic / number theory
+  kind: problem
+  status: resolved
+  posed_by: Jan Denef, Leonard Lipshitz (conjecture)
+  summary: Is Hilbert's tenth problem undecidable over the ring of integers of every number field? Peter Koymans
+    and Carlo Pagano posted a proof in December 2024, using elliptic curves whose rank does not grow in certain
+    quadratic extensions. Levent Alpöge, Manjul Bhargava, Wei Ho and Ari Shnidman gave an independent proof in January
+    2025, published in Inventiones Mathematicae in December 2025.
+  why_it_matters: It completes the negative answer to Hilbert's tenth problem across all rings of algebraic integers.
+  events:
+  - date: '2024-12-02'
+    kind: preprint
+    who: Peter Koymans, Carlo Pagano
+    url: https://arxiv.org/abs/2412.01768
+    note: '"Hilbert''s tenth problem via additive combinatorics" (arXiv 2412.01768): negative answer for every infinite
+      ring finitely generated over the integers. Third version posted 2025-11-24; no journal reference on arXiv.'
+  - date: '2025-01-30'
+    kind: preprint
+    who: Levent Alpöge, Manjul Bhargava, Wei Ho, Ari Shnidman
+    url: https://arxiv.org/abs/2501.18774
+    note: 'Independent proof by a different method: "Rank stability in quadratic extensions and Hilbert''s tenth
+      problem for the ring of integers of a number field" (arXiv 2501.18774).'
+  - date: 2025-12
+    kind: accepted
+    who: Levent Alpöge, Manjul Bhargava, Wei Ho, Ari Shnidman
+    url: https://doi.org/10.1007/s00222-025-01392-3
+    note: The Alpöge-Bhargava-Ho-Shnidman paper appears in Inventiones Mathematicae 243, pages 1129-1139.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hilbert%27s_tenth_problem
+  - label: Koymans and Pagano preprint
+    url: https://arxiv.org/abs/2412.01768
+  - label: Alpöge, Bhargava, Ho, Shnidman in Inventiones Mathematicae
+    url: https://doi.org/10.1007/s00222-025-01392-3
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - hilbert
+  - decidability
+  - recent-result
+  confidence: Both arXiv listings read and the Inventiones record confirmed through Crossref 2026-11-26. Status
+    changed to resolved because an independent proof of the same statement is published in a refereed journal. I
+    found no journal reference for the Koymans-Pagano paper itself (one web search).
+  last_verified: '2026-11-26'
+- id: hilbert-tenth-problem-rationals
+  title: Hilbert's tenth problem over the rationals
+  domain: mathematics
+  subdomain: logic / number theory
+  kind: problem
+  status: claimed
+  posed_by: extension of Hilbert's tenth problem
+  summary: Is there an algorithm that decides whether a polynomial equation with integer coefficients has a rational
+    solution? Hilbert's original question over the integers was answered negatively in 1970. OpenAI's October 2026
+    release includes a manuscript claiming the rational case is undecidable too, without a Lean formalization. Zhi-Wei
+    Sun posted follow-up work on 2026-10-14 that takes the result as its starting point; no independent verification
+    has been published.
+  why_it_matters: The rational case governs decidability for rational points on varieties, a central object of arithmetic
+    geometry.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 004: manuscript claiming undecidability over Q, first dated 2026-09-24 and made public with the
+      collection on 2026-10-06; the current version, dated 2026-10-06, only updates citations. No Lean formalization.'
+  - date: '2026-10-14'
+    kind: preprint
+    who: Zhi-Wei Sun
+    url: https://arxiv.org/abs/2610.20691
+    note: '"48 unknowns for Hilbert''s tenth problem over the rationals" (arXiv 2610.20691, third version 2026-11-11)
+      builds on the OpenAI result and reduces the number of unknowns from 86 to 48.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Hilbert's tenth problem
+    url: https://en.wikipedia.org/wiki/Hilbert%27s_tenth_problem
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Sun, 48 unknowns for Hilbert's tenth problem over the rationals
+    url: https://arxiv.org/abs/2610.20691
+  - label: MathWorld entry
+    url: https://mathworld.wolfram.com/HilbertsTenthProblem.html
+  in_catalogs:
+  - hilbert-problems
+  - wikipedia-unsolved-math
+  tags:
+  - hilbert
+  - decidability
+  - ai-proof
+  confidence: OpenAI repository catalogue and manuscript READMEs (both versions), the Sun arXiv listing and the
+    Wikipedia article read 2026-11-26. One web search found no expert verification. The MathWorld link was not re-read.
+  last_verified: '2026-11-26'
+- id: hilbert-twelfth-problem
+  title: Hilbert's twelfth problem (Kronecker Jugendtraum)
+  domain: mathematics
+  subdomain: algebraic number theory
+  kind: problem
+  status: partially_resolved
+  posed_by: David Hilbert
+  year_posed: 1900
+  summary: Extend the Kronecker-Weber theorem by finding explicit analytic functions whose special values generate
+    the abelian extensions of any number field. It is known for the rationals, imaginary quadratic and CM fields,
+    and Samit Dasgupta and Mahesh Kakde gave a construction for totally real fields via the Brumer-Stark conjecture.
+    The general case is open.
+  why_it_matters: An explicit class field theory for every number field would be a central structural result in
+    number theory.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hilbert%27s_twelfth_problem
+  in_catalogs:
+  - hilbert-problems
+  - wikipedia-unsolved-math
+  tags:
+  - hilbert
+  - class-field-theory
+  confidence: One web search run 2026-11-26 found partial 2026 preprints on the real quadratic case and no resolution
+    of the general problem; the OpenAI October 2026 collection has no entry on it. The Wikipedia article was not
+    re-read.
+  last_verified: '2026-11-26'
+- id: hodge-conjecture
+  title: Hodge conjecture
+  domain: mathematics
+  subdomain: algebraic geometry
+  kind: conjecture
+  status: open
+  posed_by: W. V. D. Hodge
+  year_posed: 1950
+  summary: On a projective complex manifold, is every rational Hodge class a rational combination of classes of
+    algebraic cycles? OpenAI's October 2026 release claims the case of CM abelian varieties, and withdrew three
+    related Hodge and K3 manuscripts a day after release because of a sign error.
+  why_it_matters: It would tie topology to algebraic geometry by saying which cohomology classes come from subvarieties.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Clay Mathematics Institute
+    active: true
+    deadline: null
+    conditions: Published in a qualifying journal, two years of acceptance, then CMI review.
+    url: https://www.claymath.org/millennium/hodge-conjecture/
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: Family 032 claims the rational Hodge conjecture for every complex CM abelian variety (special case). Lean
+      formalization added 2026-10-26 and adjusted 2026-10-29.
+  - date: '2026-10-07'
+    kind: retracted
+    who: OpenAI
+    ai_involved: true
+    url: https://raw.githubusercontent.com/openai/math/main/history.md
+    note: Withdrew three manuscripts, including the Hodge conjecture for products of K3 surfaces, after a sign error.
+  ai_involvement: assisted
+  links:
+  - label: Clay problem page
+    url: https://www.claymath.org/millennium/hodge-conjecture/
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hodge_conjecture
+  - label: openai/math history
+    url: https://github.com/openai/math/blob/main/history.md
+  in_catalogs:
+  - clay-millennium
+  - wikipedia-unsolved-math
+  tags:
+  - millennium
+  - algebraic-cycles
+  confidence: openai/math README, CONTENTS.md (family 032) and history.md read 2026-11-26. One search found no independent
+    confirmation of the CM claim and no reported gap in it. General conjecture open; Clay page live.
+  last_verified: '2026-11-26'
+- id: hopf-problem-s6
+  title: Complex structure on the 6-sphere (Hopf problem)
+  domain: mathematics
+  subdomain: complex geometry
+  kind: problem
+  status: under_review
+  posed_by: Heinz Hopf
+  summary: Does the 6-sphere admit an integrable complex structure? It carries an almost complex structure from
+    the octonions, and claimed answers since the 1940s have failed. On 2026-08-23 Levent Alpöge posted a manuscript
+    of over 100 pages, produced with an internal version of Claude, that constructs one. Boris Alexeev then worked
+    on a Lean formalization and Philip Engel posted a self-contained proof on 2026-09-29; no journal has accepted
+    the result.
+  why_it_matters: It is the last sphere for which the existence of a complex structure is unknown.
+  events:
+  - date: '2026-08-23'
+    kind: claim
+    who: Levent Alpöge
+    ai_involved: true
+    url: https://www.scientificamerican.com/article/ai-solves-79-year-old-math-mystery-of-six-dimensional-spheres/
+    note: Manuscript (108 pages per Wikipedia) giving a construction of a complex structure on S^6, generated with
+      an internal version of Claude under his direction.
+  - date: 2026-08
+    kind: formalized
+    who: Boris Alexeev
+    url: https://www.scientificamerican.com/article/ai-solves-79-year-old-math-mystery-of-six-dimensional-spheres/
+    note: Scientific American reports that he formalized the proof in Lean around 2026-08-27; Wikipedia says he
+      formalized parts of it.
+  - date: '2026-09-24'
+    kind: update
+    who: Robert Bryant, Ilka Agricola (quoted)
+    url: https://www.scientificamerican.com/article/ai-solves-79-year-old-math-mystery-of-six-dimensional-spheres/
+    note: 'Scientific American: Robert Bryant says there "seems to be an emerging consensus that the construction
+      is plausible"; Ilka Agricola says the community must verify the claim; the article calls the result unverified.'
+  - date: '2026-09-29'
+    kind: preprint
+    who: Philip Engel
+    url: https://arxiv.org/abs/2609.38442
+    note: '"Complex structures on S^6" (arXiv 2609.38442) describes the geometric ideas of the construction and
+      gives a self-contained proof.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Hopf problem
+    url: https://en.wikipedia.org/wiki/Hopf_problem
+  - label: Scientific American, 2026-09-24
+    url: https://www.scientificamerican.com/article/ai-solves-79-year-old-math-mystery-of-six-dimensional-spheres/
+  - label: Engel, Complex structures on S^6
+    url: https://arxiv.org/abs/2609.38442
+  - label: Wikipedia, Almost complex manifold
+    url: https://en.wikipedia.org/wiki/Almost_complex_manifold
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - complex-geometry
+  - ai-proof
+  confidence: Scientific American article, Engel arXiv listing and the Wikipedia article read 2026-11-26, plus one
+    web search. Status changed from claimed to under_review because a Lean formalization by a third party and an
+    independent written proof exist, while no journal acceptance or explicit community verdict was found. I did
+    not locate the manuscript or the Lean repository themselves; sources differ on whether the formalization covers
+    the whole proof.
+  last_verified: '2026-11-26'
+- id: inscribed-square-problem
+  title: Inscribed square problem (Toeplitz' conjecture)
+  domain: mathematics
+  subdomain: geometric topology
+  kind: problem
+  status: partially_resolved
+  posed_by: Otto Toeplitz
+  year_posed: 1911
+  summary: Does every Jordan curve contain four points forming a square? It is known for convex, piecewise analytic
+    and smooth curves, and for some Lipschitz classes; Greene and Lobb's 2024 preprint extended the Lipschitz case
+    to constant below 1 + sqrt(2). The general continuous case is open.
+  why_it_matters: It is a test of how far topological methods reach for arbitrary continuous curves.
+  events:
+  - date: '2024'
+    kind: partial
+    who: Joshua Greene, Andrew Lobb
+    url: https://en.wikipedia.org/wiki/Inscribed_square_problem
+    note: Preprint proving the case of curves with Lipschitz constant below 1 + sqrt(2).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Inscribed_square_problem
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - jordan-curves
+  - topology
+  confidence: Wikipedia read 2026-11-26; one search found no 2025-26 result on the general continuous case.
+  last_verified: '2026-11-26'
+- id: invariant-subspace-problem
+  title: Invariant subspace problem
+  domain: mathematics
+  subdomain: functional analysis / operator theory
+  kind: problem
+  status: open
+  posed_by: John von Neumann (origins)
+  summary: Does every bounded operator on a separable infinite-dimensional complex Hilbert space have a nontrivial
+    closed invariant subspace? Counterexamples exist on some Banach spaces (Enflo, Read). Per Enflo (May 2023) and
+    Charles Neville (July 2023) posted preprints claiming the Hilbert-space case, neither accepted. OpenAI's 2026
+    release claims a counterexample to the related hyperinvariant subspace problem.
+  why_it_matters: It is the central structural question about linear operators on Hilbert space.
+  events:
+  - date: '2023-05-24'
+    kind: claim
+    who: Per Enflo
+    url: https://arxiv.org/abs/2305.15442
+    note: arXiv preprint 2305.15442 claiming a positive solution for Hilbert spaces (revised 2024-04-06); not published.
+  - date: '2023-07-17'
+    kind: claim
+    who: Charles W. Neville
+    url: https://arxiv.org/abs/2307.08176
+    note: Independent arXiv preprint 2307.08176 claiming the separable Hilbert-space case; not published.
+  - date: '2026-10-06'
+    kind: update
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: Family 293 claims an operator with no nontrivial hyperinvariant subspace, a related but different question
+      (Lean file listed).
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Invariant_subspace_problem
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - operator-theory
+  - hilbert-space
+  confidence: arXiv records of both 2023 preprints (neither has a journal reference) and openai/math CONTENTS.md
+    read 2026-11-26. One search found a 2025 survey still treating the Hilbert-space case as unsolved and no acceptance
+    of either claim. I kept status open; 'claimed' would also be defensible.
+  last_verified: '2026-11-26'
+- id: inverse-galois-problem
+  title: Inverse Galois problem
+  domain: mathematics
+  subdomain: algebraic number theory
+  kind: problem
+  status: open
+  posed_by: David Hilbert, Emmy Noether (early work)
+  summary: Is every finite group the Galois group of some Galois extension of the rationals? Solvable groups (Shafarevich)
+    and many simple groups are known. In August 2026 Xiaoyu Huang, Blake Jackson, Kyu-Hwan Lee, Bjorn Poonen, Rachel
+    Pries and Shaowu Zhang posted a paper realizing the Mathieu group M23, the last sporadic simple group not known
+    to occur over Q. Among the 25,000 transitive groups of degree 24, only 286 had been realized as of June 2026.
+  why_it_matters: It asks whether the symmetry groups of polynomial equations over Q include every finite group.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Inverse_Galois_problem
+  - label: Huang et al., M23 over Q
+    url: https://math.mit.edu/~poonen/papers/M23.pdf
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - galois-theory
+  confidence: Wikipedia and the M23 paper (current PDF dated 2026-10-04; first version dated 2026-08-08 per Wikipedia)
+    read 2026-11-26, including its 'Use of AI' section. Epoch AI's log of 2026-08-11 classes the M23 result as solved
+    by humans. The general problem is open.
+  last_verified: '2026-11-26'
+  events:
+  - date: 2026-08
+    kind: partial
+    who: Xiaoyu Huang, Blake Jackson, Kyu-Hwan Lee, Bjorn Poonen, Rachel Pries, Shaowu Zhang
+    ai_involved: true
+    url: https://math.mit.edu/~poonen/papers/M23.pdf
+    note: Paper 'The Mathieu group M23 is a Galois group over Q' with an explicit degree-23 polynomial. The authors
+      state that AI systems sped up the computations and that the final polynomial was checked in Magma and PARI/GP
+      without AI. Not yet peer reviewed.
+- id: irrationality-catalan-constant
+  title: Irrationality of Catalan's constant
+  domain: mathematics
+  subdomain: transcendental number theory
+  kind: problem
+  status: claimed
+  summary: Is Catalan's constant G = 1 - 1/9 + 1/25 - ... irrational? It was a standard open example alongside Euler's
+    constant. OpenAI's October 2026 release claims a proof, with a Lean formalization of the irrationality statement.
+    A separate proof claimed by Zhi-Wei Sun in September 2026 was called incomplete in a note by Dane Wachs.
+  why_it_matters: Irrationality proofs for natural constants are rare, and this one would be the first for a value
+    of a Dirichlet L-function at 2 of this type.
+  events:
+  - date: '2026-09-03'
+    kind: claim
+    who: Zhi-Wei Sun
+    url: https://arxiv.org/abs/2609.04176
+    note: Preprint "Catalan's constant is irrational" (arXiv 2609.04176, one version, not withdrawn) claiming a
+      proof.
+  - date: '2026-09-16'
+    kind: update
+    who: Dane Wachs
+    url: https://arxiv.org/abs/2609.22339
+    note: Note (arXiv 2609.22339) arguing that the main estimate in Sun's preprint is not justified, so that proof
+      is incomplete.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 005: manuscript "Catalan''s constant is irrational", dated 2026-09-24. The Lean scope note says
+      the formal theorem is the irrationality of G.'
+  ai_involvement: primary
+  links:
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Wikipedia, Catalan's constant
+    url: https://en.wikipedia.org/wiki/Catalan%27s_constant
+  - label: Wachs, note on a claimed proof (arXiv 2609.22339)
+    url: https://arxiv.org/abs/2609.22339
+  in_catalogs: []
+  tags:
+  - irrationality
+  - constants
+  - ai-proof
+  - lean
+  confidence: OpenAI repository catalogue and Lean scope note for family 005, the Wachs arXiv listing and the Wikipedia
+    article read 2026-11-26. Sun's and Wachs's arXiv listings were read, not the papers themselves. One web search
+    found no outside assessment of the OpenAI proof.
+  last_verified: '2026-11-26'
+- id: irrationality-euler-gamma
+  title: Irrationality of the Euler-Mascheroni constant
+  domain: mathematics
+  subdomain: transcendental number theory
+  kind: problem
+  status: open
+  posed_by: Leonhard Euler (constant)
+  summary: Is Euler's constant gamma, about 0.5772, irrational? It has been computed to over a trillion digits and
+    any rational expression would need an enormous denominator, but no proof is known.
+  why_it_matters: Gamma appears throughout analysis and number theory, yet even its irrationality is out of reach.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Euler's constant
+    url: https://en.wikipedia.org/wiki/Euler%27s_constant
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - irrationality
+  - constants
+  confidence: Wikipedia read 2026-11-26; one search found unrefereed 2026 preprints and no accepted proof.
+  last_verified: '2026-11-26'
+- id: jacobian-conjecture
+  title: Jacobian conjecture
+  domain: mathematics
+  subdomain: algebraic geometry / polynomial maps
+  kind: conjecture
+  status: refuted
+  posed_by: Ott-Heinrich Keller
+  year_posed: 1939
+  summary: If a polynomial map from k^n to itself in characteristic zero has constant nonzero Jacobian determinant,
+    must it have a polynomial inverse? On 2026-07-19 Levent Alpöge presented an explicit counterexample in three
+    variables, credited to the model Claude Fable 5, and an independent Isabelle/HOL formalization extends it to
+    every dimension n >= 3. The two-variable case is open.
+  why_it_matters: It was one of Smale's problems and a central question in affine algebraic geometry for most of
+    a century; the plane case is still a major open problem.
+  events:
+  - date: '2026-07-19'
+    kind: refuted
+    who: Levent Alpöge
+    ai_involved: true
+    url: https://en.wikipedia.org/wiki/Jacobian_conjecture
+    note: Explicit noninjective polynomial map of C^3 with constant Jacobian determinant -2, credited by Alpöge
+      to Claude Fable 5.
+  - date: '2026-07-20'
+    kind: formalized
+    who: Arthur Freitas Ramos, David Barros Hulak, Ruy de Queiroz
+    url: https://isa-afp.org/entries/Jacobian_Counterexample.html
+    note: Isabelle/HOL check of the map and padded counterexamples in every dimension at least 3.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Jacobian_conjecture
+  - label: Archive of Formal Proofs entry
+    url: https://isa-afp.org/entries/Jacobian_Counterexample.html
+  - label: Gao, Counterexamples in dimensions greater than two (arXiv 2608.00222)
+    url: https://arxiv.org/abs/2608.00222
+  in_catalogs:
+  - smale-problems
+  - wikipedia-unsolved-math
+  tags:
+  - polynomial-maps
+  - ai-proof
+  - counterexample
+  - recent-result
+  confidence: Wikipedia, the Archive of Formal Proofs entry (dated 2026-07-20) and arXiv record 2608.00222 read
+    2026-11-26. Alpöge's post has a timestamp of 2026-07-20 02:19 UTC, so sources give either 19 or 20 July; I kept
+    19 July as on Wikipedia. One search found no paper by Alpöge and no journal publication; the refutation for
+    n >= 3 rests on the formal check and on a map anyone can verify by computer algebra. The n = 2 case is open.
+  last_verified: '2026-11-26'
+- id: kakeya-conjecture
+  title: Kakeya set conjecture
+  domain: mathematics
+  subdomain: harmonic analysis / geometric measure theory
+  kind: conjecture
+  status: partially_resolved
+  posed_by: Abram Besicovitch, Soichi Kakeya (origins)
+  year_posed: 1971
+  summary: Must a set in R^n containing a unit segment in every direction have Hausdorff and Minkowski dimension
+    n? Hong Wang and Joshua Zahl proved the three-dimensional case in February 2025, work cited in Wang's 2026 Fields
+    Medal. OpenAI claims four dimensions (October 2026) and, via a claimed proof of the local smoothing conjecture,
+    all dimensions (2026-10-26).
+  why_it_matters: Kakeya underlies the restriction, Bochner-Riesz and local smoothing conjectures in Fourier analysis.
+  events:
+  - date: '2025-02-24'
+    kind: preprint
+    who: Hong Wang, Joshua Zahl
+    url: https://arxiv.org/abs/2502.17655
+    note: Proof of the Kakeya set conjecture in three dimensions.
+  - date: 2026-03
+    kind: accepted
+    who: Larry Guth (Bourbaki seminar)
+    url: https://www.bourbaki.fr/TEXTES/Exp1251-Guth.pdf
+    note: Bourbaki survey treats the 3D proof as established.
+  - date: '2026-07-23'
+    kind: award
+    who: Hong Wang
+    url: https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2026
+    note: Fields Medal 2026; the citation names advances on the Kakeya problem in three dimensions (recognition
+      award).
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://www.scientificamerican.com/article/openai-unleashes-hundreds-more-math-results-upon-a-field-already-in-shock/
+    note: Family 074 claims the four-dimensional Hausdorff-dimension case and the three-dimensional maximal conjecture;
+      no Lean file listed.
+  - date: '2026-10-26'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://raw.githubusercontent.com/openai/math/main/history.md
+    note: Claimed proof of Sogge's local smoothing conjecture in all dimensions (family 079, Lean file listed),
+      which would imply the Kakeya maximal and dimension conjectures.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia, Kakeya set
+    url: https://en.wikipedia.org/wiki/Kakeya_set
+  - label: Quanta Magazine, March 2025
+    url: https://www.quantamagazine.org/once-in-a-century-proof-settles-maths-kakeya-conjecture-20250314/
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - harmonic-analysis
+  - recent-result
+  - ai-proof
+  confidence: arXiv record 2502.17655 (no journal reference), the Bourbaki exposé, the IMU Fields Medals 2026 page,
+    and openai/math history.md and CONTENTS.md read 2026-11-26. One search found no journal publication of the 3D
+    proof and no independent check of the OpenAI claims. Three dimensions is treated as settled; higher dimensions
+    rest on unverified AI claims.
+  last_verified: '2026-11-26'
+- id: kaplansky-zero-divisor-conjecture
+  title: Kaplansky's zero-divisor conjecture
+  domain: mathematics
+  subdomain: group rings
+  kind: conjecture
+  status: claimed
+  posed_by: Irving Kaplansky
+  year_posed: 1956
+  summary: For a torsion-free group G and field K, is the group ring K[G] free of zero divisors? Giles Gardam disproved
+    the companion unit conjecture in 2021. OpenAI's October 2026 release claims a finitely presented torsion-free
+    group whose group algebra over F_2 has zero divisors, with a Lean formalization, and separate counterexamples
+    to direct finiteness and Gottschalk's surjunctivity conjecture. S. V. Ivanov posted a preprint on 2026-10-13
+    extending the characteristic-two case to every odd characteristic.
+  why_it_matters: The Kaplansky conjectures connect group theory, ring theory and operator algebras.
+  events:
+  - date: '2021-02-23'
+    kind: update
+    who: Giles Gardam
+    url: https://arxiv.org/abs/2102.11818
+    note: Counterexample to the related unit conjecture in characteristic 2 (arXiv 2102.11818, later in Annals of
+      Mathematics). The zero-divisor conjecture itself was not affected.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 196: manuscript dated 2026-09-23 claims a counterexample to the zero-divisor conjecture over F_2;
+      the Lean scope note covers that statement. Family 197 claims counterexamples to direct finiteness and surjunctivity.'
+  - date: '2026-10-13'
+    kind: preprint
+    who: S. V. Ivanov
+    url: https://arxiv.org/abs/2610.17662
+    note: '"Zero divisors in group algebras of torsion-free groups in odd characteristic" (arXiv 2610.17662) extends
+      a recent characteristic-two result to every odd prime; the characteristic-zero case is stated as open.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Kaplansky's conjectures
+    url: https://en.wikipedia.org/wiki/Kaplansky%27s_conjectures
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Ivanov preprint (arXiv 2610.17662)
+    url: https://arxiv.org/abs/2610.17662
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - group-rings
+  - counterexample
+  - ai-proof
+  confidence: OpenAI repository catalogue and Lean scope notes for families 196 and 197, the Ivanov arXiv listing
+    and the Wikipedia article (not updated with the claim) read 2026-11-26. One web search found no independent
+    verification. The year 1956 for the conjecture was not checked against a source.
+  last_verified: '2026-11-26'
+- id: kervaire-invariant-126
+  title: Kervaire invariant one problem in dimension 126
+  domain: mathematics
+  subdomain: algebraic topology
+  kind: problem
+  status: under_review
+  summary: Which dimensions carry framed manifolds with Kervaire invariant one? Hill, Hopkins and Ravenel (2009)
+    left only dimension 126 open. Weinan Lin, Guozhen Wang and Zhouli Xu announced in May 2024, with a December
+    2024 preprint, that such manifolds exist in dimension 126. The arXiv listing shows no journal reference as of
+    November 2026.
+  why_it_matters: It closes a decades-old question about exotic spheres and the stable homotopy groups of spheres.
+  events:
+  - date: '2024-05-30'
+    kind: claim
+    who: Weinan Lin, Guozhen Wang, Zhouli Xu
+    url: https://en.wikipedia.org/wiki/Kervaire_invariant
+    note: Existence in dimension 126 announced in a Princeton seminar talk by Xu.
+  - date: '2024-12-14'
+    kind: preprint
+    who: Weinan Lin, Guozhen Wang, Zhouli Xu
+    url: https://arxiv.org/abs/2412.10879
+    note: '"On the Last Kervaire Invariant Problem" (arXiv 2412.10879, 66 pages; second version 2025-02-22). No
+      journal reference on arXiv. Wikipedia reports that one author said in May 2026 the paper had been peer reviewed.'
+  - date: '2026-10-06'
+    kind: update
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: Family 309 of the OpenAI collection (manuscript dated 2026-09-24, no Lean formalization listed) claims
+      the odd-primary analogue at p = 3. That is a different question from dimension 126.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Kervaire_invariant
+  - label: Lin, Wang, Xu preprint
+    url: https://arxiv.org/abs/2412.10879
+  - label: Quanta Magazine, May 2025
+    url: https://www.quantamagazine.org/dimension-126-contains-strangely-twisted-shapes-mathematicians-prove-20250505/
+  in_catalogs: []
+  tags:
+  - homotopy-theory
+  - recent-result
+  confidence: arXiv listing and Wikipedia article read 2026-11-26; one web search found no journal publication.
+    Wikipedia describes the case as settled in its lead and as still needing peer review in its body. Status kept
+    at under_review for lack of a published acceptance. The Quanta link is taken from the Wikipedia references and
+    was not re-read.
+  last_verified: '2026-11-26'
+- id: kissing-number-problem
+  title: Kissing number problem
+  domain: mathematics
+  subdomain: discrete geometry
+  kind: problem
+  status: open
+  summary: How many non-overlapping unit spheres can touch a central unit sphere in n dimensions? Exact values are
+    known only in dimensions 1-4, 8 and 24; elsewhere there are only upper and lower bounds. In 2026 the lower bounds
+    rose in dimension 11 (604, found by AI agents on the EinsteinArena platform), dimension 12 (841), dimension
+    19 (11948) and several dimensions from 25 up.
+  why_it_matters: Kissing configurations are linked to sphere packing, codes and lattices.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Kissing_number
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - sphere-packing
+  - computation
+  confidence: Wikipedia's table and the arXiv records of the four listed preprints read 2026-11-26; all are unrefereed
+    as far as the records show. One search also found October 2026 preprints for dimensions 32 to 39 and an autonomous-agent
+    paper (arXiv 2611.03682, 2609.35051), not listed as events. The problem is open outside dimensions 1-4, 8 and
+    24.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-03-11'
+    kind: record
+    who: Boon Suan Ho
+    url: https://arxiv.org/abs/2603.10425
+    note: Preprint proving a lower bound of 11948 in dimension 19 (arXiv 2603.10425).
+  - date: '2026-06-09'
+    kind: record
+    who: Federico Bianchi, Yongchan Kwon, Aneesh Pappu, James Zou
+    ai_involved: true
+    url: https://arxiv.org/abs/2606.10402
+    note: Preprint reporting that AI agents on the EinsteinArena platform raised the dimension-11 lower bound from
+      593 to 604 (arXiv 2606.10402).
+  - date: '2026-06-17'
+    kind: record
+    who: Rustem Takhanov, Zhenisbek Assylbekov, Stanislav Yun
+    url: https://arxiv.org/abs/2606.18984
+    note: Preprint giving a kissing arrangement of 841 spheres in dimension 12 (arXiv 2606.18984).
+  - date: '2026-09-18'
+    kind: record
+    who: Rustem Takhanov, Stanislav Yun
+    url: https://arxiv.org/abs/2609.21591
+    note: Preprint with new lower bounds in dimensions 25 to 31 (arXiv 2609.21591).
+- id: landau-siegel-zeros
+  title: Landau-Siegel zeros (exceptional zeros)
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: problem
+  status: under_review
+  summary: Can a Dirichlet L-function of a real character have a real zero exceptionally close to s = 1? Ruling
+    such zeros out was long regarded as the bane of analytic number theory. OpenAI's October 2026 release claims
+    proofs that they do not exist, one of them formalized in Lean, and William Banks, Bryce Kerr, Ben Green and
+    Terence Tao have since posted simplified accounts of the argument. No journal has published the result; Levent
+    Alpöge's GRH claim of November 2026 would also exclude such zeros.
+  why_it_matters: Siegel zeros are the obstruction to effective bounds for class numbers and primes in progressions.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 003: the manuscript "Uniform exclusion of Landau-Siegel zeros", dated 2026-10-01, claims 1 - beta
+      >= c / log q for every real zero, with a Lean formalization. The quasi-Riemann-hypothesis manuscripts in the
+      same family would also exclude such zeros.'
+  - date: '2026-10-11'
+    kind: preprint
+    who: William D. Banks
+    url: https://arxiv.org/abs/2610.15483
+    note: '"On the OpenAI proof that Landau-Siegel zeros do not exist" (arXiv 2610.15483): a detailed, direct proof
+      of the claim with explicit constants.'
+  - date: '2026-10-15'
+    kind: preprint
+    who: Bryce Kerr
+    url: https://arxiv.org/abs/2610.21099
+    note: '"A simpler proof that there are no Landau-Siegel zeros" (arXiv 2610.21099), simplifying the OpenAI proof.'
+  - date: '2026-10-17'
+    kind: preprint
+    who: Ben Green
+    url: https://hexagonmath.org/2610.00311v2
+    note: '"On Landau-Siegel zeros", posted on the Hexagon preprint server.'
+  - date: '2026-10-19'
+    kind: update
+    who: Terence Tao
+    url: https://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/
+    note: Blog sketch of the non-existence proof following Green's formulation. Tao writes that the arguments "are
+      still in the process of being fully digested".
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Siegel_zero
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Banks preprint
+    url: https://arxiv.org/abs/2610.15483
+  - label: Tao blog sketch, 2026-10-19
+    url: https://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - l-functions
+  - ai-proof
+  confidence: OpenAI repository catalogue and Lean scope note for family 003, the Banks and Kerr arXiv listings,
+    Tao's post and the Wikipedia article read 2026-11-26. Several analytic number theorists have rewritten the proof,
+    and I found no dissent, but also no journal publication or explicit statement of acceptance, so the status stays
+    under_review. The Green link is taken from the Wikipedia references and was not opened.
+  last_verified: '2026-11-26'
+- id: langlands-functoriality
+  title: Langlands functoriality conjecture
+  domain: mathematics
+  subdomain: number theory / representation theory
+  kind: conjecture
+  status: open
+  posed_by: Robert Langlands
+  year_posed: 1967
+  summary: Functoriality predicts that maps between L-groups induce transfers of automorphic representations between
+    reductive groups, and with reciprocity forms the core of the Langlands program. Many cases are known (base change,
+    symmetric powers for GL(2), endoscopic transfer), but the general conjecture is open. OpenAI's 2026 release
+    claims some function-field and generic Ramanujan results.
+  why_it_matters: It would unify large parts of number theory, including modularity theorems of the kind behind
+    Fermat's Last Theorem.
+  events:
+  - date: '2026-10-06'
+    kind: update
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: Family 014 claims restricted geometric Langlands over finite-field curves and Ramanujan bounds for generic
+      cuspidal representations of some exceptional groups over function fields. These are related results, not a
+      claim of functoriality.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia, Langlands program
+    url: https://en.wikipedia.org/wiki/Langlands_program
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - langlands
+  - automorphic-forms
+  confidence: Wikipedia and openai/math CONTENTS.md (family 014) read 2026-11-26. One search found no general proof
+    and no independent check of the OpenAI manuscripts. General conjecture open.
+  last_verified: '2026-11-26'
+- id: legendre-conjecture
+  title: Legendre's conjecture
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: conjecture
+  status: open
+  posed_by: Adrien-Marie Legendre
+  summary: Is there always a prime between n^2 and (n+1)^2? It would follow from strong prime-gap bounds that even
+    the Riemann hypothesis does not supply.
+  why_it_matters: It is one of Landau's four 1912 problems on primes and a benchmark for prime-gap methods.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Legendre%27s_conjecture
+  in_catalogs:
+  - landau-problems
+  - wikipedia-unsolved-math
+  tags:
+  - primes
+  - prime-gaps
+  confidence: Wikipedia read 2026-11-26; neither AI repository lists it, and one search (shared with Goldbach) found
+    no 2026 claim.
+  last_verified: '2026-11-26'
+- id: lehmer-mahler-measure-conjecture
+  title: Lehmer's conjecture (Mahler measure)
+  domain: mathematics
+  subdomain: number theory / polynomials
+  kind: conjecture
+  status: open
+  posed_by: Derrick Henry Lehmer
+  year_posed: 1933
+  summary: Is there a constant mu > 1 such that every integer polynomial that is not a product of cyclotomic polynomials
+    and powers of x has Mahler measure at least mu? Lehmer's degree-10 polynomial, with measure about 1.17628, is
+    believed to be the minimum.
+  why_it_matters: It connects algebraic number theory, dynamics (entropy of automorphisms) and knot polynomials.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Lehmer%27s_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - mahler-measure
+  - polynomials
+  confidence: One web search run 2026-11-26 found 2026 preprints with partial and computational results and no accepted
+    proof; earlier claimed proofs remain disputed. The OpenAI October 2026 collection has no entry on it. The Wikipedia
+    article was not re-read.
+  last_verified: '2026-11-26'
+- id: lehmer-totient-problem
+  title: Lehmer's totient problem
+  domain: mathematics
+  subdomain: elementary number theory
+  kind: problem
+  status: open
+  posed_by: Derrick Henry Lehmer
+  year_posed: 1932
+  summary: Is there a composite n such that phi(n) divides n - 1? Lehmer showed any such n must be odd, squarefree
+    and have at least seven prime factors, and later bounds push the minimum far higher.
+  why_it_matters: A negative answer would characterise primes by a simple divisibility property of Euler's totient.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Lehmer%27s_totient_problem
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - totient
+  - primes
+  confidence: One web search run 2026-11-26 found an unrefereed January 2026 preprint claiming a proof and several
+    papers that treat the problem as open; no accepted resolution. The Wikipedia article was not re-read.
+  last_verified: '2026-11-26'
+- id: lonely-runner-conjecture
+  title: Lonely runner conjecture
+  domain: mathematics
+  subdomain: Diophantine approximation
+  kind: conjecture
+  status: partially_resolved
+  posed_by: Jörg M. Wills, Thomas Cusick
+  year_posed: 1967
+  summary: 'With k runners at distinct constant speeds on a circular track of length 1, is each runner at some time
+    at distance at least 1/k from all the others? Since 2025 computer-assisted finite checking has settled one case
+    after another: Matthieu Rosenfeld proved eight runners, Tanupat Trakulthongchai nine and ten, Touch Sungkawichai
+    and Trakulthongchai eleven to thirteen, and a September 2026 preprint by Jaan Allikvere claims fourteen and
+    fifteen. The general conjecture is open.'
+  why_it_matters: It is equivalent to questions in view obstruction and flows in graphs, and the cases fall one
+    at a time.
+  events:
+  - date: '2025-09-17'
+    kind: partial
+    who: Matthieu Rosenfeld
+    url: https://arxiv.org/abs/2509.14111
+    note: Computer-assisted proof for eight runners (arXiv 2509.14111).
+  - date: '2025-11-27'
+    kind: partial
+    who: Tanupat Trakulthongchai
+    url: https://arxiv.org/abs/2511.22427
+    note: Computer-assisted proofs for nine and ten runners (arXiv 2511.22427), published in Electronic Journal
+      of Combinatorics 33(2) P2.46 on 2026-06-05.
+  - date: '2025-12-01'
+    kind: partial
+    who: Matthieu Rosenfeld
+    url: https://arxiv.org/abs/2512.01912
+    note: Independent proof for nine runners (arXiv 2512.01912).
+  - date: '2026-04-26'
+    kind: partial
+    who: Touch Sungkawichai, Tanupat Trakulthongchai
+    url: https://arxiv.org/abs/2604.23906
+    note: Preprint with computer-assisted proofs for eleven, twelve and thirteen runners (arXiv 2604.23906).
+  - date: '2026-09-02'
+    kind: partial
+    who: Jaan Allikvere
+    url: https://arxiv.org/abs/2609.02604
+    note: Preprint claiming fourteen and fifteen runners (arXiv 2609.02604; the fifteen-runner case was added in
+      version 2 on 2026-09-24). Not peer reviewed.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Lonely_runner_conjecture
+  - label: Nine and ten lonely runners (EJC)
+    url: https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i2p46
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - diophantine-approximation
+  - computer-assisted
+  confidence: Wikipedia (which records n <= 13), the five arXiv records and the EJC article page read 2026-11-26.
+    The cases above ten runners are preprints; the fourteen and fifteen runner preprint is not yet on Wikipedia
+    and I found no independent check.
+  last_verified: '2026-11-26'
+- id: mahler-volume-conjecture
+  title: Mahler conjecture (volume product of convex bodies)
+  domain: mathematics
+  subdomain: convex geometry
+  kind: conjecture
+  status: claimed
+  posed_by: Kurt Mahler
+  year_posed: 1939
+  summary: Is the product of the volumes of a symmetric convex body and its polar minimized by the cube (and Hanner
+    polytopes)? Known in dimensions 2 and 3; unsolved for n >= 4. OpenAI's October 2026 release claims the symmetric
+    and nonsymmetric conjectures in every dimension, with a Lean formalization of both inequalities and their equality
+    cases. No independent verification has been published.
+  why_it_matters: It is a reverse isoperimetric inequality tied to geometry of numbers and symplectic capacities.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 087: manuscripts dated 2026-09-22 claim both Mahler conjectures in all dimensions with equality
+      cases (Hanner polytopes, simplices). The Lean scope note covers both volume-product inequalities; the functional
+      inequalities are outside it.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Mahler volume
+    url: https://en.wikipedia.org/wiki/Mahler_volume
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - convex-geometry
+  - ai-proof
+  - lean
+  confidence: OpenAI repository catalogue and Lean scope note for family 087 and the Wikipedia article (still lists
+    n >= 4 as unsolved) read 2026-11-26. One web search found a follow-up preprint that assumes the proof is correct
+    and no independent check.
+  last_verified: '2026-11-26'
+- id: mckay-conjecture
+  title: McKay conjecture
+  domain: mathematics
+  subdomain: group representation theory
+  kind: conjecture
+  status: resolved
+  posed_by: John McKay
+  year_posed: 1972
+  summary: For a finite group and prime p, the number of irreducible characters of degree prime to p equals the
+    same count for the normalizer of a Sylow p-subgroup. Britta Späth and Marc Cabanes announced a proof for all
+    primes in October 2023 and posted the manuscript in October 2024. The Annals of Mathematics accepted the paper
+    in April 2025 and published it in volume 203, issue 3 (2026).
+  why_it_matters: It is a central local-global statement in the representation theory of finite groups.
+  events:
+  - date: 2023-10
+    kind: claim
+    who: Britta Späth, Marc Cabanes
+    url: https://en.wikipedia.org/wiki/McKay_conjecture
+    note: Proof announced at conferences (date per Wikipedia).
+  - date: '2024-10-27'
+    kind: preprint
+    who: Marc Cabanes, Britta Späth
+    url: https://arxiv.org/abs/2410.20392
+    note: '''The McKay Conjecture on character degrees'', arXiv:2410.20392 (v2 2025-05-01).'
+  - date: '2025-04-17'
+    kind: accepted
+    who: Annals of Mathematics
+    url: https://annals.math.princeton.edu/2026/203-3/p05
+    note: Accepted by the Annals of Mathematics; published in vol. 203 (2026), no. 3, pp. 933-1032.
+  ai_involvement: none
+  links:
+  - label: Annals of Mathematics article
+    url: https://annals.math.princeton.edu/2026/203-3/p05
+  - label: arXiv preprint
+    url: https://arxiv.org/abs/2410.20392
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/McKay_conjecture
+  in_catalogs: []
+  tags:
+  - finite-groups
+  - recent-result
+  confidence: Annals article page (vol. 203 no. 3, 2026; accepted 2025-04-17) and arXiv 2410.20392 read 2026-11-26.
+    The October 2023 announcement date comes from Wikipedia only.
+  last_verified: '2026-11-26'
+- id: mizohata-takeuchi-conjecture
+  title: Mizohata-Takeuchi conjecture
+  domain: mathematics
+  subdomain: harmonic analysis
+  kind: conjecture
+  status: refuted
+  posed_by: Sigeru Mizohata, Jiro Takeuchi
+  summary: The conjecture bounded weighted L^2 norms of Fourier extension operators by the X-ray transform of the
+    weight. Hannah Cairo, then 17, posted a counterexample on arXiv in February 2025. In December 2025 Cairo and
+    Ruixiang Zhang posted a follow-up preprint showing a power loss on a dense family of convex hypersurfaces.
+  why_it_matters: It had been expected to imply other restriction-type estimates, so the counterexample changed
+    which strategies analysts pursue.
+  events:
+  - date: '2025-02-10'
+    kind: refuted
+    who: Hannah Cairo
+    url: https://arxiv.org/abs/2502.06137
+    note: Preprint 'A Counterexample to the Mizohata-Takeuchi Conjecture', arXiv:2502.06137 (v2 2025-03-12).
+  - date: '2025-12-08'
+    kind: preprint
+    who: Hannah Cairo, Ruixiang Zhang
+    url: https://arxiv.org/abs/2512.08064
+    note: '''Power loss for the Mizohata-Takeuchi conjecture on C^k convex hypersurfaces'', arXiv:2512.08064.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Mizohata%E2%80%93Takeuchi_conjecture
+  - label: Cairo, arXiv:2502.06137
+    url: https://arxiv.org/abs/2502.06137
+  - label: Quanta, August 2025
+    url: https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - harmonic-analysis
+  - counterexample
+  - recent-result
+  confidence: arXiv 2502.06137, arXiv 2512.08064 and Wikipedia read 2026-11-26. Wikipedia lists the conjecture as
+    disproved and Quanta covered it on 2025-08-01. One search found no journal publication of the counterexample,
+    so the refuted status rests on the preprint and its reception, not on a journal.
+  last_verified: '2026-11-26'
+- id: moving-sofa-problem
+  title: Moving sofa problem
+  domain: mathematics
+  subdomain: geometry / optimization
+  kind: problem
+  status: under_review
+  posed_by: Leo Moser
+  year_posed: 1966
+  summary: What is the largest area of a planar shape that can be moved around a right-angled corner in a hallway
+    of width 1? Joseph Gerver's 1992 sofa has area about 2.2195. In November 2024 Jineon Baek posted a 119-page
+    proof that Gerver's sofa is optimal, without computer assistance.
+  why_it_matters: It is a well-known optimization problem whose answer turned out to be an unusual constant.
+  events:
+  - date: '1992'
+    kind: record
+    who: Joseph Gerver
+    url: https://en.wikipedia.org/wiki/Moving_sofa_problem
+    note: Sofa of area about 2.2195 built from 18 curve sections.
+  - date: '2024-11-29'
+    kind: preprint
+    who: Jineon Baek
+    url: https://arxiv.org/abs/2411.19826
+    note: Claimed proof that Gerver's sofa is optimal.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Moving_sofa_problem
+  - label: Quanta Magazine, February 2025
+    url: https://www.quantamagazine.org/the-largest-sofa-you-can-move-around-a-corner-20250214/
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - optimization
+  - geometry
+  - recent-result
+  confidence: arXiv listing (single version of 2024-11-29, no journal reference) and Wikipedia article read 2026-11-26.
+    One web search found no acceptance or publication; an undated report says the paper is under review at a journal.
+    Status stays under_review.
+  last_verified: '2026-11-26'
+- id: navier-stokes-existence-smoothness
+  title: Navier-Stokes existence and smoothness
+  domain: mathematics
+  subdomain: partial differential equations / fluid dynamics
+  kind: problem
+  status: claimed
+  posed_by: Clay Mathematics Institute (Millennium Prize Problems)
+  year_posed: 2000
+  summary: 'Do smooth, finite-energy initial conditions for the 3D incompressible Navier-Stokes equations always
+    yield smooth solutions for all time, or can a solution blow up in finite time? Two 2026 blowup claims are public:
+    OpenAI''s September claim, which uses a smooth external force, and Levent Alpöge and Tristan Buckmaster''s November
+    claim without forcing. Neither has been accepted, and the Clay Mathematics Institute has awarded no prize.'
+  why_it_matters: The equations underpin weather, aerodynamics and blood-flow modelling; we still do not know whether
+    they are mathematically well posed.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Clay Mathematics Institute
+    active: true
+    deadline: null
+    conditions: Published in a qualifying journal, two years of acceptance, then CMI review.
+    url: https://www.claymath.org/millennium/navier-stokes-equation/
+  events:
+  - date: '2026-09-08'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness
+    note: Claimed finite-time blowup in 3D with a smooth external force, with a Lean formalization, produced by
+      a large run of AI agents. OpenAI said it would not claim the prize.
+  - date: '2026-09-11'
+    kind: update
+    who: Clay Mathematics Institute
+    url: https://www.claymath.org/news/navier-stokes-announcement
+    note: Statement that the problem "has apparently been settled" and that evaluation and credit under the prize
+      rules are "deliberately unhurried".
+  - date: '2026-09-17'
+    kind: preprint
+    who: Peter Constantin, Mihaela Ignatova, Vlad Vicol
+    url: https://arxiv.org/abs/2609.20803
+    note: 'arXiv 2609.20803: solutions with the structural properties of the OpenAI construction are regular when
+      the force is real-analytic, so that construction cannot give blowup with zero or analytic forcing.'
+  - date: '2026-10-06'
+    kind: preprint
+    who: Alexander Bastounis, Fabian Circelli, Anders C. Hansen
+    url: https://arxiv.org/abs/2610.08144
+    note: '"Navier-Stokes lost in translation" (arXiv 2610.08144) reports that the OpenAI Lean formalization does
+      not match the natural-language proof.'
+  - date: '2026-11-20'
+    kind: claim
+    who: Levent Alpöge, Tristan Buckmaster
+    ai_involved: true
+    url: https://github.com/tristanbuckmaster/navier-stokes/
+    note: 79-page paper "Finite-time blow-up for the Navier-Stokes equations" with a Lean formalization. The repository
+      says the numerical certificate and the interval-arithmetic computation that checks it are not included and
+      are not part of the formalization. Tao calls the strategy broadly clear and says more work is needed for a
+      professionally written proof.
+  ai_involvement: primary
+  links:
+  - label: Clay problem page
+    url: https://www.claymath.org/millennium/navier-stokes-equation/
+  - label: Clay statement, 2026-09-11
+    url: https://www.claymath.org/news/navier-stokes-announcement
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness
+  - label: Wikipedia, Navier-Stokes priority controversy
+    url: https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_priority_controversy
+  - label: Alpöge-Buckmaster proof and Lean code
+    url: https://github.com/tristanbuckmaster/navier-stokes/
+  - label: Tao blog post, 2026-11-20
+    url: https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/
+  in_catalogs:
+  - clay-millennium
+  - smale-problems
+  - wikipedia-unsolved-math
+  tags:
+  - millennium
+  - pde
+  - blowup
+  - lean
+  - ai-proof
+  confidence: Wikipedia articles on the problem and on the priority dispute, the Clay statement of 2026-09-11, both
+    arXiv listings, the Alpöge-Buckmaster repository README and Tao's post read 2026-11-26; one web search found
+    no later verdict. The Clay problem page labels the problem "Active". The Clay statement predates the November
+    claim and refers to the September announcement.
+  last_verified: '2026-11-26'
+- id: near-square-primes-conjecture
+  title: Landau's fourth problem (primes of the form n^2 + 1)
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: conjecture
+  status: open
+  posed_by: Edmund Landau (list); Euler
+  year_posed: 1912
+  summary: Are there infinitely many primes of the form n^2 + 1? Ben Green and Mehtaab Sawhney proved in 2024 that
+    infinitely many primes have the form p^2 + nq^2 for suitable n, and Lasse Grimmelt and Jori Merikoski showed
+    in 2025 that n^2 + 1 has a prime factor of size at least n^1.312 infinitely often. The original question is
+    open.
+  why_it_matters: It is the simplest case of Bunyakovsky's conjecture about primes represented by polynomials.
+  events:
+  - date: '2024'
+    kind: partial
+    who: Ben Green, Mehtaab Sawhney
+    url: https://en.wikipedia.org/wiki/Landau%27s_problems
+    note: Infinitely many primes of the form p^2 + nq^2 for n congruent to 0 or 4 mod 6.
+  - date: '2025-05-01'
+    kind: partial
+    who: Lasse Grimmelt, Jori Merikoski
+    url: https://arxiv.org/abs/2505.00493
+    note: The greatest prime factor of n^2 + 1 is at least n^1.312 infinitely often (arXiv:2505.00493); the conjecture
+      would need exponent 2.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Landau's problems
+    url: https://en.wikipedia.org/wiki/Landau%27s_problems
+  - label: Grimmelt and Merikoski, arXiv:2505.00493
+    url: https://arxiv.org/abs/2505.00493
+  in_catalogs:
+  - landau-problems
+  - wikipedia-unsolved-math
+  tags:
+  - primes
+  - polynomials
+  confidence: Wikipedia (Landau's problems) states that all four problems are unresolved as of 2026; arXiv 2505.00493
+    read 2026-11-26. One 2026 search found only unreviewed self-published claims, which are not listed. Not claimed
+    in openai/math or anthropics/formal-math (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: odd-perfect-number
+  title: Existence of odd perfect numbers
+  domain: mathematics
+  subdomain: elementary number theory
+  kind: problem
+  status: open
+  summary: Is there an odd number equal to the sum of its proper divisors? All 52 known perfect numbers are even
+    and come from Mersenne primes. Pascal Ochem and Michaël Rao showed in 2012 that an odd perfect number must exceed
+    10^1500, and Ochem's project page now reports 10^2200.
+  why_it_matters: It is among the oldest open questions in mathematics, going back to Euclid and Euler.
+  events:
+  - date: '2012'
+    kind: record
+    who: Pascal Ochem, Michaël Rao
+    url: https://en.wikipedia.org/wiki/Perfect_number
+    note: Any odd perfect number exceeds 10^1500.
+  - date: '2026'
+    kind: record
+    who: Pascal Ochem
+    url: https://www.lirmm.fr/~ochem/opn/
+    note: Ochem's project page reports the bound N > 10^2200. MathWorld cites it as Ochem (2026); the page itself
+      gives no date for the bound.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Perfect number
+    url: https://en.wikipedia.org/wiki/Perfect_number
+  - label: Ochem's odd perfect number page
+    url: https://www.lirmm.fr/~ochem/opn/
+  - label: MathWorld, Odd Perfect Number
+    url: https://mathworld.wolfram.com/OddPerfectNumber.html
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - divisors
+  - perfect-numbers
+  confidence: Wikipedia, MathWorld and Ochem's page read 2026-11-26. The 10^2200 bound appears on Ochem's page and
+    in MathWorld; no published paper for it was found, and the 2026 date is MathWorld's. One search found an unreviewed
+    2026 nonexistence claim, not listed. Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: perfect-cuboid-problem
+  title: Perfect cuboid problem
+  domain: mathematics
+  subdomain: Diophantine equations
+  kind: problem
+  status: open
+  summary: Is there a rectangular box whose edges, face diagonals and space diagonal all have integer lengths? Euler
+    bricks with integer edges and face diagonals exist, but no perfect cuboid has been found and none has been ruled
+    out. Computer searches show that the smallest edge of any example would exceed 5 x 10^11.
+  why_it_matters: It is a classic system of Diophantine equations that searches and theory have not settled.
+  events:
+  - date: '2024-01-06'
+    kind: partial
+    who: Aubrey de Grey, Philip Gibbs, Louie Helm
+    url: https://arxiv.org/abs/2401.06784
+    note: New search algorithms and new excluded face aspect ratios (arXiv:2401.06784).
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Euler brick
+    url: https://en.wikipedia.org/wiki/Euler_brick
+  - label: de Grey, Gibbs and Helm, arXiv:2401.06784
+    url: https://arxiv.org/abs/2401.06784
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - diophantine
+  confidence: Wikipedia (Euler brick) and arXiv 2401.06784 read 2026-11-26. One 2026 search found several unreviewed
+    preprints claiming partial or full nonexistence proofs; none has an accepting source, so none is listed. Not
+    claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: poincare-conjecture
+  title: Poincaré conjecture
+  domain: mathematics
+  subdomain: geometric topology
+  kind: conjecture
+  status: resolved
+  posed_by: Henri Poincaré
+  year_posed: 1904
+  summary: Every simply connected closed 3-manifold is homeomorphic to the 3-sphere. Grigori Perelman proved it
+    in three preprints posted in 2002 and 2003, using Ricci flow with surgery. It is the only Millennium problem
+    for which the Clay Mathematics Institute has awarded its prize; Perelman declined it.
+  why_it_matters: Its proof, via Thurston's geometrization conjecture, completed the classification picture for
+    three-dimensional manifolds.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Clay Mathematics Institute
+    active: false
+    conditions: Awarded to Perelman, who declined it.
+    url: https://www.claymath.org/millennium/poincare-conjecture/
+  events:
+  - date: '2002-11-11'
+    kind: preprint
+    who: Grigori Perelman
+    url: https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture
+    note: First of three arXiv preprints on Ricci flow; the others followed on 2003-03-10 and 2003-07-17.
+  - date: '2010-03-18'
+    kind: award
+    who: Clay Mathematics Institute
+    url: https://www.claymath.org/millennium/poincare-conjecture/
+    note: Millennium Prize awarded to Perelman.
+  - date: '2010-07-01'
+    kind: update
+    who: Grigori Perelman
+    url: https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture
+    note: Perelman's refusal of the prize was reported in the press (date per Wikipedia).
+  ai_involvement: none
+  links:
+  - label: Clay problem page
+    url: https://www.claymath.org/millennium/poincare-conjecture/
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture
+  in_catalogs:
+  - clay-millennium
+  - smale-problems
+  tags:
+  - millennium
+  - topology
+  - ricci-flow
+  - context
+  confidence: Clay problem page (status 'Solved', award press release of 2010-03-18) and Wikipedia read 2026-11-26.
+    The Clay page does not mention the refusal; that and the preprint dates come from Wikipedia. Included for context;
+    no search run.
+  last_verified: '2026-11-26'
+- id: ramsey-number-r55
+  title: Ramsey number R(5,5)
+  domain: mathematics
+  subdomain: Ramsey theory
+  kind: problem
+  status: open
+  summary: What is the smallest n such that every red-blue colouring of the edges of K_n has a monochromatic K_5?
+    It is known that 43 <= R(5,5) <= 46; the upper bound came from Angeltveit and McKay in 2024 using linear programming
+    and large computer checks.
+  why_it_matters: It is the smallest unknown diagonal Ramsey number and a standard test for combinatorial computation.
+  events:
+  - date: '1989'
+    kind: record
+    who: Geoffrey Exoo
+    url: https://en.wikipedia.org/wiki/Ramsey%27s_theorem
+    note: Lower bound 43.
+  - date: '2024-09-24'
+    kind: record
+    who: Vigleik Angeltveit, Brendan McKay
+    url: https://arxiv.org/abs/2409.15709
+    note: Upper bound improved from 48 to 46 (arXiv:2409.15709; v2 2025-09-01).
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Ramsey's theorem
+    url: https://en.wikipedia.org/wiki/Ramsey%27s_theorem
+  - label: Angeltveit and McKay, R(5,5) <= 46
+    url: https://arxiv.org/abs/2409.15709
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - ramsey-theory
+  - computation
+  confidence: Wikipedia and arXiv 2409.15709 read 2026-11-26; the arXiv page shows no journal reference. One 2026
+    search found no bound newer than 46. openai/math lists an off-diagonal result for r(s,t) with s >= 5, which
+    does not concern R(5,5).
+  last_verified: '2026-11-26'
+- id: reconstruction-conjecture
+  title: Graph reconstruction conjecture
+  domain: mathematics
+  subdomain: graph theory
+  kind: conjecture
+  status: open
+  posed_by: Paul Kelly, Stanislaw Ulam
+  year_posed: 1942
+  summary: Is every graph on at least three vertices determined up to isomorphism by its multiset of vertex-deleted
+    subgraphs? Brendan McKay verified it for all graphs with at most 13 vertices, and Béla Bollobás showed in 1990
+    that almost all graphs are reconstructible.
+  why_it_matters: It asks whether local information always determines a graph, a basic question for graph theory.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Reconstruction_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - graph-theory
+  confidence: 'Wikipedia read 2026-11-26: listed as unsolved. Wikipedia dates Kelly''s paper to 1957 and Ulam''s
+    problem book to 1960; the 1942 date (Kelly''s thesis) was not re-checked. One 2026 search found no proof. Not
+    claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: riemann-hypothesis
+  title: Riemann hypothesis
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: conjecture
+  status: under_review
+  posed_by: Bernhard Riemann
+  year_posed: 1859
+  summary: Do all nontrivial zeros of the Riemann zeta function have real part 1/2? On 2026-11-20 Levent Alpöge
+    released a Lean-only proof of RH and of GRH for Dirichlet L-functions, found working with an unreleased Claude
+    model. The Lean FRO and Mathlib Initiative certified the statement and proof a day later and several people
+    have rechecked it independently, but no human-readable proof exists yet and the Clay Mathematics Institute has
+    announced no decision. Earlier, OpenAI's October 2026 release claimed the weaker quasi-Riemann hypothesis in
+    two versions.
+  why_it_matters: RH controls the error term in the prime number theorem, and hundreds of published results are
+    proved conditionally on it.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Clay Mathematics Institute
+    active: true
+    deadline: null
+    conditions: Published in a qualifying journal, two years of acceptance, then CMI review.
+    url: https://www.claymath.org/millennium/riemann-hypothesis/
+  events:
+  - date: '1859'
+    kind: posed
+    who: Bernhard Riemann
+    note: Stated in Riemann's paper on the number of primes below a given magnitude.
+  - date: '2026-09-30'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf
+    note: 'Manuscript dated 2026-09-30, made public with the OpenAI collection on 2026-10-06: a zero-free half-plane
+      Re(s) > 7/8 for zeta and all Dirichlet L-functions (the quasi-Riemann hypothesis), with a Lean formalization.
+      A partial result, not RH.'
+  - date: '2026-10-05'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf
+    note: 'Second manuscript dated 2026-10-05, public on 2026-10-06: a different proof of the weaker half-plane
+      Re(s) > 11/12. Its README says it was written with human assistance, and it has no Lean formalization.'
+  - date: '2026-10-19'
+    kind: update
+    who: Konstantin Kakaes (Quanta Magazine)
+    url: https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/
+    note: Quanta reports that mathematicians studied the shorter 11/12 version (49 pages against 199). Maksym Radziwiłł
+      says experts largely agree the result is correct; Peter Sarnak says he will not call it a theorem until humans
+      have checked every detail.
+  - date: '2026-11-20'
+    kind: claim
+    who: Levent Alpöge
+    ai_involved: true
+    url: https://alpo.ge/remark.pdf
+    note: Lean-only proof of RH and of GRH for Dirichlet L-functions, about 17 million lines in 175,187 modules,
+      developed with an unreleased Claude model between 2026-10-06 and 2026-11-16 according to Wikipedia.
+  - date: '2026-11-21'
+    kind: formalized
+    who: Lean FRO and Mathlib Initiative
+    url: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+    note: Joint statement certifying that the proved theorem matches Mathlib's RiemannHypothesis statement and that
+      several independent proof checkers accept the exported proof.
+  - date: '2026-11-21'
+    kind: update
+    who: Michael Rubinstein
+    ai_involved: true
+    url: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+    note: 'Independent rebuild: all 175,187 modules compile and the headline theorems use only Lean''s three standard
+      axioms. His explanatory paper is a working draft that reduces RH to hypotheses it does not yet prove.'
+  - date: '2026-11-25'
+    kind: update
+    who: Luke Sernau and Anthropic colleagues
+    ai_involved: true
+    url: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+    note: A much shorter Lean proof of the same five theorems is posted. Wikipedia reports that Andrew Sutherland
+      confirmed both shortened versions on 2026-11-26, and Rubinstein reports the same for the compact edition.
+  ai_involvement: primary
+  links:
+  - label: Clay problem page
+    url: https://www.claymath.org/millennium/riemann-hypothesis/
+  - label: Alpöge's announcement
+    url: https://alpo.ge/remark.pdf
+  - label: Wikipedia, Alpöge's proof of the Riemann hypothesis
+    url: https://en.wikipedia.org/wiki/Alp%C3%B6ge's_proof_of_the_Riemann_hypothesis
+  - label: Lean community certification post
+    url: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+  - label: Rubinstein's independent check
+    url: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+  - label: Tao blog post, 2026-11-20
+    url: https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/
+  - label: Quanta on the quasi-Riemann hypothesis, 2026-10-19
+    url: https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  in_catalogs:
+  - clay-millennium
+  - hilbert-problems
+  - smale-problems
+  - wikipedia-unsolved-math
+  tags:
+  - millennium
+  - primes
+  - zeta-function
+  - lean
+  - ai-proof
+  confidence: OpenAI repository (catalogue, manuscript READMEs, Lean scope note for family 003), the Quanta article
+    of 2026-10-19, Alpöge's announcement, the Lean community post, the Sutherland and Rubinstein pages, Tao's post
+    and Wikipedia read 2026-11-26. The two quasi-Riemann manuscripts are now dated from their own READMEs (2026-09-30
+    and 2026-10-05; both public 2026-10-06). Machine verification of the November proof is strong, but there is
+    no human-readable proof, no journal publication and no Clay decision, so the status stays under_review.
+  last_verified: '2026-11-26'
+- id: schanuel-conjecture
+  title: Schanuel's conjecture
+  domain: mathematics
+  subdomain: transcendental number theory
+  kind: conjecture
+  status: open
+  posed_by: Stephen Schanuel
+  year_posed: 1960
+  summary: For complex numbers z_1, ..., z_n linearly independent over the rationals, the field generated by the
+    z_i and e^(z_i) has transcendence degree at least n. It would imply that e + pi and e x pi are transcendental,
+    among many other open statements.
+  why_it_matters: It would settle almost all known questions about algebraic relations among exponentials and logarithms.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Schanuel%27s_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - transcendence
+  confidence: One web search run 2026-11-26 returned nothing on this conjecture; the OpenAI October 2026 collection
+    has no entry on it. The Wikipedia article was not re-read.
+  last_verified: '2026-11-26'
+- id: sendov-conjecture
+  title: Sendov's conjecture
+  domain: mathematics
+  subdomain: complex analysis / geometry of polynomials
+  kind: conjecture
+  status: under_review
+  posed_by: Blagovest Sendov
+  year_posed: 1959
+  summary: If all zeros of a complex polynomial lie in the closed unit disk, is every zero within distance 1 of
+    some critical point? Tao proved it for sufficiently large degree in 2020. On 2026-08-05 Lech Mazur posted a
+    computer-assisted proof developed with OpenAI's GPT-5.6 Pro, together with a Lean 4 formalization. Terence Tao
+    published a simplified exposition on 2026-08-12 with a second Lean formalization that also covers the Phelps-Rodriguez
+    conjecture; no journal publication was found.
+  why_it_matters: It is a classical question on how the zeros of a polynomial constrain those of its derivative.
+  events:
+  - date: '2026-08-05'
+    kind: claim
+    who: Lech Mazur
+    ai_involved: true
+    url: https://www.proofatlas.ai/papers/sendov-conjecture/SENDOV_CONJECTURE_PROOF_AUGUST_5_2026.pdf
+    note: '''A computer-assisted proof of Sendov''s conjecture''. The paper''s AI disclosure names OpenAI GPT-5.6
+      Pro as a substantial contributor and reports a separate Lean 4 formalization of the statement.'
+  - date: '2026-08-12'
+    kind: formalized
+    who: Terence Tao
+    ai_involved: true
+    url: https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/
+    note: Blog exposition simplifying the argument, with a second Lean formalization (github.com/teorth/sendov)
+      covering Sendov's and the Phelps-Rodriguez conjectures. The repository README says Claude Opus 5 wrote the
+      Lean source under Tao's direction and that no external review has been done.
+  - date: '2026-08-22'
+    kind: preprint
+    who: Senjian An
+    url: https://arxiv.org/abs/2609.04246
+    note: Follow-up preprint (arXiv:2609.04246) that starts from the Mazur-Tao reduction and reduces the computer
+      assistance.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Sendov%27s_conjecture
+  - label: Mazur, proof (PDF)
+    url: https://www.proofatlas.ai/papers/sendov-conjecture/SENDOV_CONJECTURE_PROOF_AUGUST_5_2026.pdf
+  - label: Tao, 'A digestion of the proof of Sendov's conjecture'
+    url: https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/
+  - label: Lean formalization (Tao)
+    url: https://github.com/teorth/sendov
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - polynomials
+  - ai-proof
+  - recent-result
+  confidence: Mazur's PDF, Tao's blog post, the teorth/sendov README and arXiv 2609.04246 read 2026-11-26. Status
+    is under review because Tao published an independent exposition and there are two Lean formalizations, yet no
+    journal publication or other formal acceptance was found, and both Mazur's paper and Tao's README say independent
+    review is still open. The earlier mention of a formalization by Boris Alexeev was removed because the cited
+    repository returned 404.
+  last_verified: '2026-11-26'
+- id: shub-smale-tau-conjecture
+  title: Shub-Smale tau conjecture (Smale's fourth problem)
+  domain: mathematics
+  subdomain: algebraic complexity
+  kind: conjecture
+  status: open
+  posed_by: Michael Shub, Stephen Smale
+  year_posed: 1995
+  summary: If an integer polynomial can be computed from 1 and x in tau steps, is its number of integer zeros bounded
+    by a polynomial in tau? A positive answer would imply that the algebraic analogue of P differs from NP over
+    the complex numbers.
+  why_it_matters: It connects root counting with lower bounds in algebraic complexity theory.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Smale's problems
+    url: https://en.wikipedia.org/wiki/Smale%27s_problems
+  in_catalogs:
+  - smale-problems
+  tags:
+  - smale
+  - complexity
+  confidence: Wikipedia (Smale's problems, edited 2026-11-25) lists problem 4 as unresolved. One 2026 search found
+    only a conditional lower-bound preprint. The November 2026 VP versus VNP claims by OpenAI and Anthropic concern
+    a related algebraic question and do not claim this conjecture. Not claimed in openai/math or anthropics/formal-math
+    (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: smale-sixth-problem
+  title: Smale's sixth problem (finiteness of central configurations)
+  domain: mathematics
+  subdomain: celestial mechanics
+  kind: problem
+  status: partially_resolved
+  posed_by: Stephen Smale (after Chazy and Wintner)
+  year_posed: 1998
+  summary: For positive masses in the Newtonian n-body problem, is the number of relative equilibria (central configurations)
+    finite? Known for four bodies (Hampton and Moeckel) and for five bodies in the plane apart from exceptional
+    masses (Albouy and Kaloshin, 2012); open in general. In October 2026 Tejasvi Singh Tomar, and separately Zhe
+    Chen and Zhicheng Tong, posted preprints claiming the planar five-body case for all positive masses; neither
+    listing shows a journal reference.
+  why_it_matters: Central configurations organize the simplest periodic motions of gravitating bodies.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, Smale's problems
+    url: https://en.wikipedia.org/wiki/Smale%27s_problems
+  - label: Tomar preprint (arXiv 2610.13100)
+    url: https://arxiv.org/abs/2610.13100
+  - label: Chen and Tong preprint (arXiv 2610.16107)
+    url: https://arxiv.org/abs/2610.16107
+  in_catalogs:
+  - smale-problems
+  - wikipedia-unsolved-math
+  tags:
+  - smale
+  - n-body
+  confidence: Both arXiv listings read 2026-11-26 after one web search; neither states AI use and I found no review
+    of either. The general n-body question remains open, so the status stays partially_resolved. The Wikipedia article
+    was not re-read.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-10-09'
+    kind: preprint
+    who: Tejasvi Singh Tomar
+    url: https://arxiv.org/abs/2610.13100
+    note: '"Smale''s sixth problem for five bodies in the plane, with a proof formalized in Lean" (arXiv 2610.13100,
+      second version 2026-10-15) claims finiteness for all positive masses, using computer algebra with exact certificates
+      and a Lean 4 formalization.'
+  - date: '2026-10-12'
+    kind: preprint
+    who: Zhe Chen, Zhicheng Tong
+    url: https://arxiv.org/abs/2610.16107
+    note: '"Finiteness of planar central configurations of five bodies for all positive masses" (arXiv 2610.16107,
+      fourth version 2026-10-29) claims the same case with exact algebra and interval arithmetic.'
+- id: sofic-group-existence
+  title: Existence of a non-sofic group
+  domain: mathematics
+  subdomain: group theory
+  kind: problem
+  status: claimed
+  posed_by: Mikhail Gromov (sofic groups, 1999)
+  year_posed: 1999
+  summary: Is every countable discrete group sofic, that is, approximable by finite permutation groups? A non-sofic
+    group would refute several conjectures that are known for sofic groups, including Gottschalk's surjunctivity
+    conjecture. OpenAI announced a construction of a non-sofic group on 2026-08-01, which it says is formalized
+    in Lean. Andreas Thom wrote that his work with Gábor Kun played a decisive role in the proof, objected to OpenAI's
+    original wording about prior progress, and asked whether his ChatGPT conversations had entered the training
+    data.
+  why_it_matters: Soficity is the hypothesis behind many proved cases of open conjectures in dynamics and group
+    rings.
+  events:
+  - date: '2026-08-01'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://openai.com/index/ten-advances-in-mathematics/
+    note: Construction of a non-sofic group, one of ten announced advances, each with a Lean certificate according
+      to OpenAI. The Rényi Institute notes that the manuscript names results of Kun and of Kun and Thom as its main
+      inputs.
+  - date: '2026-09-11'
+    kind: update
+    who: Andreas Thom
+    url: https://terrytao.wordpress.com/2026/09/11/on-the-existence-of-non-sofic-groups/
+    note: 'Guest post on Tao''s blog: he calls the result a solution to a long-standing problem, says the Kun and
+      Kun-Thom results played a "decisive role", objects to the announcement''s original "no progress" wording (later
+      revised), and disputes OpenAI''s answer about whether his ChatGPT conversations entered training data.'
+  - date: '2026-10-17'
+    kind: preprint
+    who: Harjas Sandhu, Andreas Thom
+    url: https://arxiv.org/abs/2610.24836
+    note: '"An example of a non-sofic hyperbolic group" (arXiv 2610.24836) builds on a later OpenAI construction.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Sofic group
+    url: https://en.wikipedia.org/wiki/Sofic_group
+  - label: OpenAI announcement, 2026-08-01
+    url: https://openai.com/index/ten-advances-in-mathematics/
+  - label: Thom guest post on Tao's blog, 2026-09-11
+    url: https://terrytao.wordpress.com/2026/09/11/on-the-existence-of-non-sofic-groups/
+  - label: Rényi Institute news item, 2026-08-04
+    url: https://www.renyi.hu/en/news/openai-mathematical-breakthrough-builds-renyi-researchers-work
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - group-theory
+  - ai-proof
+  - priority-dispute
+  confidence: OpenAI announcement, Thom's guest post, the Rényi Institute item, the Sandhu-Thom arXiv listing and
+    the Wikipedia article read 2026-11-26, plus one web search. Specialists are building on the result and I found
+    no dissent, but also no journal publication or explicit statement that the proof has been checked, so the status
+    stays claimed. The summary now follows Thom's own account of the credit question instead of the Wikipedia paraphrase.
+  last_verified: '2026-11-26'
+- id: sunflower-conjecture
+  title: Erdős-Rado sunflower conjecture (Erdős problem 20)
+  domain: mathematics
+  subdomain: extremal combinatorics
+  kind: conjecture
+  status: claimed
+  posed_by: Paul Erdős, Richard Rado
+  year_posed: 1960
+  summary: Is the largest family of k-element sets with no r-petal sunflower bounded by C_r^k? Alweiss, Lovett,
+    Wu and Zhang (2020), Rao, and Bell, Chueluecha and Warnke (2021) brought the bound to (C r log k)^k. On 2026-11-24
+    OpenAI added a manuscript, "An exponential bound for sunflowers", that claims the conjecture for every fixed
+    number of petals, with a Lean formalization of the fixed-base bound. The Erdős problems database still lists
+    problem 20 as open.
+  why_it_matters: Sunflower bounds feed into circuit lower bounds, cryptography and the analysis of set systems.
+  prize:
+    amount: 1000
+    currency: USD
+    usd_approx: 1000
+    sponsor: Paul Erdős (bounty)
+    active: true
+    deadline: null
+    url: https://www.erdosproblems.com/
+  events:
+  - date: '2026-11-24'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://raw.githubusercontent.com/openai/math/main/history.md
+    note: 'Family 379: manuscript dated 2026-11-24 (committed to the repository 2026-11-25) claims a bound B_r^k
+      for sunflower-free families. The Lean scope note covers the existence of a constant C_r for k-element sets;
+      the explicit size of the constant is not formalized.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Sunflower (mathematics)
+    url: https://en.wikipedia.org/wiki/Sunflower_(mathematics)
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Erdős problems community database
+    url: https://github.com/teorth/erdosproblems
+  in_catalogs:
+  - erdos-problems
+  - formal-conjectures
+  - wikipedia-unsolved-math
+  tags:
+  - erdos
+  - set-systems
+  - ai-proof
+  confidence: 'OpenAI repository history, catalogue and Lean scope note for family 379, the teorth/erdosproblems
+    data file (problem 20: open, prize 1000 USD, last file update 2026-11-24) and the Wikipedia article read 2026-11-26.
+    One web search found no outside assessment; the claim is two days old.'
+  last_verified: '2026-11-26'
+- id: thompson-group-f-amenability
+  title: Amenability of Thompson's group F
+  domain: mathematics
+  subdomain: geometric group theory
+  kind: problem
+  status: claimed
+  posed_by: Richard Thompson (group); Ross Geoghegan (question)
+  year_posed: 1979
+  summary: Is Thompson's group F, the group of dyadic piecewise-linear homeomorphisms of the interval, amenable?
+    Several proofs in both directions have been announced and withdrawn over the decades. OpenAI's October 2026
+    release claims F is nonamenable, with a Lean formalization. Sang-hyun Kim and Yash Lodha posted a human-written
+    exposition of that proof on 2026-10-13; no journal has published the result.
+  why_it_matters: F is the standard test case separating amenability from the absence of free subgroups.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math
+    note: 'Family 248: manuscript "Thompson''s group F is nonamenable", dated 2026-09-23, with a Lean formalization
+      of nonamenability.'
+  - date: '2026-10-13'
+    kind: preprint
+    who: Sang-hyun Kim, Yash Lodha
+    url: https://arxiv.org/abs/2610.18360
+    note: '"A note on the proof of nonamenability of F" (arXiv 2610.18360): its stated goal is a human-written exposition
+      of the OpenAI proof.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia, Thompson groups
+    url: https://en.wikipedia.org/wiki/Thompson_groups
+  - label: OpenAI manuscript collection
+    url: https://github.com/openai/math
+  - label: Kim and Lodha note (arXiv 2610.18360)
+    url: https://arxiv.org/abs/2610.18360
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - amenability
+  - group-theory
+  - ai-proof
+  - lean
+  confidence: OpenAI repository catalogue and Lean scope note for family 248, the Kim-Lodha arXiv abstract and the
+    Wikipedia article read 2026-11-26, plus one web search. Specialists have rewritten the proof and other preprints
+    cite it, but I found no explicit statement of verification or publication, so the status stays claimed; under_review
+    is arguable. The year 1979 for the question was not checked.
+  last_verified: '2026-11-26'
+- id: twin-prime-conjecture
+  title: Twin prime conjecture
+  domain: mathematics
+  subdomain: analytic number theory
+  kind: conjecture
+  status: partially_resolved
+  summary: Are there infinitely many primes p with p + 2 also prime? Yitang Zhang proved in 2013 that some gap below
+    70 million occurs infinitely often; Maynard, Tao and the Polymath project lowered the bound to 246. The gap-2
+    case is open.
+  why_it_matters: It is the simplest question about the fine spacing of primes and one of Landau's four problems.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Twin_prime
+  - label: Wikipedia, Landau's problems
+    url: https://en.wikipedia.org/wiki/Landau%27s_problems
+  in_catalogs:
+  - landau-problems
+  - hilbert-problems
+  - wikipedia-unsolved-math
+  tags:
+  - primes
+  - prime-gaps
+  confidence: 'Wikipedia (Twin prime, edited 2026-11-02; Landau''s problems) read 2026-11-26: unsolved, bound 246.
+    One 2026 search found only unreviewed self-published proof claims, not listed. Not claimed in openai/math or
+    anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: union-closed-sets-conjecture
+  title: Union-closed sets conjecture (Frankl's conjecture)
+  domain: mathematics
+  subdomain: extremal combinatorics
+  kind: conjecture
+  status: open
+  posed_by: Péter Frankl
+  year_posed: 1979
+  summary: In every finite union-closed family of sets other than the one containing only the empty set, does some
+    element belong to at least half of the sets? Justin Gilmer's 2022 entropy argument gave the first constant fraction,
+    0.01, which others raised within a week to about 0.382 and later to 0.38271. The constant 1/2 is open.
+  why_it_matters: It is a basic statement about set systems that has resisted proof for over forty years.
+  events:
+  - date: 2022-11
+    kind: partial
+    who: Justin Gilmer
+    url: https://en.wikipedia.org/wiki/Union-closed_sets_conjecture
+    note: First constant lower bound (0.01), improved within a week to (3 - sqrt 5)/2 by several groups.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Union-closed_sets_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - set-systems
+  - entropy-method
+  confidence: 'Wikipedia read 2026-11-26: open, best cited constant 0.38271. One 2026 search found no accepted advance;
+    an arXiv manuscript claiming a full proof (revised March 2026) has no review or acceptance and is not listed.
+    Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: unknotting-number-additivity
+  title: Additivity of unknotting number under connected sum
+  domain: mathematics
+  subdomain: knot theory
+  kind: conjecture
+  status: refuted
+  posed_by: Hilmar Wendt (implicit); Cameron Gordon (explicit question)
+  year_posed: 1977
+  summary: Is the unknotting number of a connected sum of knots the sum of their unknotting numbers? Mark Brittenham
+    and Susan Hermiller showed in a June 2025 preprint that the (2,7) torus knot and its mirror image have a connected
+    sum unknottable in 5 crossing changes instead of 6. In January 2026 they posted further examples involving the
+    knots 4_1 and 5_1. The Annals of Mathematics site has an article page for the first paper; its publication details
+    were not confirmed.
+  why_it_matters: Unknotting number is one of the oldest knot invariants and almost nothing about it was known to
+    be additive or not.
+  events:
+  - date: '2025-06-30'
+    kind: refuted
+    who: Mark Brittenham, Susan Hermiller
+    url: https://arxiv.org/abs/2506.24088
+    note: First pair of knots with u(K1#K2) < u(K1) + u(K2) (arXiv:2506.24088; v2 2025-09-15).
+  - date: '2026-01-26'
+    kind: preprint
+    who: Mark Brittenham, Susan Hermiller
+    url: https://arxiv.org/abs/2601.18757
+    note: '''Unknotting number and connected sums: The knots 4_1 and 5_1'' (arXiv:2601.18757): additivity also fails
+      for these knots.'
+  - date: '2026'
+    kind: update
+    url: https://annals.math.princeton.edu/articles/22746
+    note: An Annals of Mathematics article page for the paper appears in search results; the page returned 404 when
+      fetched on 2026-11-26, so acceptance date and issue are unconfirmed.
+  ai_involvement: none
+  links:
+  - label: Brittenham and Hermiller, arXiv:2506.24088
+    url: https://arxiv.org/abs/2506.24088
+  - label: Wikipedia, Unknotting number
+    url: https://en.wikipedia.org/wiki/Unknotting_number
+  in_catalogs:
+  - wikipedia-unsolved-math
+  tags:
+  - knots
+  - counterexample
+  - recent-result
+  confidence: arXiv 2506.24088 and 2601.18757 and Wikipedia read 2026-11-26. The arXiv page shows no journal reference.
+    Two searches returned an Annals of Mathematics article page for the paper, but the page could not be fetched,
+    so the earlier 'accepted' event was downgraded to an update. The refuted status rests on the preprint, its coverage
+    (Quanta, 2025-09-22, per Wikipedia) and Wikipedia's wording.
+  last_verified: '2026-11-26'

@@ -1,0 +1,664 @@
+- id: aggregation-problem
+  title: Aggregation problem
+  domain: economics-social
+  subdomain: microfoundations of macroeconomics
+  kind: problem
+  status: open
+  summary: When can many heterogeneous agents be summed into one representative agent, or many capital goods into
+    one aggregate production function? Under the Sonnenschein-Mantel-Debreu results, aggregate demand inherits almost
+    none of the properties of individual demand beyond continuity and homogeneity. Macroeconomists keep using aggregates,
+    but the theoretical justification is weak.
+  why_it_matters: Representative-agent macro models depend on an aggregation step that general theory does not support.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Aggregation_problem
+  in_catalogs: []
+  tags:
+  - macroeconomics
+  - general-equilibrium
+  - smd-theorem
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; it names the aggregate production function and
+    the Sonnenschein-Mantel-Debreu theorem as the standard examples. Long-standing theoretical question; no 2025-26
+    search run.
+  last_verified: '2026-11-26'
+- id: backus-kehoe-kydland-puzzle
+  title: Backus-Kehoe-Kydland consumption correlation puzzle
+  aliases:
+  - international consumption correlations puzzle
+  domain: economics-social
+  subdomain: international macroeconomics
+  kind: problem
+  status: open
+  posed_by: David Backus, Patrick Kehoe, Finn Kydland
+  year_posed: 1992
+  summary: 'With complete international risk sharing, consumption should be more correlated across countries than
+    output. In the data the reverse holds: output is more correlated across countries than consumption. Incomplete
+    markets and non-traded goods help, but no model fits all the moments.'
+  why_it_matters: The gap shows how little risk countries actually share through financial markets.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Backus%E2%80%93Kehoe%E2%80%93Kydland_puzzle
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - risk-sharing
+  - business-cycles
+  - obstfeld-rogoff-six
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; the 1992 Backus, Kehoe and Kydland paper and the
+    direction of the puzzle are confirmed there. The sentence on proposed explanations is a general summary. No
+    2025-26 search run.
+  last_verified: '2026-11-26'
+- id: cambridge-capital-controversy
+  title: Cambridge capital controversy
+  domain: economics-social
+  subdomain: capital theory
+  kind: problem
+  status: open
+  posed_by: Joan Robinson, Piero Sraffa vs Paul Samuelson, Robert Solow
+  year_posed: 1953
+  summary: A 1950s-1970s dispute over whether heterogeneous capital goods can be measured as a single quantity for
+    an aggregate production function. Samuelson conceded in 1966 that reswitching is possible, which undercuts the
+    simple inverse link between the interest rate and capital intensity. Mainstream macroeconomics kept the aggregate
+    production function, and the theoretical issue was never formally settled.
+  why_it_matters: Growth accounting and much of macroeconomics still rely on aggregate capital.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Cambridge_capital_controversy
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - capital-theory
+  - history-of-thought
+  - reswitching
+  confidence: 'Wikipedia article read as raw wikitext 2026-11-26; Robinson''s 1953 paper and Samuelson''s 1966 article
+    on reswitching are confirmed there. ''Open'' is a judgement: the debate is historical and was never formally
+    settled. No 2025-26 search run.'
+  last_verified: '2026-11-26'
+- id: dividend-puzzle
+  title: Dividend puzzle
+  domain: economics-social
+  subdomain: corporate finance
+  kind: problem
+  status: open
+  posed_by: Fischer Black
+  year_posed: 1976
+  summary: In frictionless markets investors should not care whether firms pay dividends or retain earnings, and
+    taxes often favour buybacks, yet firms keep paying dividends and investors appear to value them. Clientele effects,
+    signalling, agency costs and behavioural preferences have all been proposed, without a consensus.
+  why_it_matters: Payout policy moves trillions of dollars a year and tests the Modigliani-Miller benchmark.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Dividend_puzzle
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - corporate-finance
+  - payout-policy
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; Fischer Black's 1976 article confirmed. The list
+    of proposed explanations is a general summary. No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: easterlin-paradox
+  title: Easterlin paradox
+  domain: economics-social
+  subdomain: happiness economics
+  kind: problem
+  status: open
+  posed_by: Richard Easterlin
+  year_posed: 1974
+  summary: Within a country at a given time, richer people report being happier, yet over the long run rising national
+    income has not brought a lasting rise in average happiness. Stevenson and Wolfers (2008, 2012) argued that the
+    time-series data do show a positive link; Easterlin and O'Connor (2020, 2022) defended the paradox. A 2026 working
+    paper by Oparina, Clark and Layard reports that income has no significant independent effect on well-being in
+    rich countries but does raise it in low-income ones.
+  why_it_matters: If growth does not raise well-being, GDP is a weak target for policy.
+  events:
+  - date: '2008'
+    kind: update
+    who: Betsey Stevenson, Justin Wolfers
+    url: https://en.wikipedia.org/wiki/Easterlin_paradox
+    note: Reported a positive happiness-income association over time; disputed by Easterlin.
+  - date: '2022'
+    kind: update
+    who: Richard Easterlin, Kelsey O'Connor
+    url: https://en.wikipedia.org/wiki/Easterlin_paradox
+    note: Handbook chapter restating and defending the paradox.
+  - date: 2026-05
+    kind: update
+    who: Ekaterina Oparina, Andrew Clark, Richard Layard
+    url: https://www.iza.org/publications/dp/18662/the-easterlin-paradox-at-50
+    note: 'IZA Discussion Paper 18662, "The Easterlin Paradox at 50": Gallup World Poll data for over 150 countries,
+      2009-2019. Income has no significant independent effect in rich countries across countries or over time, a
+      clear effect in low-income countries, and mixed results in between. Not peer reviewed.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Easterlin_paradox
+  - label: Oparina, Clark and Layard, The Easterlin Paradox at 50 (IZA DP 18662)
+    url: https://www.iza.org/publications/dp/18662/the-easterlin-paradox-at-50
+  in_catalogs: []
+  tags:
+  - well-being
+  - happiness
+  - gdp
+  confidence: One search on 2026-11-26; the IZA abstract page was read. The 2008 and 2022 events are from the Wikipedia
+    article and were not re-checked against the papers.
+  last_verified: '2026-11-26'
+- id: economic-calculation-problem
+  title: Economic calculation problem
+  aliases:
+  - socialist calculation debate
+  domain: economics-social
+  subdomain: comparative economic systems
+  kind: problem
+  status: open
+  posed_by: Ludwig von Mises
+  year_posed: 1920
+  summary: Mises argued in 1920 that without market prices for capital goods a central planner cannot allocate resources
+    rationally; Hayek recast it as a problem of dispersed, tacit knowledge. Lange and Lerner replied with trial-and-error
+    market socialism. The debate has revived around whether computers, big data or AI could make planning feasible,
+    and remains unresolved in theory.
+  why_it_matters: The question of what prices do that computation cannot is relevant again as firms and states plan
+    with AI.
+  events:
+  - date: '2023'
+    kind: update
+    who: Karras J. Lambert, Tate Fegley
+    url: https://en.wikipedia.org/wiki/Economic_calculation_problem
+    note: Journal of Economic Behavior & Organization article arguing that big data and AI help planners only when
+      fed by past market prices and used with market-style bidding.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Economic_calculation_problem
+  in_catalogs: []
+  tags:
+  - history-of-thought
+  - planning
+  - prices
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; the 2023 Lambert and Fegley article is cited there
+    (journal page not opened). Largely a historical debate; status open is a judgement. AI is a topic of the debate,
+    not a contributor to any claim. No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: equity-home-bias-puzzle
+  title: Equity home bias puzzle
+  domain: economics-social
+  subdomain: international finance
+  kind: problem
+  status: open
+  posed_by: Kenneth French, James Poterba
+  year_posed: 1991
+  summary: Investors hold far more domestic equity than standard portfolio theory recommends, giving up diversification
+    gains. Information costs, currency risk, hedging of non-traded income, and behavioural familiarity have all
+    been proposed. Home bias has declined since the 1990s but remains large.
+  why_it_matters: Home bias affects global risk sharing and the cost of capital across countries.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Equity_home_bias_puzzle
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - portfolio-choice
+  - diversification
+  - obstfeld-rogoff-six
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; French and Poterba (1991) confirmed as the first
+    academic study. The statement that home bias has declined since the 1990s is a general summary not checked against
+    data. No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: equity-premium-puzzle
+  title: Equity premium puzzle
+  domain: economics-social
+  subdomain: financial economics
+  kind: problem
+  status: open
+  posed_by: Rajnish Mehra, Edward C. Prescott
+  year_posed: 1985
+  summary: Stocks have historically out-returned government bonds by several percentage points a year, far more
+    than standard consumption-based models can explain without implausibly high risk aversion. Proposed answers
+    include rare disasters, myopic loss aversion, habit formation, long-run risk and survivorship bias in the US
+    record. None has become the consensus.
+  why_it_matters: The puzzle questions the core model economists use to link asset prices to household behaviour.
+  events:
+  - date: '2023'
+    kind: update
+    who: Edward McQuarrie
+    url: https://en.wikipedia.org/wiki/Equity_premium_puzzle
+    note: Financial Analysts Journal paper arguing that over multi-decade periods stocks sometimes beat bonds and
+      sometimes did not, so US 20th-century returns do not generalise.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Equity_premium_puzzle
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - asset-pricing
+  - macro-finance
+  - puzzle
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; Mehra and Prescott (1985) and the 2023 McQuarrie
+    paper are confirmed there (journal page not opened). No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: feldstein-horioka-puzzle
+  title: Feldstein-Horioka puzzle
+  domain: economics-social
+  subdomain: international macroeconomics
+  kind: problem
+  status: open
+  posed_by: Martin Feldstein, Charles Horioka
+  year_posed: 1980
+  summary: With mobile capital, a country's investment need not track its own saving, yet national saving and investment
+    rates are highly correlated. Obstfeld and Rogoff listed it among six major puzzles in international macroeconomics
+    (2000); Borio and Disyatat (2015) argue it reflects confusion between net resource flows and financing flows
+    rather than a real puzzle.
+  why_it_matters: The correlation is often read as a measure of how integrated world capital markets really are.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Feldstein%E2%80%93Horioka_puzzle
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - capital-mobility
+  - saving
+  - investment
+  - obstfeld-rogoff-six
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; Obstfeld and Rogoff (2000) and the Borio and Disyatat
+    (2015, BIS Working Paper 525) argument are confirmed there. No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: forward-premium-puzzle
+  title: Forward premium puzzle
+  aliases:
+  - Fama puzzle
+  - uncovered interest parity puzzle
+  domain: economics-social
+  subdomain: international finance
+  kind: problem
+  status: open
+  posed_by: Eugene Fama
+  year_posed: 1984
+  summary: Uncovered interest parity predicts that high-interest currencies should depreciate by about the interest
+    differential. In practice they tend to appreciate, which makes carry trades profitable on average. Risk premia,
+    peso problems and expectational errors have been proposed, without consensus.
+  why_it_matters: The puzzle challenges standard models of exchange rates and capital flows.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Forward_premium_anomaly
+  in_catalogs: []
+  tags:
+  - exchange-rates
+  - carry-trade
+  - puzzle
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; Fama (1984) confirmed. The article is a stub and
+    does not list the proposed explanations, which are a general summary. No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: future-vision-xprize
+  title: Future Vision XPRIZE
+  domain: economics-social
+  subdomain: arts and media
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation
+  year_posed: 2026
+  summary: A $3.5M competition for short films or trailers and treatments of optimistic, technology-positive science-fiction
+    films, run by XPRIZE with Salesforce, Google and Range Media Partners. Submissions ran from March to 15 August
+    2026 and drew more than 2,500 entries. The grand prize went to "The Gifted", credited to Jeff Synthesized, at
+    the Moonshots Live event in Los Angeles in late September 2026.
+  why_it_matters: It is an attempt to use a prize to shift cultural narratives rather than to reach a technical
+    goal.
+  prize:
+    amount: 3500000
+    currency: USD
+    usd_approx: 3500000
+    sponsor: XPRIZE Foundation; Salesforce (presenting sponsor), Google, Range Media Partners
+    active: false
+    deadline: '2026-08-15'
+    conditions: Grand prize of $2.5M in feature production funding (reported as an equity investment) plus $100k
+      cash; four other finalists $100k each; further prizes announced during the competition.
+    url: https://xprize.org/news/lights-camera-moonshot-announcing-future-vision-xprize
+  events:
+  - date: '2026-03-09'
+    kind: launched
+    who: XPRIZE Foundation
+    url: https://xprize.org/news/lights-camera-moonshot-announcing-future-vision-xprize
+    note: Competition announced and submissions opened; deadline 15 August 2026.
+  - date: '2026-09-25'
+    kind: award
+    who: Jeff Synthesized
+    url: https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/
+    note: Grand prize to "The Gifted" ($2.5M feature funding plus $100k), announced at Moonshots Live in Los Angeles.
+      The date is the scheduled finals date; Google's 28 September post says "last week".
+  ai_involvement: none
+  links:
+  - label: XPRIZE announcement
+    url: https://xprize.org/news/lights-camera-moonshot-announcing-future-vision-xprize
+  - label: Google on the winner
+    url: https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/
+  - label: GamesBeat on the award
+    url: https://gamesbeat.com/ai-short-film-the-gifted-wins-3-5m-xprize-and-chance-to-become-feature-movie/
+  in_catalogs:
+  - xprize
+  tags:
+  - film
+  - science-fiction
+  - culture
+  confidence: XPRIZE announcement, Google blog (2026-09-28) and GamesBeat (2026-09-28) read 2026-11-26. Purse, prize
+    split, sponsors, the 15 August deadline and the 25 September finals date are from the XPRIZE page; winner and
+    entry count from Google and GamesBeat. No XPRIZE page naming the winner was found (xprize.org/prizes/future-vision
+    returns 404), and no source states the award day outright. The XPRIZE page carries a notice that concerns were
+    raised about judging and about some submitted videos, and that XPRIZE removed some videos from its playlist;
+    no dated report of this was found. GamesBeat's headline calls the winner an AI short film; the entry keeps ai_involvement
+    none because no problem-solving claim is involved.
+  last_verified: '2026-11-26'
+- id: global-learning-xprize
+  title: Global Learning XPRIZE
+  domain: economics-social
+  subdomain: education
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation
+  year_posed: 2014
+  summary: A $15 million competition for open-source software that lets children teach themselves basic literacy
+    and numeracy within 15 months, without schools or teachers. Finalists were field-tested on 2,500 tablets across
+    141 villages in rural Tanzania, ending in 2018. Onebillion and Enuma (Kitkit School) were named co-winners of
+    the grand prize on 15 May 2019.
+  why_it_matters: A large field test of whether self-directed software can stand in for absent schooling.
+  prize:
+    amount: 15000000
+    currency: USD
+    usd_approx: 15000000
+    sponsor: Dick & Betsy DeVos Family Foundation, Tony Robbins Foundation
+    active: false
+    deadline: null
+    url: https://www.xprize.org/prizes/global-learning
+  events:
+  - date: '2019-05-15'
+    kind: award
+    who: onebillion, Enuma (Kitkit School)
+    url: https://www.xprize.org/prizes/global-learning
+    note: Co-winners of the grand prize.
+  ai_involvement: none
+  links:
+  - label: XPRIZE Global Learning
+    url: https://www.xprize.org/prizes/global-learning
+  in_catalogs:
+  - xprize
+  tags:
+  - xprize
+  - education
+  - edtech
+  confidence: 'xprize.org prize page read 2026-11-26: $15M purse, 2014 launch, both benefactors, 2,500 tablets in
+    141 villages, 15-month field test ending 2018 and the two co-winners are confirmed. The 15 May 2019 date is
+    the date of XPRIZE''s news item on the award.'
+  last_verified: '2026-11-26'
+- id: great-divergence
+  title: The Great Divergence and the origins of the Industrial Revolution
+  domain: economics-social
+  subdomain: economic history
+  kind: problem
+  status: open
+  posed_by: Samuel Huntington (term); Kenneth Pomeranz (2000 book)
+  year_posed: 2000
+  summary: Why did north-western Europe, and Britain first, break into sustained growth while Qing China, Mughal
+    India and other advanced economies did not, and when did the gap open? Explanations include coal and New World
+    resources (Pomeranz), high wages and cheap energy (Allen), political fragmentation and culture (Mokyr), institutions
+    and colonial extraction. Dating estimates run from the 15th century to after 1800.
+  why_it_matters: The answer bears on what conditions let any economy escape stagnation.
+  events:
+  - date: '2021'
+    kind: update
+    who: Jack Goldstone
+    url: https://en.wikipedia.org/wiki/Great_Divergence
+    note: Review finds sustained divergence only after about 1750-1800 in north-western Europe.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Great_Divergence
+  in_catalogs: []
+  tags:
+  - economic-history
+  - industrial-revolution
+  - growth
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; the 2021 Goldstone review and the range of proposed
+    dates are confirmed there. Attribution of single explanations to Pomeranz, Allen and Mokyr is a compressed summary.
+    No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: home-bias-in-trade-puzzle
+  title: Home bias in trade puzzle
+  aliases:
+  - border effect
+  domain: economics-social
+  subdomain: international trade
+  kind: problem
+  status: open
+  posed_by: John McCallum
+  year_posed: 1995
+  summary: McCallum found that trade between Canadian provinces was about 20 times larger than trade between provinces
+    and US states of similar size and distance; later estimates cut the factor to roughly 6-12. Border barriers,
+    language and networks explain part of it, but home bias also appears within US states.
+  why_it_matters: The size of the border effect tells us how far trade integration can go.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Home_bias_in_trade_puzzle
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - trade
+  - gravity-model
+  - obstfeld-rogoff-six
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; McCallum (1995), the factor of 20 and the later
+    6-12 range (Helliwell and others) are confirmed there. The last sentence of the summary is a general statement
+    not checked. No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: phillips-curve-flattening
+  title: Inflation dynamics and the flat Phillips curve
+  aliases:
+  - missing disinflation
+  - missing inflation
+  domain: economics-social
+  subdomain: macroeconomics / monetary policy
+  kind: problem
+  status: open
+  summary: In the 2010s inflation barely responded to large swings in unemployment, and the estimated slope of the
+    Phillips curve shrank; Hazell, Herreno, Nakamura and Steinsson (2022) found it small. The 2021-2023 inflation
+    surge and its fall without a recession raised new questions about nonlinearity, supply shocks and expectations.
+    Economists do not agree on a model that fits all of these episodes.
+  why_it_matters: Central banks set interest rates using some version of this relationship.
+  events:
+  - date: '2022'
+    kind: update
+    who: Hazell, Herreno, Nakamura, Steinsson
+    url: https://en.wikipedia.org/wiki/Phillips_curve
+    note: Quarterly Journal of Economics study using US state data estimated a small slope, and found it was small
+      in the early 1980s too.
+  ai_involvement: none
+  links:
+  - label: Phillips curve (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Phillips_curve
+  in_catalogs: []
+  tags:
+  - inflation
+  - monetary-policy
+  - phillips-curve
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; the 2022 Hazell, Herreno, Nakamura and Steinsson
+    result is confirmed there. The 2021-2023 framing is a general summary. One search on 2026-11-26 found working
+    papers arguing for a nonlinear curve at high labour-market tightness and others calling that evidence fragile;
+    none was opened (the VoxEU page returned 403), so no event was added.
+  last_verified: '2026-11-26'
+- id: ppp-puzzle
+  title: Purchasing power parity puzzle and exchange-rate disconnect
+  domain: economics-social
+  subdomain: international finance
+  kind: problem
+  status: open
+  posed_by: Kenneth Rogoff
+  year_posed: 1996
+  summary: Real exchange rates are very volatile in the short run yet deviations from purchasing power parity die
+    out only slowly, with half-lives of several years, too slow to be explained by sticky prices alone. Relatedly,
+    exchange rates move with little apparent connection to the macroeconomic fundamentals that models say should
+    drive them.
+  why_it_matters: Without a working exchange-rate model, open-economy policy relies on rules of thumb.
+  ai_involvement: none
+  links:
+  - label: Real exchange-rate puzzles (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Real_exchange-rate_puzzles
+  in_catalogs:
+  - wikipedia-unsolved-economics
+  tags:
+  - exchange-rates
+  - ppp
+  - obstfeld-rogoff-six
+  confidence: Wikipedia article read as raw wikitext 2026-11-26 (the old URL was a redirect; replaced). It confirms
+    the Obstfeld and Rogoff (2000) listing and the exchange-rate disconnect. The attribution to Rogoff (1996) and
+    the half-life statement are not in the article and remain from memory. No 2025-26 search run.
+  last_verified: '2026-11-26'
+- id: productivity-paradox
+  title: Productivity paradox
+  aliases:
+  - Solow paradox
+  - AI productivity paradox
+  domain: economics-social
+  subdomain: growth / economics of technology
+  kind: problem
+  status: open
+  posed_by: Robert Solow
+  year_posed: 1987
+  summary: Solow wrote in 1987 that "you can see the computer age everywhere but in the productivity statistics."
+    The late-1990s US productivity surge eased the original puzzle, but productivity growth slowed again after the
+    mid-2000s despite smartphones, cloud computing and now generative AI. In 2026 a Federal Reserve staff paper
+    and a survey of about 6,000 executives both found little measurable effect of AI on aggregate productivity so
+    far. Explanations include mismeasurement, adoption lags and the need for organisational change.
+  why_it_matters: Whether AI raises measured productivity will shape wages, public finances and growth forecasts
+    this decade.
+  events:
+  - date: 2026-02
+    kind: update
+    url: https://fortune.com/2026/02/17/ai-productivity-paradox-ceo-study-robert-solow-information-technology-age/
+    note: 'NBER working paper 34836, a survey of about 6,000 executives in the US, UK, Germany and Australia: nearly
+      90% of firms reported no effect of AI on employment or productivity over the past three years, while expecting
+      a 1.4% productivity gain over the next three.'
+  - date: 2026-05
+    kind: update
+    who: Danial Lashkari, Jeremy Pearce
+    url: https://en.wikipedia.org/wiki/Productivity_paradox
+    note: AEA Papers and Proceedings study of the paradox in US manufacturing at firm and industry level.
+  - date: '2026'
+    kind: update
+    who: Nick Carollo, Leland Crane, Daniel Garcia Molina, Joseph Nichols
+    url: https://www.federalreserve.gov/econres/feds/files/2026074pap.pdf
+    note: Federal Reserve staff paper (FEDS 2026-074) judged the effect of AI on aggregate US productivity growth
+      small so far and attributed the recent pickup to factors that predate generative AI.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Productivity_paradox
+  - label: Federal Reserve FEDS 2026-074
+    url: https://www.federalreserve.gov/econres/feds/files/2026074pap.pdf
+  in_catalogs: []
+  tags:
+  - productivity
+  - technology
+  - ai
+  - growth
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; one search run 2026-11-26. The Federal Reserve
+    paper's abstract was read from the PDF (it gives no month; the authors say the analysis was completed in June
+    2026). The NBER survey is reported from Fortune (2026-02-17), which does not name its authors; the paper itself
+    was not opened. Other 2026 estimates found in the search (St. Louis Fed, The Economist) differ in method and
+    were not added. AI is the subject here, not a contributor to a claim.
+  last_verified: '2026-11-26'
+- id: replication-crisis
+  title: Replication crisis in the social and life sciences
+  domain: economics-social
+  subdomain: metascience
+  kind: problem
+  status: open
+  summary: 'Large replication projects find that a large share of published findings do not hold up: the 2015 Reproducibility
+    Project replicated 36% of 97 psychology results, and later projects in economics and the social sciences found
+    rates near 50-60%. In April 2026 the DARPA-funded SCORE project reported in Nature that 49% of the 164 papers
+    it re-tested replicated; the papers were sampled from a pool of 3,900 social-science articles published 2009-2018.
+    Causes and fixes (pre-registration, larger samples, open data) are still debated.'
+  why_it_matters: Policy and further research rest on published results that may be wrong about half the time.
+  events:
+  - date: 2015-08
+    kind: update
+    who: Open Science Collaboration (Brian Nosek)
+    url: https://en.wikipedia.org/wiki/Replication_crisis
+    note: 36% of 97 significant psychology findings replicated, at about half the original effect size.
+  - date: '2026-04-01'
+    kind: update
+    who: SCORE project (Center for Open Science and collaborators)
+    url: https://www.cos.io/about/news/large-scale-collaboration-releases-new-findings-on-research-credibility
+    note: Three Nature papers (Miske et al. on reproducibility, Aczel et al. on robustness, Tyner et al. on replicability).
+      Of 164 papers re-tested, 49% replicated; data were available for 24% of 600 papers assessed.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Replication_crisis
+  - label: Center for Open Science on the SCORE results
+    url: https://www.cos.io/about/news/large-scale-collaboration-releases-new-findings-on-research-credibility
+  in_catalogs: []
+  tags:
+  - metascience
+  - psychology
+  - reproducibility
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; Center for Open Science release of 2026-04-01 read
+    2026-11-26 and one search run. DARPA funding, the 3,900-paper pool, 164 papers re-tested and the 49% rate are
+    from that release; the Nature papers themselves were not opened. The earlier wording that half of results from
+    3,900 papers replicated overstated the replicated sample and was corrected. The 36% of 97 figure for 2015 is
+    from Wikipedia.
+  last_verified: '2026-11-26'
+- id: xprize-accelerate-learning
+  title: XPRIZE Accelerate Learning
+  domain: economics-social
+  subdomain: education
+  kind: challenge
+  status: open
+  posed_by: XPRIZE Foundation
+  year_posed: 2026
+  summary: A $6M competition launched in November 2026 to raise foundational literacy and numeracy among first-graders
+    in Sub-Saharan Africa and India. The $5M Core Track rewards a gain of at least 25 percentage points in children
+    reaching mastery for under $10 per child per year; the $1M Last Mile Moonshot Track asks for a 50-point gain
+    for under $40. Registration closes in February and March 2027 and winners are planned for 2029.
+  why_it_matters: Hundreds of millions of children are in school without learning to read or count.
+  prize:
+    amount: 6000000
+    currency: USD
+    usd_approx: 6000000
+    sponsor: XPRIZE; sponsored by the Gates Foundation and anonymous sponsors, with ShikshaNext and British Asian
+      Trust as strategic partners
+    active: true
+    deadline: '2027-03-15'
+    conditions: 'Core Track ($5M): at least 25 percentage points more first-graders at mastery for under $10 per
+      child per year. Last Mile Moonshot Track ($1M): at least 50 points for under $40. Registration and qualifying
+      submissions due 15 Feb 2027 (Moonshot) and 15 Mar 2027 (Core); dates are marked preliminary. Solutions are
+      tested in partner schools with independent evaluation; winners planned for 2029.'
+    url: https://www.xprize.org/prizes/accelerate-learning
+  events:
+  - date: '2026-11-10'
+    kind: launched
+    who: XPRIZE Foundation
+    url: https://www.xprize.org/prizes/accelerate-learning
+    note: Competition launched and registration opened; registration closes 15 Feb 2027 (Moonshot) and 15 Mar 2027
+      (Core).
+  ai_involvement: none
+  links:
+  - label: XPRIZE competition page
+    url: https://www.xprize.org/prizes/accelerate-learning
+  in_catalogs:
+  - xprize
+  tags:
+  - education
+  - literacy
+  - numeracy
+  confidence: 'xprize.org competition page read 2026-11-26: purse, both tracks, thresholds, launch date, registration
+    deadlines and the 2029 winners date are confirmed. That page names the Gates Foundation and anonymous sponsors,
+    Rwanda, AUDA-NEPAD and Equity Group Foundation as prize partners, ShikshaNext and British Asian Trust as strategic
+    partners and IDinsight as testing partner. A Business Wire India release (2026-11-11) describes an independent
+    evaluation; neither source names a randomised controlled trial, so that wording was removed. The deadline field
+    now holds the Core Track registration deadline, not the award year.'
+  last_verified: '2026-11-26'

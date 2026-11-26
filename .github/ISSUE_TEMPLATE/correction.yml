@@ -1,0 +1,37 @@
+name: Correction or removal
+description: An entry is wrong, out of date or unfair to someone, or you want something left out.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you want?
+      options:
+        - The status is wrong
+        - A claim or event is misdescribed (who, when, what)
+        - A newer development is missing
+        - A link is dead or wrong
+        - Remove my name or my claim
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry id
+      description: Shown at the bottom of the entry's panel on the site, for example riemann-hypothesis.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what is the case
+      description: Which field or event, what it says now, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the preprint, repository, announcement or prize page that supports the change.

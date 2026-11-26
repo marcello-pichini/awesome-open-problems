@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Big Problems: recent claims, records and awards</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/"/>
+<link rel="self" href="https://thirtysix.github.io/awesome-open-problems/feed.xml"/>
+<id>https://thirtysix.github.io/awesome-open-problems/</id>
+<updated>2026-11-25T00:00:00Z</updated>
+<author><name>Big Problems catalog</name></author>
+<entry>
+<title>Yang-Mills existence and mass gap: update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:yang-mills-mass-gap"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:yang-mills-mass-gap:2026-11-25:update</id>
+<updated>2026-11-25T00:00:00Z</updated>
+<summary>2026-11-25. Yang-Mills group (shepherding committee): November assessment of OpenAI's 4 November submission, which adds matching to a perturbative reference at every finite order. The group writes that agreement of that reference with conventional Yang-Mills perturbation theory 'remains under review; human review so far is limited', and that neither release establishes a mass gap. The repository also lists a submission by Alpöge and Sussman dated 15 November as work in progress. Source: https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf</summary>
+</entry>
+<entry>
+<title>Riemann hypothesis: update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis:2026-11-25:update</id>
+<updated>2026-11-25T00:00:00Z</updated>
+<summary>2026-11-25. Luke Sernau and Anthropic colleagues: A much shorter Lean proof of the same five theorems is posted. Wikipedia reports that Andrew Sutherland confirmed both shortened versions on 2026-11-26, and Rubinstein reports the same for the compact edition. Source: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/</summary>
+</entry>
+<entry>
+<title>Generalized Riemann hypothesis: update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis:2026-11-25:update</id>
+<updated>2026-11-25T00:00:00Z</updated>
+<summary>2026-11-25. Luke Sernau and Anthropic colleagues: A much shorter Lean proof of the same five theorems is posted; Rubinstein reports on 2026-11-26 that its compact edition passes his checks. Source: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/</summary>
+</entry>
+<entry>
+<title>Generalized Riemann hypothesis: formalized (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis:2026-11-25:formalized</id>
+<updated>2026-11-25T00:00:00Z</updated>
+<summary>2026-11-25. Andrew Sutherland: Verification page (last updated 2026-11-25): the five headline theorems, three of them GRH statements for Dirichlet L-functions, are accepted by Lean's kernel, nanoda, lean4lean and comparator runs. The page states that only Dirichlet L-functions are covered. Source: https://math.mit.edu/~drew/grh/</summary>
+</entry>
+<entry>
+<title>VP versus VNP (Valiant's algebraic P vs NP): claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:vp-vs-vnp"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:vp-vs-vnp:2026-11-24:claim</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI (internal model): 'Paths, trees and grids separate Valiant's hierarchy' and 'Circuit lower bounds for Hamiltonian cycle and the permanent' (family 379), which the history says subsume the 23 November manuscript. OpenAI's Lean scope note says the strict inclusions are formalized and the explicit lower bounds are not. Source: https://github.com/openai/math/blob/main/history.md</summary>
+</entry>
+<entry>
+<title>Erdős-Rado sunflower conjecture (Erdős problem 20): claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:sunflower-conjecture"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:sunflower-conjecture:2026-11-24:claim</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI: Family 379: manuscript dated 2026-11-24 (committed to the repository 2026-11-25) claims a bound B_r^k for sunflower-free families. The Lean scope note covers the existence of a constant C_r for k-element sets; the explicit size of the constant is not formalized. Source: https://raw.githubusercontent.com/openai/math/main/history.md</summary>
+</entry>
+<entry>
+<title>Strongly polynomial algorithm for linear programming (Smale's 9th problem): claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:smale-ninth-problem"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:smale-ninth-problem:2026-11-24:claim</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI (internal model): 'Strongly polynomial linear programming' (family 380): a deterministic strongly polynomial algorithm for linear programs with real coefficients, also covering convex quadratic programming and deterministic mean-payoff games. OpenAI's Lean scope note covers strongly polynomial feasibility and optimization for rational linear programs. Source: https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-polynomial-linear-programming-November-24-2026</summary>
+</entry>
+<entry>
+<title>Strongly polynomial algorithm for linear programming (Smale's 9th problem): claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:smale-ninth-problem"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:smale-ninth-problem:2026-11-24:claim</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI (internal model): Companion manuscript 'Superpolynomial graph diameter of simple polytopes' claims bounded simple rational polytopes whose graph diameter is superpolynomial in the number of facets, against the polynomial Hirsch conjecture. Source: https://github.com/openai/math/blob/main/history.md</summary>
+</entry>
+<entry>
+<title>Solving parity games in polynomial time: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:parity-games-polynomial"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:parity-games-polynomial:2026-11-24:update</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI (internal model): 'Strongly polynomial linear programming' (family 380) claims strongly polynomial time for deterministic mean-payoff games. Its related-work discussion notes that deterministic parity games reduce to deterministic mean-payoff games with exponentially large rewards; the abstract states no separate parity-games theorem. Source: https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-polynomial-linear-programming-November-24-2026</summary>
+</entry>
+<entry>
+<title>Matrix multiplication exponent ω: claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:matrix-multiplication-exponent"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:matrix-multiplication-exponent:2026-11-24:claim</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI (internal model): 'The matrix multiplication exponent is nine fourths' (family 379) claims ω = 9/4 over every field, with a Lean formalization of the exponent statement. Source: https://github.com/openai/math/blob/main/history.md</summary>
+</entry>
+<entry>
+<title>Complexity of integer multiplication (is n log n optimal?): claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:integer-multiplication-complexity"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:integer-multiplication-complexity:2026-11-24:claim</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI (internal model): 'The logarithmic exponent of integer multiplication on tapes' (family 379): time n(1+log n)^(1/2+o(1)), and an Ω(n sqrt(log n)) lower bound under a variable-count Weak ETH. OpenAI's Lean scope note for family 109, added the same day, covers both statements. Source: https://github.com/openai/math/blob/main/history.md</summary>
+</entry>
+<entry>
+<title>Fourier transform in o(n log n) operations: claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:fft-complexity"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:fft-complexity:2026-11-24:claim</id>
+<updated>2026-11-24T00:00:00Z</updated>
+<summary>2026-11-24. OpenAI (internal model): 'The logarithmic exponent of finite Fourier transforms' (family 379). OpenAI's Lean scope note says the formalization covers an Ω(n sqrt(log n)) lower bound and an O(n (log n)^(1/2+ε)) upper bound for binary linear gates. Source: https://github.com/openai/math/blob/main/history.md</summary>
+</entry>
+<entry>
+<title>VP versus VNP (Valiant's algebraic P vs NP): claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:vp-vs-vnp"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:vp-vs-vnp:2026-11-23:claim</id>
+<updated>2026-11-23T00:00:00Z</updated>
+<summary>2026-11-23. Anthropic (internal Claude model): 'VP ≠ VNP over every field', by Claude (Anthropic), in the vp-vnp folder: more than m^(c (log m)^(1/3)) gates for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2. The README says paper and Lean proof were written by AI models and that no human mathematician has checked the proof. Source: https://github.com/anthropics/formal-math/tree/main/vp-vnp</summary>
+</entry>
+<entry>
+<title>VP versus VNP (Valiant's algebraic P vs NP): claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:vp-vs-vnp"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:vp-vs-vnp:2026-11-23:claim</id>
+<updated>2026-11-23T00:00:00Z</updated>
+<summary>2026-11-23. OpenAI (internal model): 'VP and VNP are different' added with a Lean formalization; the release history says the result was obtained on 6 November 2026. Source: https://github.com/openai/math/blob/main/history.md</summary>
+</entry>
+<entry>
+<title>Universal influenza vaccine: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:universal-influenza-vaccine"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:universal-influenza-vaccine:2026-11-23:update</id>
+<updated>2026-11-23T00:00:00Z</updated>
+<summary>2026-11-23. CIDRAP: Database lists 253 candidates: 207 preclinical, 20 in phase 1, 17 in phase 2, 7 in phase 3 and 2 approved. Source: https://ivr.cidrap.umn.edu/universal-influenza-vaccine-technology-landscape</summary>
+</entry>
+<entry>
+<title>P versus NP: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:p-vs-np"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:p-vs-np:2026-11-23:update</id>
+<updated>2026-11-23T00:00:00Z</updated>
+<summary>2026-11-23. OpenAI; Anthropic: Both labs published proposed proofs that VP and VNP differ (openai/math, result dated 2026-11-06; anthropics/formal-math, vp-vnp folder). Wikipedia describes neither as independently verified. This is the algebraic analogue, not a P versus NP claim. Source: https://en.wikipedia.org/wiki/P_versus_NP_problem</summary>
+</entry>
+<entry>
+<title>Finite-time blowup for the 3D incompressible Euler equations: update (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:euler-blowup-3d"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:euler-blowup-3d:2026-11-23:update</id>
+<updated>2026-11-23T00:00:00Z</updated>
+<summary>2026-11-23. Matei Coiculescu: Guest post on Tao's blog stating the theorem and sketching the proof. The post says its text was written without AI assistance and that LLM tools assisted the technical proofs. Source: https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/</summary>
+</entry>
+<entry>
+<title>Solving parity games in polynomial time: retracted (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:parity-games-polynomial"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:parity-games-polynomial:2026-11-22:retracted</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<summary>2026-11-22. Rick van der Heijden; Tom van Dijk: Author withdrew arXiv:2511.03752, writing that the algorithm is incorrect and crediting Tom van Dijk with a four-vertex counterexample. Source: https://arxiv.org/abs/2511.03752</summary>
+</entry>
+<entry>
+<title>Riemann hypothesis: update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis:2026-11-21:update</id>
+<updated>2026-11-21T00:00:00Z</updated>
+<summary>2026-11-21. Michael Rubinstein: Independent rebuild: all 175,187 modules compile and the headline theorems use only Lean's three standard axioms. His explanatory paper is a working draft that reduces RH to hypotheses it does not yet prove. Source: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/</summary>
+</entry>
+<entry>
+<title>Riemann hypothesis: formalized (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis:2026-11-21:formalized</id>
+<updated>2026-11-21T00:00:00Z</updated>
+<summary>2026-11-21. Lean FRO and Mathlib Initiative: Joint statement certifying that the proved theorem matches Mathlib's RiemannHypothesis statement and that several independent proof checkers accept the exported proof. Source: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/</summary>
+</entry>
+<entry>
+<title>Generalized Riemann hypothesis: update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis:2026-11-21:update</id>
+<updated>2026-11-21T00:00:00Z</updated>
+<summary>2026-11-21. Michael Rubinstein: Independent compilation and kernel replay of the Lean development: all 175,187 modules compile, and the five headline theorems, including GRH for Dirichlet L-functions, use only Lean's three standard axioms. The check was run with Claude Code. Source: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/</summary>
+</entry>
+<entry>
+<title>Riemann hypothesis: claim (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:riemann-hypothesis:2026-11-20:claim</id>
+<updated>2026-11-20T00:00:00Z</updated>
+<summary>2026-11-20. Levent Alpöge: Lean-only proof of RH and of GRH for Dirichlet L-functions, about 17 million lines in 175,187 modules, developed with an unreleased Claude model between 2026-10-06 and 2026-11-16 according to Wikipedia. Source: https://alpo.ge/remark.pdf</summary>
+</entry>
+<entry>
+<title>Navier-Stokes existence and smoothness: claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:navier-stokes-existence-smoothness"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:navier-stokes-existence-smoothness:2026-11-20:claim</id>
+<updated>2026-11-20T00:00:00Z</updated>
+<summary>2026-11-20. Levent Alpöge, Tristan Buckmaster: 79-page paper "Finite-time blow-up for the Navier-Stokes equations" with a Lean formalization. The repository says the numerical certificate and the interval-arithmetic computation that checks it are not included and are not part of the formalization. Tao calls the strategy broadly clear and says more work is needed for a professionally written proof. Source: https://github.com/tristanbuckmaster/navier-stokes/</summary>
+</entry>
+<entry>
+<title>Generalized Riemann hypothesis: claim (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis:2026-11-20:claim</id>
+<updated>2026-11-20T00:00:00Z</updated>
+<summary>2026-11-20. Levent Alpöge: Announcement of a Lean-only proof, found working with Claude, of RH and of GRH for Dirichlet L-functions. He writes that he expects the extended Riemann hypothesis to follow with more time. Source: https://alpo.ge/remark.pdf</summary>
+</entry>
+<entry>
+<title>Generalized Riemann hypothesis: claim (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:generalized-riemann-hypothesis:2026-11-20:claim</id>
+<updated>2026-11-20T00:00:00Z</updated>
+<summary>2026-11-20. Alessandro Masullo (announced by Ravi Vakil): Vakil's blog post announces Masullo's proposed proof of GRH, written without AI and examined for months by Brian Conrad. Vakil makes no claim about its correctness; his 2026-11-22 update says several people have identified problems, which must be resolved before the proof could be accepted. Quanta gives the length as 940 pages. Source: https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/</summary>
+</entry>
+<entry>
+<title>Finite-time blowup for the 3D incompressible Euler equations: claim (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:euler-blowup-3d"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:euler-blowup-3d:2026-11-20:claim</id>
+<updated>2026-11-20T00:00:00Z</updated>
+<summary>2026-11-20. Levent Alpöge, Tristan Buckmaster, Matei Coiculescu: Paper "Finite-time singularity formation for the three-dimensional Euler equations" with a Lean formalization; the Lean repository gives 2026-11-18 as the date of the frozen manuscript and says the periodic Beale-Kato-Majda criterion behind Corollary 8.3 is not formalized. Tao lists it as the most digested of the three results announced that day. Source: https://cims.nyu.edu/~tristanb/cc.pdf</summary>
+</entry>
+<entry>
+<title>Arc Institute Virtual Cell Challenge: award (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:virtual-cell-challenge"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:virtual-cell-challenge:2026-11-19:award</id>
+<updated>2026-11-19T00:00:00Z</updated>
+<summary>2026-11-19. Arc Institute: 2026 winners: BioInsight AI Lab (Illumina) $100,000; FlowState (independent researchers) $50,000; X-team (Xaira Therapeutics) $25,000. 805 teams made a final entry. Arc reports that the winning team combined human work with LLM-based research agents. Source: https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up</summary>
+</entry>
+<entry>
+<title>Humanity's Last Exam (HLE): record (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:humanitys-last-exam"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:humanitys-last-exam:2026-11-19:record</id>
+<updated>2026-11-19T00:00:00Z</updated>
+<summary>2026-11-19. Anthropic (Claude Fable 5.2): HLE-Diamond top scores per Artificial Analysis, as cited on Wikipedia: Claude Fable 5.2 80.2%, GPT-6.2 Astra 72.2%, Gemini 4 Neon 71.3%. Source: https://en.wikipedia.org/wiki/Humanity%27s_Last_Exam</summary>
+</entry>
+<entry>
+<title>Large Text Compression Benchmark (enwik9): record (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:large-text-compression-benchmark"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:large-text-compression-benchmark:2026-11-18:record</id>
+<updated>2026-11-18T00:00:00Z</updated>
+<summary>2026-11-18. Ryan Landay: ex-girlfriend 2.0: archive 88,983,124 bytes, top of the table; not a Hutter Prize candidate. Source: https://mattmahoney.net/dc/text.html</summary>
+</entry>
+<entry>
+<title>ARC-AGI-3 interactive benchmark: record (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:arc-agi-3"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:arc-agi-3:2026-11-17:record</id>
+<updated>2026-11-17T00:00:00Z</updated>
+<summary>2026-11-17. OpenAI (GPT-6.2): 100.00% listed on the results page (frontier model, not the Kaggle competition). Source: https://arcprize.org/results</summary>
+</entry>
+<entry>
+<title>ARC-AGI-2 benchmark: record (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:arc-agi-2"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:arc-agi-2:2026-11-17:record</id>
+<updated>2026-11-17T00:00:00Z</updated>
+<summary>2026-11-17. OpenAI (GPT-6.2): 95.8% listed on the ARC Prize results page; no cost shown. Source: https://arcprize.org/results</summary>
+</entry>
+<entry>
+<title>DARPA Triage Challenge: award (Prize closed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:darpa-triage-challenge"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:darpa-triage-challenge:2026-11-13:award</id>
+<updated>2026-11-13T00:00:00Z</updated>
+<summary>2026-11-13. RoboScout (systems), Disruptors (data): Finals concluded at Disaster City, Texas (DARPA release 16 November 2026). Systems: RoboScout $1.5M, DART runner-up $500,000. Data: Disruptors $1M, OCA-SENTINEL runner-up $300,000. Self-funded: UAS-DTU $300,000, Guardian Angel $150,000. Source: https://www.darpa.mil/news/2026/triage-finals-winners</summary>
+</entry>
+<entry>
+<title>Strong Exponential Time Hypothesis (SETH): update (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:strong-exponential-time-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:strong-exponential-time-hypothesis:2026-11-12:update</id>
+<updated>2026-11-12T00:00:00Z</updated>
+<summary>2026-11-12. Ramamohan Paturi: Posted the prompt that OpenAI says led to its result; it asks for an unconditional deterministic refutation of SETH. Source: https://ethdiscussion.blog/2026/11/12/openai-prompt-that-led-to-the-eth-refutation/</summary>
+</entry>
+<entry>
+<title>RSA Factoring Challenge: record (Prize closed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:rsa-factoring-challenge"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:rsa-factoring-challenge:2026-11-12:record</id>
+<updated>2026-11-12T00:00:00Z</updated>
+<summary>2026-11-12. Eric Lu (Cognition): RSA-270 (895 bits) reported factored, per Wikipedia's citation of a MersenneForum post by Lu. Source: https://www.mersenneforum.org/node/1125296?p=1130660#post1130660</summary>
+</entry>
+<entry>
+<title>Classical complexity of integer factorization: record (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:integer-factorization-complexity"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:integer-factorization-complexity:2026-11-12:record</id>
+<updated>2026-11-12T00:00:00Z</updated>
+<summary>2026-11-12. Eric Lu (Cognition): RSA-270 (895 bits) reported factored, per Wikipedia's citation of a MersenneForum post by Lu; no method or compute details given. Source: https://www.mersenneforum.org/node/1125296?p=1130660#post1130660</summary>
+</entry>
+<entry>
+<title>Exponential Time Hypothesis (ETH): update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:exponential-time-hypothesis"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:exponential-time-hypothesis:2026-11-12:update</id>
+<updated>2026-11-12T00:00:00Z</updated>
+<summary>2026-11-12. Ramamohan Paturi: Posted the prompt that OpenAI says led to its result; the prompt asked the model to refute SETH. Source: https://ethdiscussion.blog/2026/11/12/openai-prompt-that-led-to-the-eth-refutation/</summary>
+</entry>
+<entry>
+<title>Effective therapeutic cancer vaccines: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:therapeutic-cancer-vaccines"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:therapeutic-cancer-vaccines:2026-11-11:update</id>
+<updated>2026-11-11T00:00:00Z</updated>
+<summary>2026-11-11. Georgina Long and colleagues: Phase 3 results published in NEJM: "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma". Source: https://doi.org/10.1056/NEJMoa2609762</summary>
+</entry>
+<entry>
+<title>Cusp-core problem: preprint (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:cuspy-halo-problem"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:cuspy-halo-problem:2026-11-11:preprint</id>
+<updated>2026-11-11T00:00:00Z</updated>
+<summary>2026-11-11. Qinwei Yuan, Yong Shi et al.: Reports a dark matter core of about 7.6 kpc in the gas-rich dwarf UGCA 320, about four times the stellar half-light radius; not yet peer reviewed. Source: https://arxiv.org/abs/2611.15528</summary>
+</entry>
+<entry>
+<title>Yang-Mills existence and mass gap: update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:yang-mills-mass-gap"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:yang-mills-mass-gap:2026-11-10:update</id>
+<updated>2026-11-10T00:00:00Z</updated>
+<summary>2026-11-10. Yang-Mills group (shepherding committee): Assessment 1 published. The repository summary reads: 'In our opinion, this submission proves that a relativistic quantum field theory satisfying the Wightman axioms can be constructed as a scaling limit of four-dimensional Wilson lattice gauge theory for any simple compact gauge group. It does not prove that the infinite-volume limit is unique or that there is a mass gap.' Source: https://github.com/yang-mills-group/YM</summary>
+</entry>
+<entry>
+<title>XPRIZE Accelerate Learning: launched (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:xprize-accelerate-learning"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:xprize-accelerate-learning:2026-11-10:launched</id>
+<updated>2026-11-10T00:00:00Z</updated>
+<summary>2026-11-10. XPRIZE Foundation: Competition launched and registration opened; registration closes 15 Feb 2027 (Moonshot) and 15 Mar 2027 (Core). Source: https://www.xprize.org/prizes/accelerate-learning</summary>
+</entry>
+<entry>
+<title>Unique Games Conjecture: update (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:unique-games-conjecture"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:unique-games-conjecture:2026-11-10:update</id>
+<updated>2026-11-10T00:00:00Z</updated>
+<summary>2026-11-10. Dana Moshkovitz: Public lecture 'The Unique Games Conjecture – Proved (!!?)' explaining the claimed proof, as cited by Wikipedia. Source: https://en.wikipedia.org/wiki/Unique_games_conjecture</summary>
+</entry>
+<entry>
+<title>A practical lithium-air battery: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:practical-lithium-air-battery"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:practical-lithium-air-battery:2026-11-10:update</id>
+<updated>2026-11-10T00:00:00Z</updated>
+<summary>2026-11-10. Wu Kai (CATL), reported by electrive: Report that CATL chief scientist Wu Kai presented lithium-air as a long-term research focus, with no target year. Source: https://electrive.com/2026/11/10/catl-explores-lithium-air-batteries-as-a-long-term-research-focus</summary>
+</entry>
+<entry>
+<title>Yang-Mills existence and mass gap: update (Under review)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:yang-mills-mass-gap"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:yang-mills-mass-gap:2026-11-09:update</id>
+<updated>2026-11-09T00:00:00Z</updated>
+<summary>2026-11-09. Michael R. Douglas, David J. Gross (chair), Arthur Jaffe, Igor R. Klebanov, Nikita Nekrasov: Third committee statement, announcing publication the next day of the Lean code and of a validation document 'which summarizes the results and our checks of this submission, specifically that it proves the existence of pure Yang-Mills theory according to the problem statements which are standard in physics and mathematics'. Source: https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf</summary>
+</entry>
+<entry>
+<title>Matrix multiplication exponent ω: preprint (Claimed)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:matrix-multiplication-exponent"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:matrix-multiplication-exponent:2026-11-06:preprint</id>
+<updated>2026-11-06T00:00:00Z</updated>
+<summary>2026-11-06. Mahmut Levent Doğan, Vladimir Lysikov, Keiya Sakabe, Michael Walter: arXiv:2611.09716, 'Tensor value and the 9/4 bound for matrix multiplication': an exposition of the OpenAI upper bound, valid over every field, using a variant of the Coppersmith-Winograd tensor value. Source: https://arxiv.org/abs/2611.09716</summary>
+</entry>
+<entry>
+<title>A cure for type 1 diabetes: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:type-1-diabetes-cure"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:type-1-diabetes-cure:2026-11-02:update</id>
+<updated>2026-11-02T00:00:00Z</updated>
+<summary>2026-11-02. Vertex Pharmaceuticals: Third-quarter results: Vertex said it has decided to focus on accelerating VX-017, an islet cell therapy usable regardless of blood type, over zimislecel, which is designed for blood types A or AB only. It expects VX-017 to enter pivotal development in 2027. The release gives no regulatory filing plan for zimislecel. Source: https://news.vrtx.com/node/35446</summary>
+</entry>
+<entry>
+<title>NIH Repurposing Generic (ReGen) Drugs Evidence Package Challenge: launched (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:nih-regen-drug-repurposing-challenge"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:nih-regen-drug-repurposing-challenge:2026-11-02:launched</id>
+<updated>2026-11-02T00:00:00Z</updated>
+<summary>2026-11-02. NIH: Registration opened. Source: https://www.nih.gov/challenges/repurposing-generic-regen-drugs-evidence-package-challenge</summary>
+</entry>
+<entry>
+<title>ARC Prize: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:arc-prize"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:arc-prize:2026-11-02:update</id>
+<updated>2026-11-02T00:00:00Z</updated>
+<summary>2026-11-02. ARC Prize Foundation: Submissions closed (papers due 8 November); results to be announced 4 December 2026. Source: https://arcprize.org/competitions/2026</summary>
+</entry>
+<entry>
+<title>Origin of supermassive black hole seeds: update (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:supermassive-black-hole-seeds"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:supermassive-black-hole-seeds:2026-11-01:update</id>
+<updated>2026-11-01T00:00:00Z</updated>
+<summary>2026-11-01. Whalen et al.: ApJL paper argues little red dots are galaxies forming direct-collapse black holes. Source: https://en.wikipedia.org/wiki/Little_Red_Dots</summary>
+</entry>
+<entry>
+<title>Vesuvius Challenge (Herculaneum scrolls): award (Open)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:vesuvius-challenge"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:vesuvius-challenge:2026-11:award</id>
+<updated>2026-11-01T00:00:00Z</updated>
+<summary>2026-11. First Letters prizes of $50k each awarded in October and November 2026 for first legible letters in PHerc. 343, 306B, 211, 846A and 846B. The winners page lists $2,199,250 awarded since 2023. Source: https://scrollprize.org/winners</summary>
+</entry>
+<entry>
+<title>Protein structure prediction from sequence: update (Partly resolved)</title>
+<link href="https://thirtysix.github.io/awesome-open-problems/#activity:protein-structure-prediction"/>
+<id>https://thirtysix.github.io/awesome-open-problems/#activity:protein-structure-prediction:2026-11:update</id>
+<updated>2026-11-01T00:00:00Z</updated>
+<summary>2026-11. CASP organisers: CASP17 prediction season finished; assessment results scheduled for 29 November 2026, conference in Rome on 1-5 December 2026. Source: https://predictioncenter.org/casp17</summary>
+</entry>
+</feed>

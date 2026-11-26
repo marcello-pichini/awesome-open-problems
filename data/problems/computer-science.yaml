@@ -1,0 +1,1757 @@
+- id: 3sum-conjecture
+  title: 3SUM conjecture (strongly subquadratic 3SUM)
+  domain: computer-science
+  subdomain: fine-grained complexity
+  kind: conjecture
+  status: claimed
+  posed_by: Anka Gajentaan and Mark Overmars
+  year_posed: 1995
+  summary: The conjecture held that deciding whether three of n numbers sum to zero needs n^(2-o(1)) time. In a
+    preprint posted on 5 October 2026, Josh Alman and Virginia Vassilevska Williams gave a deterministic O(n^1.9992)
+    algorithm for polynomially bounded integers and an O(n^1.998) expected-time algorithm for reals, and state that
+    both versions of the conjecture are refuted. The authors write that Claude, in an internal Anthropic research
+    session, discovered the core algorithm, which Anthropic shared with them in September 2026. Ruhollah Majdoddin
+    (n^(1.9945+o(1))) and Chan, Itakura, Ma and Yu (an algorithm without matrix multiplication) posted follow-up
+    preprints within a month; none of this work has been refereed.
+  why_it_matters: Dozens of computational-geometry lower bounds were proven conditionally on 3SUM and now need new
+    foundations.
+  events:
+  - date: '2026-10-05'
+    kind: preprint
+    who: Josh Alman, Virginia Vassilevska Williams (algorithm credited to Claude)
+    ai_involved: true
+    url: https://arxiv.org/abs/2610.06783
+    note: arXiv:2610.06783, 'Truly Subquadratic 3SUM and Truly Subcubic APSP via Triangles in Sparse Lopsided Graphs'.
+      The authors write that Claude discovered the algorithm in an internal Anthropic session with no human input,
+      that Anthropic shared it with them in September 2026 under a confidentiality agreement and offered compensation,
+      and that they take full responsibility for the paper.
+  - date: '2026-10-06'
+    kind: formalized
+    who: Anthropic
+    ai_involved: true
+    url: https://github.com/anthropics/formal-math/tree/main/3sum-apsp
+    note: 'Lean 4 formalization added to anthropics/formal-math (commit dated 6 October 2026 UTC). The README lists
+      as proved for a word RAM: Exact Triangle, 3SUM in O(n^1.9992), (min,+)-product and APSP in O(n^2.99942), and
+      Zero-Weight k-Clique. It lists the running times for real inputs as not proved for any machine.'
+  - date: '2026-10-12'
+    kind: preprint
+    who: Ruhollah Majdoddin (with Claude models)
+    ai_involved: true
+    url: https://arxiv.org/abs/2610.17420
+    note: arXiv:2610.17420; deterministic 3SUM in n^(1.9945+o(1)) and 3XOR in O(n^1.99451). Wikipedia quotes the
+      paper as saying it was written with Claude Opus 5.5 and Claude Fable 5.1 under the author's direction and
+      that the author takes full responsibility.
+  - date: '2026-10-30'
+    kind: preprint
+    who: Timothy M. Chan, Reina Itakura, Zhiyuan Ma, Yuancheng Yu
+    url: https://arxiv.org/abs/2610.42012
+    note: arXiv:2610.42012; a different randomized truly subquadratic 3SUM algorithm for integers that avoids matrix
+      multiplication, a claimed refutation of the k-SUM hypothesis for odd k, and deterministic algorithms for real
+      3SUM and real APSP.
+  ai_involvement: primary
+  links:
+  - label: Alman and Vassilevska Williams preprint (arXiv:2610.06783)
+    url: https://arxiv.org/abs/2610.06783
+  - label: Anthropic formal-math (3sum-apsp)
+    url: https://github.com/anthropics/formal-math/tree/main/3sum-apsp
+  - label: Majdoddin preprint (arXiv:2610.17420)
+    url: https://arxiv.org/abs/2610.17420
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/3SUM
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - fine-grained-complexity
+  - computational-geometry
+  - ai-assisted
+  confidence: 'Read on 2026-11-26: the three arXiv abstract pages, the methodology section of the Alman and Vassilevska
+    Williams PDF, and the Anthropic repository README and commit log. One web search found no journal acceptance,
+    error report or withdrawal. Status stays claimed because every paper is an unrefereed preprint. The Majdoddin
+    AI-use statement comes from a Wikipedia quotation, not from the PDF.'
+  last_verified: '2026-11-26'
+- id: aanderaa-karp-rosenberg-conjecture
+  title: Aanderaa–Karp–Rosenberg (evasiveness) conjecture
+  domain: computer-science
+  subdomain: query complexity
+  kind: conjecture
+  status: open
+  posed_by: Stål Aanderaa, Richard Karp, Arnold Rosenberg
+  year_posed: 1973
+  summary: Must every nontrivial monotone graph property be evasive, meaning that any algorithm must query all n(n−1)/2
+    possible edges in the worst case? The conjecture is proven for prime-power n, and quadratic lower bounds are
+    known in general.
+  why_it_matters: It is a classic test of how topological methods bound the cost of decision trees.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Aanderaa%E2%80%93Karp%E2%80%93Rosenberg_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - query-complexity
+  - graph-properties
+  confidence: 'Wikipedia read 2026-11-26: still open; proved for prime-power n (Kahn, Saks and Sturtevant, 1984).
+    One search found no 2025-2026 result. Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: apsp-hypothesis
+  title: All-pairs shortest paths in truly subcubic time (APSP hypothesis)
+  domain: computer-science
+  subdomain: fine-grained complexity / graph algorithms
+  kind: conjecture
+  status: claimed
+  summary: The APSP hypothesis held that all-pairs shortest paths on n-vertex graphs with polynomially bounded integer
+    weights needs n^(3-o(1)) time. In their 5 October 2026 preprint Josh Alman and Virginia Vassilevska Williams
+    claim a deterministic truly subcubic algorithm for the (min,+)-product and APSP, O(n^2.9995) in the abstract
+    and O(n^2.99942) in the detailed theorem, and state that the hypothesis is refuted. The authors credit Claude
+    with discovering the underlying algorithm, and Anthropic published a Lean formalization of the integer-weight
+    bound. The work has not been refereed.
+  why_it_matters: A large class of graph and matrix problems were shown equivalent to APSP, so a subcubic algorithm
+    transfers to all of them.
+  events:
+  - date: '2026-10-05'
+    kind: preprint
+    who: Josh Alman, Virginia Vassilevska Williams (algorithm credited to Claude)
+    ai_involved: true
+    url: https://arxiv.org/abs/2610.06783
+    note: arXiv:2610.06783 claims APSP on directed graphs with polynomially bounded integer weights in O(n^2.9995)
+      time (Theorem 22 gives 2.99942). The authors write that Claude discovered the algorithm and that they take
+      full responsibility for the paper.
+  - date: '2026-10-06'
+    kind: formalized
+    who: Anthropic
+    ai_involved: true
+    url: https://github.com/anthropics/formal-math/tree/main/3sum-apsp
+    note: Lean 4 formalization added to anthropics/formal-math; the README lists the (min,+)-product and APSP in
+      O(n^2.99942) steps on a word RAM among the five proved headline claims, and lists real-input running times
+      as not proved for any machine.
+  - date: '2026-10-12'
+    kind: preprint
+    who: Ruhollah Majdoddin (with Claude models)
+    ai_involved: true
+    url: https://arxiv.org/abs/2610.17420
+    note: arXiv:2610.17420 claims Exact Triangle, (min,+)-product and APSP in n^(2.9945+o(1)).
+  - date: '2026-10-30'
+    kind: preprint
+    who: Timothy M. Chan, Reina Itakura, Zhiyuan Ma, Yuancheng Yu
+    url: https://arxiv.org/abs/2610.42012
+    note: arXiv:2610.42012 gives deterministic reductions that yield a truly subcubic deterministic algorithm for
+      real-weighted APSP.
+  ai_involvement: primary
+  links:
+  - label: Alman and Vassilevska Williams preprint (arXiv:2610.06783)
+    url: https://arxiv.org/abs/2610.06783
+  - label: Anthropic formal-math (3sum-apsp)
+    url: https://github.com/anthropics/formal-math/tree/main/3sum-apsp
+  - label: Shortest path problem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shortest_path_problem
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - fine-grained-complexity
+  - graph-algorithms
+  - ai-assisted
+  confidence: 'Read on 2026-11-26: the arXiv abstract and PDF of the main paper, the two follow-up abstracts, and
+    the Anthropic repository README. One web search (shared with the 3SUM entry) found no acceptance, error report
+    or withdrawal. Unrefereed preprints, so the status stays claimed.'
+  last_verified: '2026-11-26'
+- id: bqp-vs-np
+  title: Relationship between BQP and NP (power of quantum computers)
+  domain: computer-science
+  subdomain: quantum complexity
+  kind: problem
+  status: open
+  summary: Can quantum computers solve NP-complete problems efficiently, and is BQP strictly more powerful than
+    classical randomized computation (BPP)? Neither question is settled; Raz and Tal gave an oracle separation placing
+    BQP outside the polynomial hierarchy in 2018. Experimental "quantum advantage" claims remain contested as classical
+    simulation methods improve, and they do not bear on the complexity-class question directly.
+  why_it_matters: It determines which problems quantum computers could solve that classical machines cannot.
+  events:
+  - date: '2018'
+    kind: partial
+    who: Ran Raz, Avishay Tal
+    url: https://en.wikipedia.org/wiki/BQP
+    note: Oracle relative to which BQP is not contained in the polynomial hierarchy.
+  - date: '2026'
+    kind: update
+    who: Tindall et al.
+    url: https://en.wikipedia.org/wiki/Quantum_supremacy
+    note: A tensor-network study published in Science argued that a number of D-Wave's quantum-annealing experiments,
+      for which D-Wave had claimed supremacy, can be simulated classically with comparable or better accuracy (per
+      Wikipedia).
+  ai_involvement: none
+  links:
+  - label: BQP (Wikipedia)
+    url: https://en.wikipedia.org/wiki/BQP
+  - label: Quantum supremacy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Quantum_supremacy
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - quantum-computing
+  - complexity-classes
+  - quantum-advantage
+  confidence: 'Wikipedia (BQP, Quantum supremacy) read 2026-11-26: the relation between BQP and NP is listed as
+    unknown. One 2026 search on quantum-advantage claims found the D-Wave dispute still running (D-Wave published
+    a rebuttal in May 2026) and nothing that changes the status. Not claimed in openai/math or anthropics/formal-math
+    (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: busy-beaver-bb5
+  title: Fifth Busy Beaver value BB(5)
+  domain: computer-science
+  subdomain: computability
+  kind: problem
+  status: resolved
+  posed_by: Tibor Radó (Busy Beaver function)
+  year_posed: 1962
+  summary: The bbchallenge collaboration proved in July 2024 that BB(5) = 47,176,870 by deciding the halting behaviour
+    of all 181,385,789 relevant 5-state machines, with a Coq (Rocq) formalization. It is the first new Busy Beaver
+    value in over 40 years and the first ever formally verified; the human-readable paper appeared on arXiv in September
+    2025.
+  why_it_matters: It shows that a large online collaboration plus a proof assistant can settle a question that resisted
+    experts for decades.
+  events:
+  - date: '2024-07-02'
+    kind: accepted
+    who: bbchallenge collaboration
+    url: https://discuss.bbchallenge.org/t/july-2nd-2024-we-have-proved-bb-5-47-176-870/237
+    note: Forum announcement by Tristan Stérin that BB(5) = 47,176,870 is proved in Coq (proof by mxdys); Yannick
+      Forster and Théo Zimmermann confirmed that the formal statement matches the claim.
+  - date: '2025-09-15'
+    kind: preprint
+    who: The bbchallenge Collaboration and 19 authors
+    url: https://arxiv.org/abs/2509.12337
+    note: '''Determination of the fifth Busy Beaver value''; v2 on 2026-03-23.'
+  ai_involvement: none
+  links:
+  - label: arXiv paper
+    url: https://arxiv.org/abs/2509.12337
+  - label: Quanta, July 2024
+    url: https://quantamagazine.org/amateur-mathematicians-find-fifth-busy-beaver-turing-machine-20240702
+  in_catalogs: []
+  tags:
+  - computability
+  - formal-verification
+  - collaborative
+  - recently-resolved
+  confidence: bbchallenge forum post, arXiv 2509.12337 and the Quanta article read 2026-11-26. The result rests
+    on a machine-checked Coq proof; the arXiv page shows no journal reference yet. No search run.
+  last_verified: '2026-11-26'
+- id: busy-beaver-bb6
+  title: Sixth Busy Beaver value BB(6)
+  domain: computer-science
+  subdomain: computability
+  kind: problem
+  status: open
+  posed_by: Tibor Radó
+  year_posed: 1962
+  summary: What is the maximum number of steps a halting 6-state, 2-symbol Turing machine can run? The current champion,
+    found by mxdys in June 2025, shows BB(6) exceeds 10↑↑10↑↑10↑↑8. Deciding BB(6) requires settling "Cryptids"
+    such as Antihydra, whose behaviour resembles open Collatz-type problems; about 600 machines up to equivalence
+    remained unresolved on 30 October 2026.
+  why_it_matters: Busy Beaver values mark where machine-checked mathematics meets undecidability; BB(6) already
+    encodes Collatz-like questions nobody can answer.
+  events:
+  - date: 2024-06
+    kind: update
+    who: bbchallenge community
+    url: https://wiki.bbchallenge.org/wiki/BB(6)
+    note: Antihydra recognised as a Cryptid.
+  - date: 2025-06
+    kind: record
+    who: mxdys
+    url: https://wiki.bbchallenge.org/wiki/BB(6)
+    note: New champion; the wiki gives S(6) > 10↑↑10↑↑10↑↑8, with runtime about 10↑↑10↑↑10↑↑8.10.
+  - date: '2026-10-30'
+    kind: update
+    who: mxdys
+    url: https://wiki.bbchallenge.org/wiki/BB(6)
+    note: Holdout list at 608 machines up to equivalence (1,303 without).
+  ai_involvement: none
+  links:
+  - label: bbchallenge wiki BB(6)
+    url: https://wiki.bbchallenge.org/wiki/BB(6)
+  - label: Busy beaver (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Busy_beaver
+  - label: Quanta, Aug 2025
+    url: https://www.quantamagazine.org/busy-beaver-hunters-reach-numbers-that-overwhelm-ordinary-math-20250822/
+  in_catalogs: []
+  tags:
+  - computability
+  - turing-machines
+  - collaborative
+  confidence: bbchallenge wiki (edited 2026-11-26) and the Quanta article read 2026-11-26. One 2026 search found
+    no newer champion. Quanta and the wiki use different notations for the lower bound; the wiki figure is used.
+  last_verified: '2026-11-26'
+- id: discrete-logarithm-complexity
+  title: Classical complexity of the discrete logarithm
+  domain: computer-science
+  subdomain: computational number theory / cryptography
+  kind: problem
+  status: open
+  summary: Can discrete logarithms in finite fields or elliptic-curve groups be computed in polynomial time on a
+    classical computer? Shor's algorithm solves the problem on a quantum computer, but no classical polynomial algorithm
+    is known, and generic elliptic-curve groups resist even subexponential attacks.
+  why_it_matters: Diffie–Hellman key exchange and elliptic-curve signatures depend on it.
+  ai_involvement: none
+  links:
+  - label: Discrete logarithm (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Discrete_logarithm
+  - label: Discrete logarithm records (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Discrete_logarithm_records
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - cryptography
+  - number-theory
+  confidence: 'Wikipedia (Discrete logarithm records) read 2026-11-26: the prime-field record is still 795 bits
+    (2019) and none of the 131-bit Certicom elliptic-curve challenges has been met as of 2026. One search found
+    no 2025-2026 record. Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: dynamic-optimality-conjecture
+  title: Dynamic optimality conjecture (splay trees)
+  domain: computer-science
+  subdomain: data structures
+  kind: conjecture
+  status: open
+  posed_by: Daniel Sleator and Robert Tarjan
+  year_posed: 1985
+  summary: Do splay trees perform within a constant factor of the best possible binary search tree algorithm on
+    every access sequence? Tango trees were the first online BST shown to be O(log log n)-competitive. In July 2026
+    Chmel, Haeupler, Hladík, Koucký, Roeyskoe, Rozhoň, Sladký and Tarjan posted a preprint showing that splay trees
+    themselves are O(log log n · log² log log n)-competitive; the constant-factor conjecture is open.
+  why_it_matters: A proof would show that one simple self-adjusting data structure is universally optimal among
+    binary search trees.
+  events:
+  - date: '2026-07-20'
+    kind: preprint
+    who: Petr Chmel, Bernhard Haeupler, Richard Hladík, Michal Koucký, Antti Roeyskoe, Václav Rozhoň, Ondřej Sladký,
+      Robert E. Tarjan
+    url: https://arxiv.org/abs/2607.18498
+    note: '''Splay trees are almost dynamically optimal'' (arXiv:2607.18498): competitive ratio O(log log n · log²
+      log log n), the first o(log n) bound for splay trees. No journal reference yet.'
+  ai_involvement: none
+  links:
+  - label: Splay tree (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Splay_tree
+  - label: Chmel et al., arXiv:2607.18498
+    url: https://arxiv.org/abs/2607.18498
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - data-structures
+  - online-algorithms
+  confidence: Wikipedia (Splay tree) and arXiv 2607.18498 read 2026-11-26. The 2026 preprint has no review record
+    yet. The Tango tree statement is from background knowledge; the Wikipedia page does not discuss it. Not claimed
+    in openai/math or anthropics/formal-math (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: edit-distance-subquadratic
+  title: Edit distance in strongly subquadratic time
+  domain: computer-science
+  subdomain: fine-grained complexity / string algorithms
+  kind: problem
+  status: open
+  summary: Can the edit distance between two strings of length n be computed in O(n^(2-ε)) time? Backurs and Indyk
+    showed in 2015 that a positive answer would refute SETH. The October 2026 claimed refutations of the Exponential
+    Time Hypothesis would, if correct, also refute SETH and remove that barrier, but nobody has announced an exact
+    subquadratic algorithm. Recent results, including one in OpenAI's October 2026 release, are approximation schemes.
+  why_it_matters: Edit distance is central to bioinformatics and text processing, where quadratic time is a practical
+    bottleneck.
+  events:
+  - date: '2015'
+    kind: partial
+    who: Arturs Backurs, Piotr Indyk
+    note: 'Conditional lower bound: a strongly subquadratic algorithm would refute SETH.'
+  - date: '2026-10-06'
+    kind: update
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: 'The openai/math release includes ''An almost-linear approximation scheme for edit distance'' (family
+      121, manuscript dated 2026-09-24): a randomized (1+ε) approximation in N^(1+o(1)) expected time. It is an
+      approximation result, not an exact algorithm, and has no independent review.'
+  ai_involvement: none
+  links:
+  - label: Edit distance (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Edit_distance
+  - label: Exponential time hypothesis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Exponential_time_hypothesis
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - string-algorithms
+  - fine-grained-complexity
+  confidence: Wikipedia (Edit distance, Exponential time hypothesis) and the openai/math index read 2026-11-26.
+    One 2026 search found only approximation results. The statement that refuting ETH also refutes SETH is the standard
+    implication (SETH implies ETH); no source was found that discusses its effect on edit distance. The Backurs-Indyk
+    result is cited by the 2026 papers found in the search and is not on the Wikipedia page. ai_involvement stays
+    none because no AI claim addresses exact edit distance.
+  last_verified: '2026-11-26'
+- id: exponential-time-hypothesis
+  title: Exponential Time Hypothesis (ETH)
+  aliases:
+  - ETH
+  domain: computer-science
+  subdomain: fine-grained complexity
+  kind: conjecture
+  status: under_review
+  posed_by: Russell Impagliazzo and Ramamohan Paturi
+  year_posed: 1999
+  summary: 'ETH conjectures that 3-SAT cannot be solved in time 2^o(n) on n variables. On 26 October 2026 OpenAI
+    and Anthropic each published a claimed disproof with a Lean formalization, and each says an internal model found
+    it on 16 October: a deterministic algorithm that counts satisfying assignments of k-CNF formulas in subexponential
+    time. A working group led by Russell Impagliazzo, Ramamohan Paturi and Ryan Williams is examining the OpenAI
+    proof. Its opening post says the organisers'' involvement is not certification of the claim, and it had announced
+    no verdict by 26 November 2026.'
+  why_it_matters: Hundreds of conditional lower bounds in parameterized and exact algorithms assume ETH, so they
+    lose their basis if it falls. Anthropic's write-up says its result is purely asymptotic and says nothing about
+    solving formulas in practice.
+  events:
+  - date: '1999'
+    kind: posed
+    who: Russell Impagliazzo, Ramamohan Paturi
+    note: Hypothesis formulated; the sparsification lemma with Zane followed.
+  - date: '2026-10-16'
+    kind: claim
+    who: OpenAI internal model; Anthropic internal Claude model
+    ai_involved: true
+    url: https://openai.com/index/building-scientific-understanding-with-academic-communities/
+    note: 'Date on which each company says its model found the disproof: OpenAI''s announcement gives 16 October
+      for the natural-language proof and 17 October for the Lean formalization; Anthropic''s paper says an internal
+      Claude research model found the core algorithm on 16 October with no human input. Neither was public before
+      26 October.'
+  - date: '2026-10-26'
+    kind: preprint
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf
+    note: '''The Exponential Time Hypothesis is False'' (manuscript dated 25 October, family 378). The manuscript
+      claims time (n+m)^O(1) 2^O(n log log n/sqrt(log n)); OpenAI''s Lean scope note says the formalized bound has
+      (log log n)^2 in the exponent, which is still subexponential.'
+  - date: '2026-10-26'
+    kind: preprint
+    who: Anthropic (paper credited to Claude)
+    ai_involved: true
+    url: https://github.com/anthropics/formal-math/tree/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth
+    note: '''A 2^o(n) Time Algorithm for 3-SAT'', by Claude (Anthropic), dated 26 October 2026: #3-SAT in 2^O(n
+      log log n/sqrt(log n)). The repository CI re-checks the Lean proof with the independent nanoda kernel. The
+      paper notes OpenAI''s concurrent claim.'
+  - date: '2026-10-26'
+    kind: update
+    who: Russell Impagliazzo, Ramamohan Paturi, Ryan Williams
+    url: https://ethdiscussion.blog/
+    note: 'OpenAI announced that a group led by the three would examine and explain its proof, and released the
+      manuscript and Lean files at the group''s request. The group''s opening blog post says: ''Our involvement
+      should not be taken as certification of the claim.'''
+  - date: '2026-11-12'
+    kind: update
+    who: Ramamohan Paturi
+    url: https://ethdiscussion.blog/2026/11/12/openai-prompt-that-led-to-the-eth-refutation/
+    note: Posted the prompt that OpenAI says led to its result; the prompt asked the model to refute SETH.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Exponential_time_hypothesis
+  - label: OpenAI announcement (26 October 2026)
+    url: https://openai.com/index/building-scientific-understanding-with-academic-communities/
+  - label: Anthropic formal-math (eth)
+    url: https://github.com/anthropics/formal-math/tree/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth
+  - label: 'ETH: Community Examination and Discussion (working-group blog)'
+    url: https://ethdiscussion.blog/
+  - label: HackerNoon explainer with expert reactions
+    url: https://hackernoon.com/openai-and-anthropic-claim-ai-has-disproved-a-27-year-old-computer-science-hypothesis
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - fine-grained-complexity
+  - sat
+  - ai-generated-proof
+  - lean
+  confidence: 'Read on 2026-11-26: OpenAI''s announcement and repository history, OpenAI''s Lean scope note, the
+    Anthropic README and paper, and the working-group blog. The blog reports no error and no verdict; one web search
+    found none either, and Wikipedia (November 2026) says the claim has not gone through academic review. The working
+    group covers the OpenAI proof; I found no comparable formal review of the Anthropic paper.'
+  last_verified: '2026-11-26'
+- id: fft-complexity
+  title: Fourier transform in o(n log n) operations
+  domain: computer-science
+  subdomain: algorithms / arithmetic complexity
+  kind: problem
+  status: claimed
+  summary: Can the discrete Fourier transform of length n be computed in fewer than order n log n arithmetic operations,
+    and what is the true lower bound? OpenAI's public release of 6 October 2026 includes a model-generated manuscript
+    claiming an O(n (log n)^(1-δ)) algorithm with δ = 10^-13 in an exact complex-arithmetic model. A manuscript
+    added on 24 November 2026 claims that the minimum number of binary linear gates is N (log N)^(1/2+o(1)), with
+    a Lean formalization of both bounds. Neither has been refereed.
+  why_it_matters: The FFT is among the most used algorithms in science and engineering.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: '''An explicit power saving for the exact discrete Fourier transform'' (family 130, ''Exact Fourier transforms
+      below n log n''; manuscript dated 25 September 2026), δ = 10^-13, with exact complex arithmetic and a supplied
+      root of unity.'
+  - date: '2026-10-31'
+    kind: preprint
+    who: Zhihao Yao, Sichao Liu
+    url: https://arxiv.org/abs/2611.01257
+    note: 'arXiv:2611.01257, ''A Numerical Refinement of an Exact Discrete Fourier Transform Bound'': O(n (log n)^(1-δ))
+      with δ = 0.0030201659 in an exact complex-arithmetic RAM model, refining what the abstract calls Kartal''s
+      instantiation of Sussman''s construction; the abstract says the theorem is proved in Lean.'
+  - date: '2026-11-24'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/history.md
+    note: '''The logarithmic exponent of finite Fourier transforms'' (family 379). OpenAI''s Lean scope note says
+      the formalization covers an Ω(n sqrt(log n)) lower bound and an O(n (log n)^(1/2+ε)) upper bound for binary
+      linear gates.'
+  ai_involvement: primary
+  links:
+  - label: Fast Fourier transform (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fast_Fourier_transform
+  - label: 'OpenAI math manuscripts: manuscript map'
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: 'OpenAI math manuscripts: release history'
+    url: https://github.com/openai/math/blob/main/history.md
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - algorithms
+  - fft
+  - ai-generated-proof
+  confidence: 'Read on 2026-11-26: the OpenAI repository README, history, manuscript map and Lean scope notes for
+    families 130 and 379, and the arXiv abstract of the Yao and Liu preprint. The repository was created on 6 October
+    2026, so the earlier ''September 2026'' date was the manuscript date, not the release date. One web search found
+    commentary on practicality but no expert verification. I did not check how the Yao and Liu construction relates
+    to OpenAI''s.'
+  last_verified: '2026-11-26'
+- id: generalized-star-height-problem
+  title: Generalized star-height problem
+  domain: computer-science
+  subdomain: formal languages
+  kind: problem
+  status: claimed
+  summary: Can every regular language be written with a generalized regular expression (allowing complement) of
+    star height at most 1, or is there any uniform bound? OpenAI's public release of 6 October 2026 includes three
+    model-generated manuscripts claiming uniform bounds of 13, 4 and 3, with a Lean formalization of the bound of
+    3. Whether height 1 or 2 suffices would stay open even if the claim holds, and no expert assessment has been
+    published.
+  why_it_matters: It is a long-standing basic question about how much nesting regular expressions need.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: '''Generalized Star Height at Most Three'' (family 134; manuscripts dated 25 September 2026), with companion
+      manuscripts giving bounds of 13 and 4. OpenAI''s Lean scope note says the formalization proves the bound of
+      three.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Generalized_star-height_problem
+  - label: OpenAI math manuscripts (family 134)
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - formal-languages
+  - regular-expressions
+  - ai-generated-proof
+  confidence: 'Read on 2026-11-26: the OpenAI manuscript map and the Lean scope note for family 134, and the Wikipedia
+    article, which says ''if confirmed''. One web search found no expert reaction or review.'
+  last_verified: '2026-11-26'
+- id: graph-isomorphism-complexity
+  title: Complexity of graph isomorphism
+  domain: computer-science
+  subdomain: computational complexity / algorithms
+  kind: problem
+  status: partially_resolved
+  summary: Can one decide in polynomial time whether two graphs are isomorphic? László Babai's 2015 algorithm runs
+    in quasipolynomial time (with a 2017 correction after Harald Helfgott found a flaw), but whether the problem
+    is in P, or is NP-intermediate, is open. The full version of Babai's canonical-form result had not appeared
+    as of 2025.
+  why_it_matters: It is the leading natural candidate for an NP-intermediate problem.
+  events:
+  - date: 2015-11
+    kind: claim
+    who: László Babai
+    url: https://en.wikipedia.org/wiki/Graph_isomorphism_problem
+    note: Announced a quasipolynomial-time algorithm.
+  - date: '2017-01-09'
+    kind: update
+    who: László Babai; Harald Helfgott
+    url: https://en.wikipedia.org/wiki/Graph_isomorphism_problem
+    note: Quasipolynomial claim restored after a five-day retraction; Helfgott confirmed the fix.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Graph_isomorphism_problem
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - np-intermediate
+  - graph-algorithms
+  confidence: Wikipedia article read on 2026-11-26; it still says the full version of the algorithms is unpublished
+    as of 2025. One web search found no accepted 2025-2026 improvement on the quasipolynomial bound, only unreviewed
+    or withdrawn polynomial-time claims.
+  last_verified: '2026-11-26'
+- id: hartmanis-stearns-conjecture
+  title: Hartmanis–Stearns conjecture
+  domain: computer-science
+  subdomain: computational complexity / number theory
+  kind: conjecture
+  status: open
+  posed_by: Juris Hartmanis and Richard Stearns
+  year_posed: 1965
+  summary: Is every irrational number whose digits can be produced by a real-time Turing machine necessarily transcendental?
+    The conjecture links automata theory to transcendence theory, and is unproven even for numbers like √2.
+  why_it_matters: A proof would give a computational criterion for transcendence.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hartmanis%E2%80%93Stearns_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - real-time-computation
+  - transcendence
+  confidence: 'Wikipedia (edited 2025-07-28) read 2026-11-26: unsolved; proved for automatic sequences by Adamczewski
+    and Bugeaud. One 2026 search found nothing new. Not claimed in openai/math or anthropics/formal-math (indexes
+    read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: integer-factorization-complexity
+  title: Classical complexity of integer factorization
+  domain: computer-science
+  subdomain: computational number theory / cryptography
+  kind: problem
+  status: open
+  summary: 'Can integers be factored in polynomial time on a classical computer? The best general algorithm, the
+    number field sieve, is subexponential. In September 2026 two efforts set records with GPU ports of CADO-NFS
+    built with AI coding agents: RSA-260 (862 bits), then RSA-896 (896 bits), the largest general-form number factored
+    so far; RSA-270 (895 bits) followed in November. Both write-ups say that no new algorithm was involved.'
+  why_it_matters: The security of RSA rests on factoring being hard.
+  events:
+  - date: '2026-09-03'
+    kind: record
+    who: Eric Lu (Cognition), with the Devin agent
+    ai_involved: true
+    url: https://cognition.com/blog/factoring-rsa-260
+    note: RSA-260 (862 bits) factored with a modified CADO-NFS using GPUs, about 4,900 GPU-days; write-up published
+      2026-09-09.
+  - date: '2026-09-19'
+    kind: record
+    who: Stephen A. Weis, with Claude
+    ai_involved: true
+    url: https://saweis.net/posts/rsa-896.html
+    note: RSA-896 (896 bits, 270 digits) factored with a Claude-assisted GPU port of CADO-NFS, about 30 GPU-years
+      on idle Anthropic capacity.
+  - date: '2026-11-12'
+    kind: record
+    who: Eric Lu (Cognition)
+    url: https://www.mersenneforum.org/node/1125296?p=1130660#post1130660
+    note: RSA-270 (895 bits) reported factored, per Wikipedia's citation of a MersenneForum post by Lu; no method
+      or compute details given.
+  ai_involvement: assisted
+  links:
+  - label: Integer factorization (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Integer_factorization
+  - label: Integer factorization records (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Integer_factorization_records
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - cryptography
+  - number-theory
+  confidence: Cognition and Weis write-ups and Wikipedia (Integer factorization records, RSA numbers, RSA Factoring
+    Challenge) read 2026-11-26. RSA-270 is confirmed only through Wikipedia's table and its citation of a MersenneForum
+    post, which returned 403 when fetched; one search found no other source. The earlier summary called RSA-270
+    the largest; RSA-896 has one more bit. openai/math lists an exact quantum factoring result, which does not concern
+    classical factoring.
+  last_verified: '2026-11-26'
+- id: integer-multiplication-complexity
+  title: Complexity of integer multiplication (is n log n optimal?)
+  domain: computer-science
+  subdomain: algorithms / arithmetic complexity
+  kind: conjecture
+  status: claimed
+  posed_by: Arnold Schönhage and Volker Strassen
+  year_posed: 1971
+  summary: Schönhage and Strassen conjectured that multiplying two n-bit integers needs Θ(n log n) time, a bound
+    Harvey and van der Hoeven achieved in 2019. OpenAI's public release of 6 October 2026 includes a model-generated
+    manuscript claiming O(n (log n)^(1-κ)) on a multitape Turing machine, and a 24 November follow-up claims n (log
+    n)^(1/2+o(1)) with a matching lower bound conditional on a weak form of ETH. David Harvey wrote on 20 October
+    that he had not checked most of the details but thought the first bound plausible. No specialist verification
+    has been published.
+  why_it_matters: Integer multiplication is a basic primitive of computer algebra and cryptography, and its exact
+    cost has been a textbook question for half a century.
+  events:
+  - date: '2019'
+    kind: record
+    who: David Harvey, Joris van der Hoeven
+    url: https://en.wikipedia.org/wiki/Multiplication_algorithm
+    note: O(n log n) algorithm.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: '''Integer multiplication below n log n'' (family 109; manuscript dated 23 September 2026), κ = 2^-182,
+      released without a Lean formalization.'
+  - date: '2026-10-20'
+    kind: update
+    who: David Harvey
+    url: https://web.maths.unsw.edu.au/~davidharvey/research/subnlogn.pdf
+    note: 'Note ''On the recently proposed o(n log n) integer multiplication algorithm'': ''I have not checked most
+      of the details, but I think that the claimed o(n log n) bound is plausible.'' Harvey says he relied on extensive
+      discussions with Claude Fable 5.1 to understand the algorithm.'
+  - date: '2026-10-22'
+    kind: formalized
+    who: platypii (GitHub user) and contributors
+    url: https://github.com/platypii/integer-mult-bounds-lean
+    note: Third-party Lean 4 repository whose README says integer multiplication in O(n (log n)^(1-κ)) is proved
+      on Mathlib's Turing machines, with a different constant (κ about 2^-14). Date as cited by Wikipedia; the repository
+      was created on 8 October 2026.
+  - date: '2026-11-24'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/history.md
+    note: '''The logarithmic exponent of integer multiplication on tapes'' (family 379): time n(1+log n)^(1/2+o(1)),
+      and an Ω(n sqrt(log n)) lower bound under a variable-count Weak ETH. OpenAI''s Lean scope note for family
+      109, added the same day, covers both statements.'
+  ai_involvement: primary
+  links:
+  - label: Multiplication algorithm (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Multiplication_algorithm
+  - label: 'OpenAI math manuscripts: manuscript map'
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: David Harvey's note (20 October 2026)
+    url: https://web.maths.unsw.edu.au/~davidharvey/research/subnlogn.pdf
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - algorithms
+  - arithmetic
+  - ai-generated-proof
+  confidence: 'Read on 2026-11-26: OpenAI''s manuscript map, history and Lean scope notes, Harvey''s PDF, and the
+    third-party repository README. Wikipedia says the result was not verified by specialists as of 22 October 2026;
+    one web search found nothing newer. The claim dates are release dates; manuscript dates are in the notes.'
+  last_verified: '2026-11-26'
+- id: l-vs-rl-space-derandomization
+  title: L versus RL (derandomizing logarithmic space)
+  domain: computer-science
+  subdomain: space complexity / pseudorandomness
+  kind: problem
+  status: claimed
+  summary: Can every randomized log-space algorithm be simulated deterministically in log space? OpenAI's public
+    release of 6 October 2026 includes a model-generated manuscript claiming L = RL = BPL, with a Lean formalization
+    of the class equality. No independent review had been reported by 26 November 2026.
+  why_it_matters: It is the best-studied special case of derandomization and a stepping stone towards P = BPP.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: '''Exact derandomization of logarithmic space: L = RL = BPL'' (family 103; manuscript dated 23 September
+      2026). OpenAI''s Lean scope note says the formalization proves equality of the language classes and does not
+      separately state the paper''s compiler and running-time bounds.'
+  ai_involvement: primary
+  links:
+  - label: OpenAI math manuscripts (family 103)
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: RL (Wikipedia)
+    url: https://en.wikipedia.org/wiki/RL_(complexity)
+  - label: Lance Fortnow, 'Open No More' (7 October 2026)
+    url: https://blog.computationalcomplexity.org/2026/10/open-no-more.html
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - derandomization
+  - space-complexity
+  - ai-generated-proof
+  confidence: 'Read on 2026-11-26: OpenAI''s manuscript map and Lean scope note for family 103, the Wikipedia article
+    (which dates the release 6 October 2026), and Lance Fortnow''s post of 7 October, which says the proofs ''haven''t
+    been fully verified''. One web search found no expert assessment.'
+  last_verified: '2026-11-26'
+- id: lattice-problems-np-hardness
+  title: NP-hardness of approximate lattice problems (SVP and CVP)
+  domain: computer-science
+  subdomain: lattice cryptography / complexity
+  kind: problem
+  status: partially_resolved
+  summary: How hard is it to approximate the shortest or closest vector in a lattice, and is exact Euclidean SVP
+    NP-hard under deterministic reductions? Ajtai's 1998 result needed randomized reductions. Hair and Sahai (2025)
+    gave deterministic hardness for ℓp norms with p > 2, and a 2026 preprint by Daqing Wan claims deterministic
+    NP-hardness of exact Euclidean SVP. For Euclidean CVP, OpenAI announced in August 2026 a Lean-formalized proof
+    of NP-hardness within a factor n^(1/400), and a preprint by Zhao Song claims n^(1/2-ε); none of the 2026 claims
+    has passed peer review, and factors of order √n, the range lattice cryptography relies on, cannot be NP-hard
+    unless NP = coNP.
+  why_it_matters: The leading post-quantum standards (ML-KEM, ML-DSA) rest on the presumed hardness of lattice problems.
+  events:
+  - date: '2025-11-06'
+    kind: partial
+    who: Isaac Hair, Amit Sahai
+    url: https://arxiv.org/abs/2511.04125
+    note: SVP in the ℓp norm is deterministically NP-hard for all p > 2, even to approximate within 2^(log^(1-ε)
+      n) (arXiv:2511.04125; v2 2026-03-29).
+  - date: '2026-03-28'
+    kind: preprint
+    who: Daqing Wan
+    url: https://arxiv.org/abs/2603.27398
+    note: '''NP-hardness of SVP in Euclidean Space'' (arXiv:2603.27398; v3 2026-07-22). The abstract claims a proof
+      of van Emde Boas''s 1981 conjecture. No journal acceptance found.'
+  - date: '2026-08-01'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://openai.com/index/ten-advances-in-mathematics/
+    note: '''Ten advances in mathematics and theoretical computer science'' lists polynomial-factor hardness of
+      approximation for the closest vector problem, with a Lean certificate. The post does not state the factor;
+      Wikipedia and a follow-up preprint give it as n^(1/400).'
+  - date: '2026-08-11'
+    kind: preprint
+    who: Zhao Song
+    url: https://eprint.iacr.org/2026/1655
+    note: 'IACR ePrint 2026/1655: Euclidean GapCVP is NP-hard within n^(1/2-ε) under deterministic reductions, stated
+      as an improvement on the n^(1/400) factor in the OpenAI report.'
+  ai_involvement: primary
+  links:
+  - label: Lattice problem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lattice_problem
+  - label: Hair and Sahai, arXiv:2511.04125
+    url: https://arxiv.org/abs/2511.04125
+  - label: Wan, arXiv:2603.27398
+    url: https://arxiv.org/abs/2603.27398
+  - label: OpenAI, Ten advances
+    url: https://openai.com/index/ten-advances-in-mathematics/
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - lattices
+  - post-quantum
+  - hardness-of-approximation
+  confidence: arXiv 2511.04125, arXiv 2603.27398, the OpenAI post of 2026-08-01, IACR ePrint 2026/1655 and Wikipedia
+    read 2026-11-26. Two searches found no peer review of the Wan, OpenAI or Song results. The n^(1/400) factor
+    is not stated in the OpenAI post I read; it comes from Wikipedia and the Song abstract. The NP-intersect-coNP
+    remark for factor about √n is taken from the Song abstract (Aharonov and Regev).
+  last_verified: '2026-11-26'
+- id: log-rank-conjecture
+  title: Log-rank conjecture
+  domain: computer-science
+  subdomain: communication complexity
+  kind: conjecture
+  status: open
+  posed_by: László Lovász and Michael Saks
+  year_posed: 1988
+  summary: Is the deterministic communication complexity of a Boolean function polynomially bounded by the logarithm
+    of the rank of its matrix? The best upper bound is O(√rank), from Lovett's bound as improved by Sudakov and
+    Tomon, who removed a logarithmic factor in 2023.
+  why_it_matters: It would tie a combinatorial measure of communication to a simple algebraic one.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Log-rank_conjecture
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - communication-complexity
+  confidence: Wikipedia (edited July 2025) read 2026-11-26. One 2026 search found no improvement on the Sudakov-Tomon
+    bound. Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: matrix-multiplication-exponent
+  title: Matrix multiplication exponent ω
+  domain: computer-science
+  subdomain: algebraic complexity / algorithms
+  kind: problem
+  status: claimed
+  posed_by: Volker Strassen (first sub-cubic algorithm)
+  year_posed: 1969
+  summary: 'What is the smallest ω such that n×n matrices can be multiplied in n^(ω+o(1)) operations? Conventional
+    author teams lowered the upper bound to 2.371339 (2024) and to 2.371177 in August 2026 with an optimisation
+    refined by AlphaEvolve, and Reza Zadeh''s October 2026 preprint claims 2.37115924. OpenAI''s model-generated
+    manuscripts claim far more: ω ≤ 9/4 (released 6 October 2026) and, on 24 November 2026, ω = 9/4 exactly over
+    every field through an n^(9/4)/2 lower bound for formal arithmetic circuits. Rafael Pass and a four-author group
+    have posted their own proofs of the 9/4 upper bound; the lower bound has no outside assessment yet.'
+  why_it_matters: Matrix multiplication time governs the complexity of linear algebra, graph algorithms and many
+    other problems; a matching lower bound would close a 57-year-old question.
+  events:
+  - date: 2024-04
+    kind: record
+    who: Alman, Duan, Vassilevska Williams, Xu, Xu, Zhou
+    url: https://arxiv.org/pdf/2404.16349
+    note: ω < 2.371339 ("More Asymmetry Yields Faster Matrix Multiplication").
+  - date: '2026-08-17'
+    kind: record
+    who: Dupont, Eisenberger, Kozlovskii, Mehrabian, Ruiz, See, Zhou, Alman, Vassilevska Williams, Balog
+    ai_involved: true
+    url: https://arxiv.org/abs/2608.16884
+    note: ω < 2.371177, with AlphaEvolve used to refine the optimisation algorithm.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: '''An Upper Bound of 9/4 for the Matrix Multiplication Exponent'' (family 107; manuscript dated 2 October
+      2026), over the complex numbers, with a Lean formalization.'
+  - date: '2026-10-06'
+    kind: preprint
+    who: Reza Zadeh
+    url: https://arxiv.org/abs/2610.10593
+    note: arXiv:2610.10593 claims ω < 2.37115924 via structured optimisation.
+  - date: '2026-10-20'
+    kind: preprint
+    who: Rafael Pass
+    url: https://arxiv.org/abs/2610.28627
+    note: 'arXiv:2610.28627, ''Matrix Multiplication from Polynomial Packings'': a self-contained constructive proof
+      of ω ≤ 9/4 that builds on a construction from the OpenAI manuscript.'
+  - date: '2026-11-06'
+    kind: preprint
+    who: Mahmut Levent Doğan, Vladimir Lysikov, Keiya Sakabe, Michael Walter
+    url: https://arxiv.org/abs/2611.09716
+    note: 'arXiv:2611.09716, ''Tensor value and the 9/4 bound for matrix multiplication'': an exposition of the
+      OpenAI upper bound, valid over every field, using a variant of the Coppersmith-Winograd tensor value.'
+  - date: '2026-11-24'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/history.md
+    note: '''The matrix multiplication exponent is nine fourths'' (family 379) claims ω = 9/4 over every field,
+      with a Lean formalization of the exponent statement.'
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication
+  - label: AlphaEvolve bound (arXiv:2608.16884)
+    url: https://arxiv.org/abs/2608.16884
+  - label: 'OpenAI math manuscripts: manuscript map'
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: Doğan, Lysikov, Sakabe and Walter exposition (arXiv:2611.09716)
+    url: https://arxiv.org/abs/2611.09716
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - algorithms
+  - algebraic-complexity
+  - ai-generated-proof
+  - alphaevolve
+  confidence: 'Read on 2026-11-26: the arXiv abstracts of all five preprints, and OpenAI''s manuscript map, history
+    and Lean scope notes. 2.371177 is the best bound from a conventional author team. Two outside preprints re-derive
+    the 9/4 upper bound, but nothing here is refereed, and Wikipedia (November 2026) says the exact-9/4 claim has
+    not been reviewed by leading mathematicians. One web search found no published flaw.'
+  last_verified: '2026-11-26'
+- id: nc-vs-p
+  title: NC versus P (efficient parallelisation)
+  domain: computer-science
+  subdomain: parallel complexity
+  kind: problem
+  status: open
+  summary: Does every problem solvable in polynomial time also have a parallel algorithm running in polylogarithmic
+    time on polynomially many processors? Most researchers expect not; P-complete problems such as circuit value
+    would then be inherently sequential.
+  why_it_matters: The answer marks the limit of what massive parallel hardware can speed up.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/NC_=_P_problem
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - complexity-classes
+  - parallel-computing
+  confidence: 'Wikipedia (NC (complexity)) read 2026-11-26: ''It is unknown whether NC = P''. No web search run
+    in pass 2. Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: nist-post-quantum-cryptography-standardization
+  title: NIST Post-Quantum Cryptography Standardization
+  domain: computer-science
+  subdomain: cryptography
+  kind: challenge
+  status: partially_resolved
+  posed_by: US National Institute of Standards and Technology (NIST)
+  year_posed: 2016
+  summary: 'NIST ran an open competition to select public-key algorithms that resist quantum computers. The main
+    track is finished: FIPS 203 (ML-KEM), 204 (ML-DSA) and 205 (SLH-DSA) were published in August 2024 and HQC was
+    selected as a backup KEM in March 2025, while FN-DSA (Falcon) had not been finalized as of mid-2026. A separate
+    call for additional signature schemes continues with a third round of nine candidates. One of them, HAWK, was
+    reported withdrawn in July 2026 after Steve Weis posted a key-recovery attack that he said Anthropic''s Claude
+    had found.'
+  why_it_matters: These standards are replacing RSA and elliptic-curve cryptography across the internet ahead of
+    large quantum computers.
+  events:
+  - date: '2024-08-13'
+    kind: accepted
+    who: NIST
+    url: https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization
+    note: First three PQC standards finalised.
+  - date: '2025-03-11'
+    kind: update
+    who: NIST
+    url: https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization
+    note: HQC selected as fifth algorithm (backup KEM).
+  - date: '2026-07-28'
+    kind: update
+    who: Steve Weis, with Claude
+    ai_involved: true
+    url: https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/2r2u6SbHun4/m/0_I2KOZ_CQAJ
+    note: 'Post to NIST''s pqc-forum: HAWK key recovery reduces to SVP in dimension n/2 + 1, lowering the estimated
+      cost for HAWK-512 from 2^150 to 2^108; a HAWK-256 key was recovered in practice. The post says Claude found
+      the attack with minimal human guidance and thanks the HAWK team for help verifying it. Wikipedia names the
+      model as Claude Mythos.'
+  - date: '2026-07-29'
+    kind: update
+    who: HAWK team
+    url: https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization
+    note: HAWK reported withdrawn from the additional-signatures process because the needed parameter increases
+      would make it uncompetitive (Wikipedia, citing Ars Technica of 2026-07-29; the withdrawal statement itself
+      was not read).
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization
+  - label: NIST PQC project
+    url: https://csrc.nist.gov/projects/post-quantum-cryptography
+  in_catalogs: []
+  tags:
+  - cryptography
+  - post-quantum
+  - standards
+  - competition
+  confidence: Wikipedia, the NIST CSRC project page (updated 2026-10-27, no mention of HAWK) and the pqc-forum thread
+    read 2026-11-26. The withdrawal and its date come from Wikipedia and from search-result summaries of press coverage;
+    the HAWK team's statement was not visible in the part of the thread I could read, and the Ars Technica article
+    cannot be fetched. Two searches found no confirmation that the FN-DSA or HQC drafts have been released.
+  last_verified: '2026-11-26'
+- id: np-vs-conp
+  title: NP versus co-NP
+  domain: computer-science
+  subdomain: computational complexity
+  kind: problem
+  status: open
+  summary: Is the class of problems with short, checkable proofs of "yes" answers the same as the class with short
+    proofs of "no" answers? If NP ≠ co-NP then P ≠ NP, and a proof of NP ≠ co-NP would also show that propositional
+    tautologies have no polynomial-size proofs in any proof system.
+  why_it_matters: It ties complexity theory to proof complexity, the study of how long proofs of unsatisfiability
+    must be.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/NP_=_co-NP_problem
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - complexity-classes
+  - proof-complexity
+  confidence: 'Wikipedia (Co-NP) read 2026-11-26: NP and co-NP are not known to be equal and are thought to be unequal.
+    No web search run in pass 2. Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: one-way-functions-existence
+  title: Existence of one-way functions
+  domain: computer-science
+  subdomain: cryptography / complexity
+  kind: problem
+  status: open
+  posed_by: Whitfield Diffie and Martin Hellman (concept)
+  year_posed: 1976
+  summary: Do functions exist that are easy to compute but hard to invert on average? Their existence would imply
+    P ≠ NP, and is necessary for essentially all private-key cryptography, but even P ≠ NP would not directly give
+    one-way functions.
+  why_it_matters: Every practical cryptosystem rests on assuming that one-way functions exist.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/One-way_function
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - cryptography
+  - average-case-complexity
+  confidence: 'Wikipedia read 2026-11-26: existence is ''still an open conjecture''. No web search run in pass 2.
+    Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: p-vs-bpp
+  title: P versus BPP (derandomization)
+  domain: computer-science
+  subdomain: computational complexity / pseudorandomness
+  kind: problem
+  status: open
+  summary: Can every efficient randomized algorithm with bounded error be replaced by an efficient deterministic
+    one? Most researchers conjecture P = BPP, which would follow from sufficiently strong circuit lower bounds.
+    The space-bounded analogue, L = RL = BPL, is claimed in a manuscript in OpenAI's October 2026 release with a
+    Lean formalization; it has not been independently verified (see l-vs-rl-space-derandomization).
+  why_it_matters: A proof would show that randomness gives no essential power to efficient computation, and would
+    yield deterministic algorithms for problems such as polynomial identity testing.
+  events:
+  - date: '2026-10-06'
+    kind: update
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf
+    note: 'The openai/math release includes ''Exact derandomization of logarithmic space: L = RL = BPL'' (manuscript
+      dated 2026-09-23, family 103, with Lean). This concerns logarithmic space, not P versus BPP. Lance Fortnow
+      wrote on 2026-10-07 that the proofs in the release ''haven''t been fully verified''.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/P_=_BPP_problem
+  - label: Polynomial identity testing (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Polynomial_identity_testing
+  - label: RL (complexity) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/RL_(complexity)
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - derandomization
+  - pseudorandomness
+  confidence: 'Wikipedia (BPP, RL) and the openai/math index read 2026-11-26: P versus BPP is unresolved. One search
+    found no expert verdict on the L = RL = BPL manuscript. The paper URL is taken from Wikipedia''s citation and
+    matches the repository index; the PDF itself was not opened. ai_involvement stays none because no AI claim addresses
+    P versus BPP itself.'
+  last_verified: '2026-11-26'
+- id: p-vs-np
+  title: P versus NP
+  domain: computer-science
+  subdomain: computational complexity
+  kind: problem
+  status: open
+  posed_by: Stephen Cook and Leonid Levin (independently); Clay Millennium Prize Problem
+  year_posed: 1971
+  summary: Can every problem whose solutions can be checked in polynomial time also be solved in polynomial time?
+    Most researchers expect P ≠ NP, and in June 2026 Lance Fortnow wrote that no viable approach to a proof exists.
+    The October 2026 claimed refutations of the Exponential Time Hypothesis would, if correct, give subexponential
+    algorithms for 3-SAT, which is consistent with P ≠ NP. The November 2026 claims that VP ≠ VNP concern the algebraic
+    analogue, not P versus NP itself.
+  why_it_matters: The answer decides whether thousands of optimisation, scheduling and verification problems have
+    efficient algorithms, and underlies the security assumptions of modern cryptography.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Clay Mathematics Institute
+    active: true
+    deadline: null
+    conditions: Published in a qualifying outlet, general acceptance after two years, then CMI review.
+    url: https://www.claymath.org/millennium/p-vs-np/
+  events:
+  - date: '2026-06-10'
+    kind: update
+    who: Lance Fortnow
+    url: https://blog.computationalcomplexity.org/2026/06/respect-p-v-np-problem.html
+    note: '''Respect the P v NP Problem'': Fortnow argued that no viable approach exists and that he does not expect
+      a proof in his lifetime, by people or machines.'
+  - date: '2026-10-07'
+    kind: update
+    who: Lance Fortnow
+    url: https://blog.computationalcomplexity.org/2026/10/open-no-more.html
+    note: '''Open No More'', on OpenAI''s release of manuscripts: the proofs ''haven''t been fully verified'', and
+      none of the results ''get us any closer to settling P v NP''.'
+  - date: '2026-10-26'
+    kind: update
+    who: OpenAI; Anthropic
+    ai_involved: true
+    url: https://en.wikipedia.org/wiki/Exponential_time_hypothesis
+    note: OpenAI published 'The Exponential Time Hypothesis is False' and Anthropic announced that Claude had found
+      a refutation on 2026-10-16; both come with Lean formalizations. A working group led by Russell Impagliazzo,
+      Ramamohan Paturi and Ryan Williams is examining the OpenAI proof (see exponential-time-hypothesis). Refuting
+      ETH would not settle P versus NP.
+  - date: '2026-11-23'
+    kind: update
+    who: OpenAI; Anthropic
+    ai_involved: true
+    url: https://en.wikipedia.org/wiki/P_versus_NP_problem
+    note: Both labs published proposed proofs that VP and VNP differ (openai/math, result dated 2026-11-06; anthropics/formal-math,
+      vp-vnp folder). Wikipedia describes neither as independently verified. This is the algebraic analogue, not
+      a P versus NP claim.
+  ai_involvement: none
+  links:
+  - label: Clay problem page
+    url: https://www.claymath.org/millennium/p-vs-np/
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/P_versus_NP_problem
+  - label: openai/math history
+    url: https://github.com/openai/math/blob/main/history.md
+  - label: anthropics/formal-math
+    url: https://github.com/anthropics/formal-math
+  in_catalogs:
+  - clay-millennium
+  - wikipedia-unsolved-cs
+  - smale-problems
+  - wikipedia-unsolved-math
+  tags:
+  - millennium
+  - complexity-classes
+  - complexity
+  confidence: Clay page (status 'Unsolved'), Wikipedia, both Fortnow posts, openai/math history.md and the anthropics/formal-math
+    repository read 2026-11-26. One search found no credible claimed proof of P versus NP, only unreviewed preprints.
+    The Clay page I read does not state the prize amount or rules; those fields are kept from the earlier entry.
+    The earlier note that both labs said the ETH result does not bear on P versus NP was replaced by Fortnow's statement,
+    which I could read directly.
+  last_verified: '2026-11-26'
+- id: p-vs-pspace
+  title: P versus PSPACE
+  domain: computer-science
+  subdomain: computational complexity
+  kind: problem
+  status: open
+  summary: Can every problem solvable with a polynomial amount of memory also be solved in polynomial time? It is
+    not even known that P ≠ PSPACE, although P ≠ EXPTIME is proven. Separating P from PSPACE would be weaker than
+    settling P vs NP.
+  why_it_matters: Many game-playing and planning problems are PSPACE-complete, so the answer decides whether they
+    can be solved efficiently.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/P_=_PSPACE_problem
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - complexity-classes
+  confidence: 'Wikipedia (PSPACE) read 2026-11-26: listed as an unsolved problem. No web search run in pass 2. Not
+    claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).'
+  last_verified: '2026-11-26'
+- id: parity-games-polynomial
+  title: Solving parity games in polynomial time
+  domain: computer-science
+  subdomain: formal verification / games
+  kind: problem
+  status: open
+  summary: Parity games are in NP ∩ co-NP and have had quasipolynomial algorithms since 2017, but no accepted polynomial
+    algorithm is known. Rick van der Heijden's November 2025 preprint claiming a polynomial algorithm was withdrawn
+    on 22 November 2026 after Tom van Dijk supplied a counterexample. OpenAI's 24 November 2026 linear-programming
+    manuscript claims strongly polynomial time for deterministic mean-payoff games, to which parity games reduce;
+    that claim is unreviewed.
+  why_it_matters: Parity games are equivalent to model checking for the modal μ-calculus, a core problem in verification.
+  events:
+  - date: '2017'
+    kind: partial
+    who: Calude, Jain, Khoussainov, Li, Stephan
+    url: https://en.wikipedia.org/wiki/Parity_game
+    note: Quasipolynomial-time algorithm.
+  - date: '2025-11-04'
+    kind: preprint
+    who: Rick van der Heijden
+    url: https://arxiv.org/abs/2511.03752
+    note: 'arXiv:2511.03752, ''Attractors Is All You Need: Parity Games In Polynomial Time'', claimed an O(n^2 (n+m))
+      algorithm.'
+  - date: '2026-11-22'
+    kind: retracted
+    who: Rick van der Heijden; Tom van Dijk
+    url: https://arxiv.org/abs/2511.03752
+    note: Author withdrew arXiv:2511.03752, writing that the algorithm is incorrect and crediting Tom van Dijk with
+      a four-vertex counterexample.
+  - date: '2026-11-24'
+    kind: update
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-polynomial-linear-programming-November-24-2026
+    note: '''Strongly polynomial linear programming'' (family 380) claims strongly polynomial time for deterministic
+      mean-payoff games. Its related-work discussion notes that deterministic parity games reduce to deterministic
+      mean-payoff games with exponentially large rewards; the abstract states no separate parity-games theorem.'
+  ai_involvement: primary
+  links:
+  - label: Parity game (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Parity_game
+  - label: OpenAI math manuscripts (family 380)
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: Withdrawn van der Heijden preprint (arXiv:2511.03752)
+    url: https://arxiv.org/abs/2511.03752
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - games
+  - model-checking
+  - ai-generated-proof
+  confidence: 'Read on 2026-11-26: the arXiv page of the withdrawn preprint with its withdrawal comment, the OpenAI
+    manuscript abstract, and the passage of the PDF on parity games. Status is open because the only direct claim
+    was withdrawn and the OpenAI manuscript states no parity-games theorem; that polynomial-time parity games would
+    follow from its mean-payoff claim is our reading of that passage and the standard reduction. One web search
+    found no assessment of the OpenAI manuscript.'
+  last_verified: '2026-11-26'
+- id: rsa-factoring-challenge
+  title: RSA Factoring Challenge
+  domain: computer-science
+  subdomain: cryptography
+  kind: challenge
+  status: prize_closed
+  posed_by: RSA Laboratories
+  year_posed: 1991
+  summary: 'RSA Laboratories published semiprimes with cash prizes of up to $200,000 for factoring them, then ended
+    the challenge in 2007. People still factor the numbers as records: in September 2026 RSA-260 fell to Eric Lu
+    at Cognition, working with the Devin agent, and RSA-896 to Stephen Weis working with Claude, both using GPU
+    ports of CADO-NFS. RSA-270 was reported factored in November.'
+  why_it_matters: The numbers are the standard yardstick for how large an RSA key must be.
+  prize:
+    amount: 200000
+    currency: USD
+    usd_approx: 200000
+    sponsor: RSA Laboratories
+    active: false
+    deadline: '2007'
+    conditions: Largest prize was for RSA-2048; no prizes are paid since the challenge ended.
+    url: https://en.wikipedia.org/wiki/RSA_Factoring_Challenge
+  events:
+  - date: '1991-03-18'
+    kind: launched
+    who: RSA Laboratories
+    url: https://en.wikipedia.org/wiki/RSA_Factoring_Challenge
+    note: Challenge announced.
+  - date: '2007'
+    kind: closed
+    who: RSA Laboratories
+    url: https://en.wikipedia.org/wiki/RSA_Factoring_Challenge
+    note: Challenge ended; only RSA-576 and RSA-640 of the 2001 numbers had been factored.
+  - date: '2020-02-28'
+    kind: record
+    who: Boudot, Gaudry, Guillevic, Heninger, Thomé, Zimmermann
+    url: https://en.wikipedia.org/wiki/RSA_Factoring_Challenge
+    note: RSA-250 factored.
+  - date: '2026-09-03'
+    kind: record
+    who: Eric Lu (Cognition), with Devin
+    ai_involved: true
+    url: https://cognition.com/blog/factoring-rsa-260
+    note: RSA-260; Devin built the GPU lattice siever and ran the pipeline under human direction. Write-up published
+      2026-09-09.
+  - date: '2026-09-19'
+    kind: record
+    who: Stephen A. Weis, with Claude
+    ai_involved: true
+    url: https://saweis.net/posts/rsa-896.html
+    note: RSA-896 (270 digits) factored with about 30 GPU-years on idle Anthropic capacity. A $75,000 prize had
+      been offered for it before the challenge ended.
+  - date: '2026-11-12'
+    kind: record
+    who: Eric Lu (Cognition)
+    url: https://www.mersenneforum.org/node/1125296?p=1130660#post1130660
+    note: RSA-270 (895 bits) reported factored, per Wikipedia's citation of a MersenneForum post by Lu.
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/RSA_Factoring_Challenge
+  - label: Cognition write-up of RSA-260
+    url: https://cognition.com/blog/factoring-rsa-260
+  - label: Weis write-up of RSA-896
+    url: https://saweis.net/posts/rsa-896.html
+  in_catalogs: []
+  tags:
+  - cryptography
+  - factoring
+  - records
+  - ai-assisted
+  confidence: Wikipedia (RSA Factoring Challenge, RSA numbers) and the Cognition and Weis write-ups read 2026-11-26.
+    No RSA Laboratories page is available; closure in 2007 and the prize amounts come from Wikipedia. RSA-270 is
+    confirmed only through Wikipedia and its citation of a MersenneForum post, which returned 403 when fetched.
+  last_verified: '2026-11-26'
+- id: separating-words-problem
+  title: Separating words problem
+  domain: computer-science
+  subdomain: automata theory
+  kind: problem
+  status: open
+  posed_by: Pavel Goralčík and Václav Koubek
+  year_posed: 1986
+  summary: What is the smallest deterministic automaton that accepts one of two given words of length n and rejects
+    the other? Chase proved in 2020 that O(n^(1/3) log^7 n) states suffice, improving Robson's 1989 bound of about
+    n^(2/5), while the best lower bound is only logarithmic.
+  why_it_matters: It is one of the simplest-sounding open questions about finite automata.
+  events:
+  - date: '2020'
+    kind: partial
+    who: Chase
+    url: https://en.wikipedia.org/wiki/Separating_words_problem
+    note: Upper bound O(n^(1/3) (log n)^7), improving Robson (1989).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Separating_words_problem
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - automata
+  - combinatorics-on-words
+  confidence: Wikipedia read 2026-11-26. One search found no accepted improvement; a March 2025 preprint claiming
+    a polylogarithmic bound is marked withdrawn on arXiv and is not listed. Not claimed in openai/math or anthropics/formal-math
+    (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: skolem-problem
+  title: Skolem problem
+  domain: computer-science
+  subdomain: algorithmic number theory / verification
+  kind: problem
+  status: open
+  posed_by: Thoralf Skolem (Skolem–Mahler–Lech theorem)
+  year_posed: 1934
+  summary: Is there an algorithm that decides whether a given integer linear recurrence sequence ever takes the
+    value zero? Decidability is known only for recurrences of order up to 4; Piotr Bacik completed that case for
+    all algebraic sequences in a paper published in December 2025. Order 5 is open.
+  why_it_matters: It underlies termination and reachability questions for simple loops in program verification.
+  events:
+  - date: '2025-12-02'
+    kind: partial
+    who: Piotr Bacik
+    url: https://theoretics.episciences.org/17020
+    note: '''Completing the picture for the Skolem Problem on order-4 linear recurrence sequences'', TheoretiCS
+      vol. 4: decidable for all algebraic sequences of order at most 4.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Skolem_problem
+  - label: Bacik, TheoretiCS 2025
+    url: https://theoretics.episciences.org/17020
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - decidability
+  - linear-recurrences
+  - verification
+  confidence: Wikipedia and the TheoretiCS article page read 2026-11-26. One 2026 search found conditional and special-case
+    results only; order 5 is described as open in 2026 papers. Wikipedia dates Skolem's paper to 1933 and does not
+    say he posed the decision problem; year_posed is kept from the earlier entry. Not claimed in openai/math or
+    anthropics/formal-math (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: smale-ninth-problem
+  title: Strongly polynomial algorithm for linear programming (Smale's 9th problem)
+  domain: computer-science
+  subdomain: optimization
+  kind: problem
+  status: claimed
+  posed_by: Stephen Smale (Smale's problems)
+  year_posed: 1998
+  summary: Is there an algorithm for linear programming whose number of arithmetic steps is polynomial in the numbers
+    of variables and constraints alone? On 24 November 2026 OpenAI released a model-generated manuscript claiming
+    a deterministic strongly polynomial algorithm, with a companion manuscript claiming a disproof of the polynomial
+    Hirsch conjecture and Lean formalizations of selected results. Neither had been reviewed by 26 November 2026.
+  why_it_matters: Linear programming is the workhorse of operations research; a strongly polynomial algorithm would
+    make its running time independent of the size of the numbers involved.
+  events:
+  - date: '2026-11-24'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-polynomial-linear-programming-November-24-2026
+    note: '''Strongly polynomial linear programming'' (family 380): a deterministic strongly polynomial algorithm
+      for linear programs with real coefficients, also covering convex quadratic programming and deterministic mean-payoff
+      games. OpenAI''s Lean scope note covers strongly polynomial feasibility and optimization for rational linear
+      programs.'
+  - date: '2026-11-24'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/history.md
+    note: Companion manuscript 'Superpolynomial graph diameter of simple polytopes' claims bounded simple rational
+      polytopes whose graph diameter is superpolynomial in the number of facets, against the polynomial Hirsch conjecture.
+  ai_involvement: primary
+  links:
+  - label: Smale's problems (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Smale%27s_problems
+  - label: Linear programming (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Linear_programming
+  - label: OpenAI manuscript
+    url: https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-polynomial-linear-programming-November-24-2026
+  - label: OpenAI release history
+    url: https://github.com/openai/math/blob/main/history.md
+  in_catalogs:
+  - smale-problems
+  - wikipedia-unsolved-cs
+  - wikipedia-unsolved-math
+  tags:
+  - optimization
+  - linear-programming
+  - ai-generated-proof
+  - smale
+  - polytopes
+  confidence: 'Read on 2026-11-26: OpenAI''s release history, manuscript abstracts and Lean scope note for family
+    380. The release is two days old; one web search found no outside assessment. Wikipedia''s Smale''s problems
+    table lists it as ''Proof claimed by OpenAI''.'
+  last_verified: '2026-11-26'
+- id: sorting-network-optimal-size
+  title: Optimal sorting networks
+  domain: computer-science
+  subdomain: algorithms / combinatorics
+  kind: problem
+  status: partially_resolved
+  summary: What is the minimum number of comparators (size) and the minimum depth of a network that sorts n inputs?
+    Optimal size is known only up to n = 12 and optimal depth up to n = 17; for larger n only bounds are known,
+    for example size between 135 and 185 for n = 32. Small improvements to depth upper bounds continue, such as
+    depth 13 for 27 and 28 channels (2025).
+  why_it_matters: Sorting networks are used in hardware and GPU sorting, and their optimality proofs are landmark
+    SAT-solver computations.
+  events:
+  - date: '2014'
+    kind: partial
+    who: Bundala and Závodný
+    url: https://en.wikipedia.org/wiki/Sorting_network
+    note: Optimal depth proved for 11 to 16 inputs by computer search.
+  - date: '2014'
+    kind: partial
+    who: Codish et al.
+    url: https://en.wikipedia.org/wiki/Sorting_network
+    note: Optimal size proved for 9 and 10 inputs (25 and 29 comparators).
+  - date: '2025-11-06'
+    kind: record
+    who: Chengu Wang
+    url: https://arxiv.org/abs/2511.04107
+    note: Depth-13 sorting networks for 27 and 28 channels, down from 14 (arXiv:2511.04107).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Sorting_network
+  - label: Wang, arXiv:2511.04107
+    url: https://arxiv.org/abs/2511.04107
+  in_catalogs: []
+  tags:
+  - sorting
+  - sat-solving
+  - combinatorics
+  confidence: Wikipedia table and arXiv 2511.04107 read 2026-11-26. One 2026 search found nothing newer. The earlier
+    2014 event credited the depth result to Codish et al.; Wikipedia credits depth for 11 to 16 inputs to Bundala
+    and Závodný and size for 9 and 10 inputs to Codish et al. Not claimed in openai/math or anthropics/formal-math
+    (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: square-root-sum-problem
+  title: Square-root sum problem
+  domain: computer-science
+  subdomain: numerical / computational geometry
+  kind: problem
+  status: open
+  summary: Given integers a_i and b_i, can one decide in polynomial time whether the sum of √a_i is at most the
+    sum of √b_i? It is not known to be in NP; the best upper bound places it in the counting hierarchy, inside PSPACE.
+    This leaves the exact complexity of Euclidean shortest paths and travelling salesman instances unclear.
+  why_it_matters: It blocks exact complexity results for many geometric problems that involve Euclidean distances.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Square-root_sum_problem
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - computational-geometry
+  - numerical-complexity
+  confidence: Wikipedia read 2026-11-26. One search found nothing after the 2023-2024 results (unary variant in
+    P/poly; improved separation bound). Not claimed in openai/math or anthropics/formal-math (indexes read 2026-11-26).
+  last_verified: '2026-11-26'
+- id: strong-exponential-time-hypothesis
+  title: Strong Exponential Time Hypothesis (SETH)
+  aliases:
+  - SETH
+  domain: computer-science
+  subdomain: fine-grained complexity
+  kind: conjecture
+  status: claimed
+  posed_by: Russell Impagliazzo and Ramamohan Paturi
+  summary: SETH conjectures that for every ε > 0 there is a k such that k-SAT needs time 2^((1-ε)n). SETH implies
+    ETH, so the claimed refutations of ETH published on 26 October 2026 would refute SETH too; OpenAI's manuscript
+    states that its algorithm counts k-CNF assignments in subexponential time for every fixed k. Ramamohan Paturi
+    later posted the prompt behind the OpenAI result, which asked the model to refute SETH. Weaker hypotheses implied
+    by SETH, such as the Orthogonal Vectors Hypothesis, do not fall as a logical consequence.
+  why_it_matters: SETH underlies conditional quadratic lower bounds for edit distance, longest common subsequence
+    and many other polynomial-time problems.
+  events:
+  - date: '2026-10-26'
+    kind: claim
+    who: OpenAI; Anthropic
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/history.md
+    note: OpenAI's and Anthropic's claimed refutations of ETH each give subexponential-time counting for k-CNF at
+      every fixed k, which would refute SETH; the working group led by Impagliazzo, Paturi and Williams is examining
+      the OpenAI proof.
+  - date: '2026-11-12'
+    kind: update
+    who: Ramamohan Paturi
+    url: https://ethdiscussion.blog/2026/11/12/openai-prompt-that-led-to-the-eth-refutation/
+    note: Posted the prompt that OpenAI says led to its result; it asks for an unconditional deterministic refutation
+      of SETH.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia (ETH and SETH)
+    url: https://en.wikipedia.org/wiki/Exponential_time_hypothesis
+  - label: OpenAI math manuscripts (family 378)
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: Anthropic formal-math (eth)
+    url: https://github.com/anthropics/formal-math/tree/main/eth
+  - label: 'ETH: Community Examination and Discussion (working-group blog)'
+    url: https://ethdiscussion.blog/
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - fine-grained-complexity
+  - sat
+  - ai-generated-proof
+  confidence: 'Read on 2026-11-26: the OpenAI and Anthropic abstracts (both state the result for k-CNF at fixed
+    k) and the working-group blog. The status follows from the ETH claim and shares its review; no verdict had been
+    announced. The Orthogonal Vectors remark is a statement about logical implication, not a sourced expert assessment.'
+  last_verified: '2026-11-26'
+- id: subset-sum-meet-in-the-middle
+  title: Subset Sum faster than 2^(n/2) in the worst case
+  domain: computer-science
+  subdomain: exact algorithms
+  kind: problem
+  status: claimed
+  posed_by: Ellis Horowitz and Sartaj Sahni (meet-in-the-middle algorithm)
+  year_posed: 1974
+  summary: The 1974 meet-in-the-middle algorithm solves Subset Sum on n integers in about 2^(n/2) time, and no worst-case
+    improvement of the exponent was known for five decades. OpenAI's public release of 6 October 2026 includes a
+    model-generated manuscript (family 138) claiming a randomized O(2^(0.49n)) algorithm on the word RAM, without
+    a Lean formalization. One day later Baitian Li and Lixi Ye posted a preprint claiming randomized time O(2^(0.499997n))
+    by a different route. Neither has been refereed.
+  why_it_matters: Subset Sum is a basic NP-complete problem and underlies knapsack-type cryptography and many reductions.
+  events:
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: '''Subset Sum in Time O(2^0.49n)'' (family 138; manuscript dated 4 October 2026): randomized, success
+      probability at least 2/3, word-RAM model. The manuscript map shows no Lean formalization for this family.'
+  - date: '2026-10-07'
+    kind: preprint
+    who: Baitian Li, Lixi Ye
+    url: https://arxiv.org/abs/2610.10446
+    note: 'arXiv:2610.10446, ''Subset Sum via Partial Match'': randomized time O(2^(0.499997n)), building on the
+      representation technique of Randolph and Węgrzycki and a partial-match algorithm.'
+  ai_involvement: primary
+  links:
+  - label: OpenAI math manuscripts (family 138)
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: Li and Ye preprint (arXiv:2610.10446)
+    url: https://arxiv.org/abs/2610.10446
+  - label: Subset sum problem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Subset_sum_problem
+  in_catalogs: []
+  tags:
+  - exact-algorithms
+  - np-complete
+  - ai-generated-proof
+  confidence: 'Read on 2026-11-26: OpenAI''s manuscript map entry for family 138, the Li and Ye arXiv abstract,
+    and the Wikipedia article. One web search found no expert assessment of either claim. The 1974 attribution to
+    Horowitz and Sahni is from background knowledge.'
+  last_verified: '2026-11-26'
+- id: unique-games-conjecture
+  title: Unique Games Conjecture
+  aliases:
+  - UGC
+  domain: computer-science
+  subdomain: hardness of approximation
+  kind: conjecture
+  status: claimed
+  posed_by: Subhash Khot
+  year_posed: 2002
+  summary: The conjecture says it is NP-hard to tell nearly satisfiable unique-games instances from almost unsatisfiable
+    ones. The 2-to-2 games theorem (2018) was the main partial result. OpenAI's public release of 6 October 2026
+    includes 'The Unique Games Theorem', a model-generated claimed proof with a Lean formalization of the main reduction.
+    Dana Moshkovitz described its key reduction as using a new error-correcting code in a November 2026 lecture;
+    no formal acceptance by the field has been reported.
+  why_it_matters: If true, it pins down the optimal approximation ratio for Max-Cut, Vertex Cover and many other
+    problems, showing simple semidefinite-programming algorithms are best possible.
+  events:
+  - date: '2018'
+    kind: partial
+    who: Khot, Minzer, Safra (with Dinur, Kindler)
+    url: https://en.wikipedia.org/wiki/Unique_games_conjecture
+    note: 2-to-2 games conjecture proved (imperfect completeness).
+  - date: 2026-09
+    kind: partial
+    who: Dor Minzer, Yumou Fei, Shuo Wang
+    url: https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/
+    note: Quanta reported that the three posted a 95-page paper proving a 4-to-1 version of Khot's 2-to-1 games
+      conjecture in mid-September 2026, after hearing that OpenAI had a unique-games proof.
+  - date: '2026-10-06'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+    note: '''The Unique Games Theorem'' (family 102; manuscript dated 23 September 2026), with companion hardness
+      results for Max-Cut, Vertex Cover, Min-UnCut and directed feedback vertex set. OpenAI''s Lean scope note says
+      the formalization gives, for fixed ε and δ, a polynomial-time reduction from 3SAT to unique games with completeness
+      1-ε and soundness δ.'
+  - date: '2026-10-07'
+    kind: update
+    who: Ben Brubaker (Quanta Magazine)
+    url: https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/
+    note: Quanta article on the release; it describes the manuscript as not yet reviewed by independent experts.
+  - date: '2026-11-10'
+    kind: update
+    who: Dana Moshkovitz
+    url: https://en.wikipedia.org/wiki/Unique_games_conjecture
+    note: Public lecture 'The Unique Games Conjecture – Proved (!!?)' explaining the claimed proof, as cited by
+      Wikipedia.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Unique_games_conjecture
+  - label: OpenAI math manuscripts (family 102)
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  - label: Quanta Magazine (7 October 2026)
+    url: https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/
+  in_catalogs:
+  - wikipedia-unsolved-cs
+  tags:
+  - hardness-of-approximation
+  - pcp
+  - ai-generated-proof
+  - lean
+  confidence: 'Read on 2026-11-26: OpenAI''s manuscript map and Lean scope note for family 102, the Quanta article,
+    and the Wikipedia article. One web search found experts engaging with the proof but no formal acceptance or
+    published flaw. The Minzer, Fei and Wang dates are as reported by Quanta; I did not open their paper or the
+    Moshkovitz video.'
+  last_verified: '2026-11-26'
+- id: vp-vs-vnp
+  title: VP versus VNP (Valiant's algebraic P vs NP)
+  domain: computer-science
+  subdomain: algebraic complexity
+  kind: conjecture
+  status: claimed
+  posed_by: Leslie Valiant
+  year_posed: 1979
+  summary: Valiant conjectured that the permanent has no polynomial-size arithmetic circuits, i.e. VP ≠ VNP. On
+    23 November 2026 Anthropic and OpenAI each released a claimed proof with a Lean formalization. Anthropic's paper
+    claims superpolynomial circuit lower bounds for the Hamiltonian-cycle polynomial and the permanent; OpenAI's
+    manuscripts of 23 and 24 November claim a separation through state sums on grids. Anthropic's README says no
+    human mathematician has checked its proof, and no outside assessment of either had appeared by 26 November 2026.
+  why_it_matters: It is the algebraic analogue of P vs NP and widely considered a necessary step towards it. Anthropic's
+    write-up says the result does not settle P vs NP.
+  events:
+  - date: '2026-11-23'
+    kind: claim
+    who: Anthropic (internal Claude model)
+    ai_involved: true
+    url: https://github.com/anthropics/formal-math/tree/main/vp-vnp
+    note: '''VP ≠ VNP over every field'', by Claude (Anthropic), in the vp-vnp folder: more than m^(c (log m)^(1/3))
+      gates for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2. The README says
+      paper and Lean proof were written by AI models and that no human mathematician has checked the proof.'
+  - date: '2026-11-23'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/history.md
+    note: '''VP and VNP are different'' added with a Lean formalization; the release history says the result was
+      obtained on 6 November 2026.'
+  - date: '2026-11-24'
+    kind: claim
+    who: OpenAI (internal model)
+    ai_involved: true
+    url: https://github.com/openai/math/blob/main/history.md
+    note: '''Paths, trees and grids separate Valiant''s hierarchy'' and ''Circuit lower bounds for Hamiltonian cycle
+      and the permanent'' (family 379), which the history says subsume the 23 November manuscript. OpenAI''s Lean
+      scope note says the strict inclusions are formalized and the explicit lower bounds are not.'
+  ai_involvement: primary
+  links:
+  - label: VP (Wikipedia)
+    url: https://en.wikipedia.org/wiki/VP_(complexity)
+  - label: Anthropic formal-math (vp-vnp)
+    url: https://github.com/anthropics/formal-math/tree/main/vp-vnp
+  - label: OpenAI math manuscripts (family 379)
+    url: https://github.com/openai/math/blob/main/CONTENTS.md
+  in_catalogs: []
+  tags:
+  - algebraic-complexity
+  - circuit-lower-bounds
+  - ai-generated-proof
+  - lean
+  confidence: 'Read on 2026-11-26: the Anthropic vp-vnp README and commit log (added 23 November 2026), and OpenAI''s
+    release history, manuscript abstracts and Lean scope note. The claims are three days old; two web searches found
+    no news coverage or expert assessment yet.'
+  last_verified: '2026-11-26'

@@ -1,0 +1,25 @@
+name: Suggest an entry
+description: An open problem, conjecture, inducement prize or grand challenge that belongs in the catalog.
+title: "Add: "
+labels: [addition]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Name of the problem or prize
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Best source link
+      description: A survey, the original statement, or the prize rules.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Current status and why it belongs
+      description: Open, claimed, partly resolved? Any prize? Recognition awards (Fields, Nobel, Breakthrough) are out of scope.
+    validations:
+      required: true

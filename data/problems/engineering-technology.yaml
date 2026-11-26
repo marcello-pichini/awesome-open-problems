@@ -1,0 +1,869 @@
+- id: americas-space-prize
+  title: America's Space Prize
+  domain: engineering-technology
+  subdomain: spaceflight
+  kind: challenge
+  status: prize_closed
+  posed_by: Robert Bigelow
+  year_posed: 2004
+  summary: $50 million for the first privately funded US team to build a reusable crewed capsule that could carry
+    five people to a Bigelow inflatable habitat in orbit and fly again within 60 days. It expired on 10 January
+    2010 with no winner and no test flights.
+  why_it_matters: An example of a prize set too far beyond the field's capability and timeframe.
+  prize:
+    amount: 50000000
+    amount_paid: 0
+    currency: USD
+    usd_approx: 50000000
+    sponsor: Bigelow Aerospace
+    active: false
+    deadline: '2010-01-10'
+    conditions: US-based, privately funded team; crew of five to 400 km orbit; two flights within 60 days; able
+      to dock with a Bigelow habitat; no more than 20% expendable hardware.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/America%27s_Space_Prize
+  in_catalogs:
+  - wikipedia-challenge-awards
+  tags:
+  - spaceflight
+  - orbital
+  - unawarded
+  - orbital-spaceflight
+  - historical
+  last_verified: '2026-11-26'
+  confidence: 'Wikipedia article read 2026-11-26: amount, conditions and the 10 January 2010 expiry confirmed. The
+    article gives both an announcement on 17 December 2003 and 2004 as the year the prize was established.'
+  events:
+  - date: '2003-12-17'
+    kind: launched
+    who: Robert Bigelow
+    url: https://en.wikipedia.org/wiki/America%27s_Space_Prize
+    note: Prize announced; Bigelow established and funded it in 2004.
+  - date: '2010-01-10'
+    kind: closed
+    url: https://en.wikipedia.org/wiki/America%27s_Space_Prize
+    note: Expired without a winner or any test flights attempted.
+- id: ana-avatar-xprize
+  title: ANA Avatar XPRIZE
+  domain: engineering-technology
+  subdomain: telepresence robotics
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation, All Nippon Airways
+  year_posed: 2018
+  summary: A $10 million competition for robotic avatar systems that carry a person's presence, actions and senses
+    to a remote place in real time. Finals were held in Long Beach, California, in November 2022, and team NimbRo
+    from the University of Bonn won.
+  why_it_matters: The finals were a public benchmark of how far teleoperated robots could go in unscripted tasks.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: All Nippon Airways
+    active: false
+    deadline: null
+    url: https://www.xprize.org/prizes/avatar
+  events:
+  - date: 2018-03
+    kind: launched
+    who: XPRIZE, All Nippon Airways
+    url: https://www.xprize.org/prizes/avatar
+    note: Launched at SXSW.
+  - date: 2022-11
+    kind: award
+    who: NimbRo (University of Bonn)
+    url: https://www.xprize.org/prizes/avatar
+    note: Won the Long Beach finals; Pollen Robotics and Team Northeastern are also listed as winning teams.
+  ai_involvement: none
+  links:
+  - label: XPRIZE Avatar
+    url: https://www.xprize.org/prizes/avatar
+  in_catalogs:
+  - xprize
+  tags:
+  - xprize
+  - robotics
+  - telepresence
+  confidence: 'XPRIZE prize page read 2026-11-26: $10M purse, March 2018 launch, November 2022 finals in Long Beach
+    and NimbRo as winner. Individual prize amounts and the exact finals day are not on the page.'
+  last_verified: '2026-11-26'
+- id: darpa-grand-challenge
+  title: DARPA Grand Challenge and Urban Challenge
+  domain: engineering-technology
+  subdomain: autonomous vehicles
+  kind: challenge
+  status: prize_closed
+  posed_by: DARPA
+  year_posed: 2004
+  summary: Driverless-vehicle races across the Mojave Desert. No vehicle finished in 2004 (the $1 million went unclaimed);
+    Stanford's Stanley won $2 million in 2005; Carnegie Mellon's Boss won the 2007 Urban Challenge in traffic. Many
+    team members went on to found or staff the self-driving car industry.
+  why_it_matters: Widely credited with starting modern autonomous-vehicle development.
+  prize:
+    amount: 2000000
+    currency: USD
+    usd_approx: 2000000
+    sponsor: DARPA
+    active: false
+    deadline: null
+    conditions: 2005 prize; the 2007 Urban Challenge paid $2M, $1M and $500K for first to third.
+  events:
+  - date: '2004-03-13'
+    kind: update
+    url: https://en.wikipedia.org/wiki/DARPA_Grand_Challenge
+    note: No finisher; CMU's Sandstorm went farthest at 11.78 km.
+  - date: '2005-10-08'
+    kind: award
+    who: Stanford Racing Team (Stanley)
+    url: https://en.wikipedia.org/wiki/DARPA_Grand_Challenge
+    note: Finished the 212 km course in 6:54.
+  - date: '2007-11-03'
+    kind: award
+    who: Tartan Racing, CMU (Boss)
+    url: https://en.wikipedia.org/wiki/DARPA_Grand_Challenge
+    note: Won the Urban Challenge.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/DARPA_Grand_Challenge
+  in_catalogs:
+  - wikipedia-challenge-awards
+  tags:
+  - darpa
+  - autonomy
+  - robotics
+  last_verified: '2026-11-26'
+  confidence: Wikipedia article read 2026-11-26; dates, distances, winners and prize amounts for 2004, 2005 and
+    2007 match it. DARPA's own archive page was not fetched.
+- id: darpa-triage-challenge
+  title: DARPA Triage Challenge
+  domain: engineering-technology
+  subdomain: medical robotics
+  kind: challenge
+  status: prize_closed
+  posed_by: DARPA
+  summary: A multi-year challenge for autonomous drones and ground robots that find casualties and assess their
+    injuries rapidly in mass-casualty scenes, with a systems competition and a data competition on predicting life-saving
+    interventions. The finals ended on 13 November 2026 at Disaster City in College Station, Texas. RoboScout took
+    the $1.5 million systems grand prize and Disruptors the $1 million data grand prize.
+  why_it_matters: Remote triage could let a few medics prioritise care for many casualties at once.
+  prize:
+    amount: 3800000
+    currency: USD
+    usd_approx: 3800000
+    sponsor: DARPA
+    active: false
+    deadline: null
+    url: https://www.darpa.mil/research/challenges/darpa-triage-challenge
+    conditions: Listed finals awards sum to $3.8M, including $450,000 for self-funded teams.
+  events:
+  - date: '2026-11-13'
+    kind: award
+    who: RoboScout (systems), Disruptors (data)
+    url: https://www.darpa.mil/news/2026/triage-finals-winners
+    note: 'Finals concluded at Disaster City, Texas (DARPA release 16 November 2026). Systems: RoboScout $1.5M,
+      DART runner-up $500,000. Data: Disruptors $1M, OCA-SENTINEL runner-up $300,000. Self-funded: UAS-DTU $300,000,
+      Guardian Angel $150,000.'
+  ai_involvement: none
+  links:
+  - label: DARPA Triage Challenge
+    url: https://www.darpa.mil/research/challenges/darpa-triage-challenge
+  - label: DARPA, Triage Challenge finals winners (November 2026)
+    url: https://www.darpa.mil/news/2026/triage-finals-winners
+  in_catalogs: []
+  tags:
+  - darpa
+  - robotics
+  - drones
+  - medicine
+  confidence: DARPA challenge page and the 16 November 2026 release read 2026-11-26. DARPA states no purse total;
+    $3.8M is the sum of the listed awards. Launch year is not on the pages read and is left out.
+  last_verified: '2026-11-26'
+- id: fault-tolerant-quantum-computing
+  title: Large-scale fault-tolerant quantum computing
+  domain: engineering-technology
+  subdomain: quantum computing
+  kind: problem
+  status: open
+  summary: Can quantum computers be built whose logical error rates fall low enough (around one in a million operations
+    or better) to run long algorithms such as Shor's? The threshold theorem says this is possible if physical error
+    rates stay below roughly 1% for the surface code, at a cost of hundreds to thousands of physical qubits per
+    logical qubit. Google showed below-threshold memory in December 2024, and in October 2026 Quantinuum reported
+    about five errors per million logical operations on its Helios machine. Running many logical qubits through
+    long computations at such rates has not been shown.
+  why_it_matters: Fault tolerance is the gap between today's noisy devices and quantum computers that can break
+    RSA or simulate molecules usefully.
+  events:
+  - date: '2024-12-09'
+    kind: partial
+    who: Google Quantum AI (Willow)
+    url: https://en.wikipedia.org/wiki/Willow_processor
+    note: Logical error fell as surface-code distance grew (below threshold); logical error about 0.14% per cycle.
+  - date: '2025-10-22'
+    kind: update
+    who: Google Quantum AI
+    url: https://en.wikipedia.org/wiki/Willow_processor
+    note: Quantum Echoes announced as verifiable quantum advantage on Willow; an advantage result, not a fault-tolerance
+      milestone.
+  - date: '2026-10-19'
+    kind: claim
+    who: Quantinuum
+    url: https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios/
+    note: Company release reports 99.9995% logical fidelity on Helios with a colour code, using up to 37 physical
+      qubits per logical qubit; the report does not say how many logical qubits or which operations were measured.
+  ai_involvement: none
+  links:
+  - label: Willow processor (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Willow_processor
+  - label: Threshold theorem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Threshold_theorem
+  - label: The Quantum Insider on Quantinuum's Helios logical error rate (October 2026)
+    url: https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios/
+  in_catalogs: []
+  tags:
+  - quantum-computing
+  - error-correction
+  confidence: Willow Wikipedia article and The Quantum Insider report read 2026-11-26; one 2026 search run. The
+    Quantinuum figure is company-reported and its paper was not read; no independent assessment found. IBM, QuEra
+    and Microsoft results from 2026 were seen only in search summaries and are not listed.
+  last_verified: '2026-11-26'
+- id: fusion-power-plant-electricity
+  title: Net electricity from a fusion power plant
+  domain: engineering-technology
+  subdomain: fusion energy
+  kind: problem
+  status: open
+  summary: 'No fusion device has yet produced more electricity than the whole plant consumes, or put fusion electricity
+    on a grid. Private companies plan to change this: Helion began building its Orion plant in Malaga, Washington,
+    in July 2025 to supply Microsoft, with a stated 2028 target that it softened in 2026 to "initial operations"
+    in 2028, and Commonwealth Fusion Systems expects its SPARC tokamak to reach first plasma in 2027 and Q above
+    one after that. Both timelines are contested.'
+  why_it_matters: Commercial fusion would add a carbon-free, fuel-abundant source of firm power.
+  events:
+  - date: 2025-07
+    kind: update
+    who: Helion Energy
+    url: https://helionenergy.com/newsroom/helion-achieves-new-fusion-energy-milestones
+    note: Construction of the Orion plant began in Malaga, Washington.
+  - date: '2026-02-13'
+    kind: record
+    who: Helion Energy (Polaris)
+    url: https://helionenergy.com/newsroom/helion-achieves-new-fusion-energy-milestones
+    note: Polaris reached 150 million C and measurable D-T fusion, which Helion describes as a first for a privately
+      developed machine; no electricity or net electricity claimed.
+  - date: '2026-09-08'
+    kind: update
+    who: Axios Pro (Alan Neuhauser)
+    url: https://www.axios.com/pro/climate-deals/2026/09/08/helion-energy-fusion-net-electricity-date-year
+    note: Axios Pro reported that Helion removed from its website the prediction that Orion would begin producing
+      electricity by 2028; the page now says the plant will "begin initial operations in 2028". Public affairs director
+      Jackie Siebens said at the FusionX conference that 50 MW at full operation will not happen in 2028, and Helion
+      restated the Polaris goal from "net electricity" to "demonstrating electricity from fusion". Helion declined
+      to comment. The article also cites 2026 papers by Timothée Nicolas and Karl Lackner questioning the approach,
+      to which Helion replied on its website.
+  ai_involvement: none
+  links:
+  - label: Helion newsroom, new fusion milestones (2026)
+    url: https://helionenergy.com/newsroom/helion-achieves-new-fusion-energy-milestones
+  - label: ANS fusion roundup, February 2026
+    url: https://www.ans.org/news/2026-02-18/article-7765/fusion-roundup-helion-sets-temperature-record-inertia-raises-450m/
+  - label: Fortune on Helion's 2028 grid target and doubters
+    url: https://fortune.com/2026/02/13/sam-altman-fusion-helion-energy-milestone-doubters-grid-power-2028/
+  - label: Axios Seattle on the revised Orion timeline (28 Sep 2026)
+    url: https://www.axios.com/local/seattle/2026/09/28/helion-energy-orion-fusion-microsoft-commercial-power-altman
+  in_catalogs: []
+  tags:
+  - fusion
+  - tokamak
+  - commercialisation
+  confidence: Helion release and Fortune article read 2026-11-26; two 2026 searches run. SPARC first plasma is given
+    as 2027 in the 2026 coverage found; no late-2026 schedule update was found and the ANS article is paywalled.
+    The Axios Pro article of 8 September 2026 and the Axios Seattle article of 28 September 2026 were read in a
+    browser on 2026-11-26; the Nicolas and Lackner papers and Helion's reply were not read.
+  last_verified: '2026-11-26'
+- id: hearst-transcontinental-prize
+  title: Hearst Transcontinental Prize
+  domain: engineering-technology
+  subdomain: aviation
+  kind: prize
+  status: prize_closed
+  posed_by: William Randolph Hearst
+  year_posed: 1910
+  summary: William Randolph Hearst offered $50,000 for the first coast-to-coast flight across the United States
+    in fewer than 30 days. Calbraith Perry Rodgers completed the crossing in the Vin Fiz but took 49 days, and the
+    offer expired unclaimed in November 1911.
+  why_it_matters: It is an early example of a prize whose deadline was set just short of what the technology could
+    do.
+  prize:
+    amount: 50000
+    amount_paid: 0
+    currency: USD
+    sponsor: William Randolph Hearst
+    active: false
+    deadline: 1911-11
+    url: https://en.wikipedia.org/wiki/Hearst_Transcontinental_Prize
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hearst_Transcontinental_Prize
+  in_catalogs:
+  - wikipedia-challenge-awards
+  tags:
+  - aviation
+  - unawarded
+  - historical
+  confidence: 'Wikipedia article read 2026-11-26: amount, October 1910 offer, 30-day condition, November 1911 expiry
+    and Rodgers'' 49 days confirmed. The aircraft name Vin Fiz is from general knowledge.'
+  last_verified: '2026-11-26'
+  events:
+  - date: 1910-10
+    kind: posed
+    who: William Randolph Hearst
+    url: https://en.wikipedia.org/wiki/Hearst_Transcontinental_Prize
+    note: Prize offered for a coast-to-coast flight in fewer than 30 days.
+  - date: 1911-11
+    kind: closed
+    url: https://en.wikipedia.org/wiki/Hearst_Transcontinental_Prize
+    note: Expired without a winner; Rodgers finished the crossing in 49 days.
+- id: hyperloop-pod-competition
+  title: SpaceX Hyperloop Pod Competition
+  domain: engineering-technology
+  subdomain: transport
+  kind: challenge
+  status: prize_closed
+  posed_by: SpaceX
+  year_posed: 2015
+  summary: Student teams raced pods in SpaceX's test tube in Hawthorne, California, about one mile long, at four
+    events from January 2017 to July 2019. The Technical University of Munich team (WARR, later TUM Hyperloop) had
+    the fastest pod each time, reaching 463 km/h in 2019. A planned 2020 event on a longer track never happened,
+    and in 2021 the Boring Company ran a tunnelling contest instead.
+  why_it_matters: The contest generated most of the public engineering data on hyperloop pods, which have not reached
+    commercial service.
+  ai_involvement: none
+  events:
+  - date: '2015-06-15'
+    kind: launched
+    who: SpaceX
+    url: https://en.wikipedia.org/wiki/Hyperloop_pod_competition
+    note: Competition announced.
+  - date: '2019-07-21'
+    kind: record
+    who: TUM Hyperloop
+    url: https://en.wikipedia.org/wiki/Hyperloop_pod_competition
+    note: 463 km/h top speed at the fourth competition.
+  - date: 2020-07
+    kind: closed
+    who: Elon Musk
+    url: https://en.wikipedia.org/wiki/Hyperloop_pod_competition
+    note: Musk confirmed there would be no 2020 competition; the longer track was not built.
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hyperloop_pod_competition
+  in_catalogs:
+  - wikipedia-challenge-awards
+  tags:
+  - hyperloop
+  - transport
+  - student-competition
+  confidence: Wikipedia article read 2026-11-26. It gives the track as one mile (and 1 km or 1.25 km in other passages),
+    so the earlier 1.2 km figure was replaced. No prize money is mentioned. SpaceX's own page was not fetched.
+  last_verified: '2026-11-26'
+- id: kremer-prize
+  title: Kremer prizes for human-powered flight (marathon and sport aircraft)
+  domain: engineering-technology
+  subdomain: aeronautics
+  kind: prize
+  status: open
+  posed_by: Henry Kremer / Royal Aeronautical Society
+  year_posed: 1959
+  summary: 'The Royal Aeronautical Society''s Kremer prizes drove human-powered flight: Paul MacCready''s Gossamer
+    Condor won the first in 1977 and the Gossamer Albatross crossed the English Channel in 1979. Two prizes remain
+    unclaimed: £50,000 for a human-powered marathon (26 miles in under an hour) and £100,000 for a manoeuvrable
+    sport aircraft.'
+  why_it_matters: The earlier Kremer prizes are a standard example of prizes producing new engineering, so the open
+    ones test whether that still works.
+  prize:
+    amount: 150000
+    currency: GBP
+    sponsor: Royal Aeronautical Society (Kremer fund)
+    active: true
+    deadline: null
+    conditions: Kremer International Marathon Competition £50,000 (about a marathon distance within one hour); Kremer
+      International Sporting Aircraft Competition £100,000 (an aircraft suited to athletic competition in normal
+      UK weather).
+    url: https://www.aerosociety.com/get-involved/specialist-groups/business-general-aviation/human-powered-flight/
+  events:
+  - date: '1977-08-23'
+    kind: award
+    who: Paul MacCready, Bryan Allen
+    url: https://en.wikipedia.org/wiki/Kremer_prize
+    note: First Kremer prize, £50,000, for a figure-eight course in the Gossamer Condor.
+  - date: '1979-06-12'
+    kind: award
+    who: Paul MacCready, Bryan Allen
+    url: https://en.wikipedia.org/wiki/Kremer_prize
+    note: £100,000 for crossing the English Channel in the Gossamer Albatross.
+  - date: '1984'
+    kind: award
+    who: MIT team (Monarch B)
+    url: https://en.wikipedia.org/wiki/Kremer_prize
+    note: £20,000 speed prize for a 1.5 km triangular course flown in under three minutes.
+  ai_involvement: none
+  links:
+  - label: Royal Aeronautical Society, human powered flight and Kremer competitions
+    url: https://www.aerosociety.com/get-involved/specialist-groups/business-general-aviation/human-powered-flight/
+  - label: Kremer prize (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kremer_prize
+  in_catalogs:
+  - wikipedia-challenge-awards
+  - ai-impacts-inducement-prizes
+  tags:
+  - human-powered-flight
+  - aviation
+  - human-powered
+  - historical
+  confidence: 'Royal Aeronautical Society human-powered flight page read 2026-11-26: it lists the Marathon (£50,000)
+    and Sporting Aircraft (£100,000) competitions with no closing date. Past awards are from Wikipedia.'
+  last_verified: '2026-11-26'
+- id: l-prize
+  title: L Prize (US Department of Energy)
+  domain: engineering-technology
+  subdomain: lighting
+  kind: challenge
+  status: prize_closed
+  posed_by: US Department of Energy
+  year_posed: 2008
+  summary: Created under the Energy Independence and Security Act of 2007 to spur efficient LED replacements for
+    the 60 W incandescent bulb; Philips won in August 2011. DOE relaunched the L-Prize in 2021 for commercial-building
+    lighting, with concept winners in 2022 and prototype winners in 2023. The final Manufacturing and Installation
+    Phase, worth up to $10 million, opened in April 2024; no winners have been named, and the prize page lists it
+    as 'continuation pending Administration guidance'.
+  why_it_matters: The 60 W prize is often cited as speeding the shift to LED lighting.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: US Department of Energy
+    active: false
+    deadline: null
+    conditions: Figure is the unawarded final phase of the 2021 L-Prize ($12.2M pool overall), to be shared by up
+      to four winners; that phase is closed to new entrants.
+    url: https://www.herox.com/LPrize
+  events:
+  - date: 2011-08
+    kind: award
+    who: Philips Lighting North America
+    url: https://en.wikipedia.org/wiki/L_Prize
+    note: Winner of the 60 W replacement category.
+  - date: '2022-02-03'
+    kind: update
+    who: US Department of Energy
+    url: https://en.wikipedia.org/wiki/L_Prize
+    note: Concept Phase winners of the 2021 L-Prize announced.
+  - date: '2023-10-25'
+    kind: update
+    who: US Department of Energy
+    url: https://en.wikipedia.org/wiki/L_Prize
+    note: Prototype Phase winners of the 2021 L-Prize announced.
+  - date: 2026-11
+    kind: update
+    who: US Department of Energy (HeroX prize page)
+    url: https://www.herox.com/LPrize
+    note: Prize page shows the Manufacturing and Installation Phase as 'continuation pending Administration guidance',
+      with no winners listed; DOE says it is evaluating all funding opportunities, including prizes.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/L_Prize
+  - label: L-Prize on HeroX (American-Made Challenges)
+    url: https://www.herox.com/LPrize
+  in_catalogs:
+  - wikipedia-challenge-awards
+  tags:
+  - lighting
+  - led
+  - doe
+  confidence: Wikipedia article and the HeroX prize page read 2026-11-26; two searches found no announcement of
+    final-phase winners or of a cancellation. Status kept as prize_closed because the 60 W prize was awarded and
+    the 2021 prize takes no new entrants, but the $10M final phase is neither awarded nor formally cancelled. The
+    60 W prize amount is not on the pages read.
+  last_verified: '2026-11-26'
+- id: longitude-rewards
+  title: Longitude rewards (Longitude Act 1714)
+  domain: engineering-technology
+  subdomain: navigation
+  kind: challenge
+  status: prize_closed
+  posed_by: British Parliament (Board of Longitude)
+  year_posed: 1714
+  summary: Parliament offered £10,000, £15,000 or £20,000 for a method of finding longitude at sea to within 1 degree,
+    40 minutes or 30 minutes, tested on a voyage to the West Indies. The top prize was never paid as a lump sum;
+    John Harrison, whose marine chronometers solved the problem, received £23,065 in instalments ending in 1773.
+    The Board was disbanded in 1828.
+  why_it_matters: The archetype of the government inducement prize, cited by every modern prize programme.
+  prize:
+    amount: 20000
+    currency: GBP
+    sponsor: British Parliament
+    active: false
+    deadline: null
+  events:
+  - date: '1773'
+    kind: award
+    who: John Harrison
+    url: https://en.wikipedia.org/wiki/Longitude_rewards
+    note: Final payment to Harrison, total £23,065.
+  - date: '1828'
+    kind: closed
+    url: https://en.wikipedia.org/wiki/Longitude_rewards
+    note: Board of Longitude disbanded after disbursing over £100,000.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Longitude_rewards
+  - label: AI Impacts, outcomes of inducement prizes
+    url: https://aiimpacts.org/outcomes-of-inducement-prizes/
+  in_catalogs:
+  - wikipedia-challenge-awards
+  - ai-impacts-inducement-prizes
+  tags:
+  - historical
+  - navigation
+  - chronometer
+  last_verified: '2026-11-26'
+  aliases:
+  - Longitude Prize (1714)
+  confidence: 'Wikipedia article read 2026-11-26: reward tiers, Harrison''s £23,065 total, the 1773 payment and
+    the 1828 disbanding confirmed.'
+- id: n-prize
+  title: N-Prize
+  domain: engineering-technology
+  subdomain: spaceflight
+  kind: challenge
+  status: prize_closed
+  posed_by: Paul H. Dear
+  year_posed: 2008
+  summary: £9,999.99 for putting a satellite of 9.99-19.99 g into Earth orbit, tracked for at least nine orbits,
+    on a launch budget under £999.99. The original 2013 deadline was later lifted, and the prize closed unwon after
+    the founder died in March 2020.
+  why_it_matters: A deliberately tiny prize testing whether amateurs could find radically cheap routes to orbit.
+  prize:
+    amount: 9999.99
+    amount_paid: 0
+    currency: GBP
+    sponsor: Paul H. Dear
+    active: false
+    deadline: null
+  events:
+  - date: '2020-03-11'
+    kind: closed
+    url: https://en.wikipedia.org/wiki/N-Prize
+    note: Founder Paul H. Dear died on this date; the prize was closed afterwards with no winner.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/N-Prize
+  in_catalogs:
+  - wikipedia-challenge-awards
+  tags:
+  - spaceflight
+  - smallsat
+  - unawarded
+  last_verified: '2026-11-26'
+  confidence: 'Wikipedia article read 2026-11-26: amount, conditions, the lifted 2013 deadline and closure after
+    Paul Dear''s death on 11 March 2020 confirmed. The article gives no separate closure date, so the event carries
+    the date of his death. The prize''s own site was not fetched.'
+- id: orteig-prize
+  title: Orteig Prize
+  domain: engineering-technology
+  subdomain: aviation
+  kind: prize
+  status: prize_closed
+  posed_by: Raymond Orteig
+  year_posed: 1919
+  summary: Hotelier Raymond Orteig offered $25,000 in 1919 for the first nonstop flight between New York and Paris.
+    Charles Lindbergh won it by flying the Spirit of St. Louis solo on 20-21 May 1927, after six people had died
+    in earlier attempts.
+  why_it_matters: It is the prize that inspired the Ansari X Prize and the modern XPRIZE model.
+  prize:
+    amount: 25000
+    currency: USD
+    sponsor: Raymond Orteig
+    active: false
+    url: https://en.wikipedia.org/wiki/Orteig_Prize
+  events:
+  - date: '1919-05-22'
+    kind: posed
+    who: Raymond Orteig
+    url: https://en.wikipedia.org/wiki/Orteig_Prize
+    note: Prize offered.
+  - date: '1927-06-16'
+    kind: award
+    who: Charles Lindbergh
+    url: https://en.wikipedia.org/wiki/Orteig_Prize
+    note: Prize presented for the first nonstop New York to Paris flight, flown 20-21 May 1927.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Orteig_Prize
+  - label: AI Impacts, outcomes of inducement prizes
+    url: https://aiimpacts.org/outcomes-of-inducement-prizes/
+  in_catalogs:
+  - wikipedia-challenge-awards
+  - ai-impacts-inducement-prizes
+  tags:
+  - aviation
+  - transatlantic
+  - historical
+  last_verified: '2026-11-26'
+  confidence: 'Wikipedia article read 2026-11-26: amount, offer date, flight dates and presentation date confirmed.'
+- id: progressive-automotive-x-prize
+  title: Progressive Automotive X Prize
+  domain: engineering-technology
+  subdomain: vehicles
+  kind: challenge
+  status: prize_closed
+  posed_by: X Prize Foundation, Progressive Insurance
+  year_posed: 2007
+  summary: $10 million across three classes for production-capable cars reaching 100 MPGe and low well-to-wheel
+    emissions. Edison2 won the $5 million mainstream class at 102.5 MPGe; Li-Ion Motors and X-Tracer Switzerland
+    won the two $2.5 million alternative classes, announced 16 September 2010.
+  why_it_matters: One of the first XPRIZEs aimed at energy efficiency rather than exploration.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: Progressive Insurance
+    active: false
+    deadline: null
+  events:
+  - date: '2010-09-16'
+    kind: award
+    who: Edison2, Li-Ion Motors, X-Tracer Switzerland
+    url: https://en.wikipedia.org/wiki/Automotive_X_Prize
+    note: Winners of the three classes announced.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Automotive_X_Prize
+  in_catalogs:
+  - xprize
+  - wikipedia-challenge-awards
+  tags:
+  - xprize
+  - vehicles
+  - efficiency
+  last_verified: '2026-11-26'
+  confidence: 'Wikipedia article read 2026-11-26: $10M purse, 2007 announcement, the three winners with amounts
+    and the 16 September 2010 announcement confirmed. The XPRIZE page was not fetched.'
+- id: robocup-2050-challenge
+  title: RoboCup 2050 goal
+  domain: engineering-technology
+  subdomain: robotics
+  kind: challenge
+  status: open
+  posed_by: RoboCup Federation
+  year_posed: 1997
+  summary: RoboCup's founding goal is that by the middle of the 21st century a team of fully autonomous humanoid
+    robots should win a soccer match, under FIFA rules, against the most recent World Cup champions. Annual competitions
+    continue (Salvador 2025, Incheon 2026, Nuremberg planned for 2027). At Incheon two teams of humanoid robots
+    played the first full 11-a-side match; no match against human professionals has been played.
+  why_it_matters: The goal bundles perception, locomotion, real-time planning and teamwork into one public benchmark.
+  ai_involvement: none
+  links:
+  - label: RoboCup Federation news, Incheon 2026
+    url: https://robocup.org/news/192
+  - label: RoboCup (Wikipedia)
+    url: https://en.wikipedia.org/wiki/RoboCup
+  in_catalogs: []
+  tags:
+  - robotics
+  - humanoids
+  - grand-challenge
+  confidence: RoboCup Federation news item and Wikipedia article read 2026-11-26; one 2026 search run. No cash prize
+    attaches to the 2050 goal. Wikipedia gives 1996 for the federation's founding and 1997 for the first competition;
+    year_posed is the first competition.
+  last_verified: '2026-11-26'
+  events:
+  - date: '1997'
+    kind: launched
+    who: RoboCup Federation
+    url: https://en.wikipedia.org/wiki/RoboCup
+    note: First RoboCup held in Nagoya, Japan, with 38 teams from 11 countries.
+  - date: '2026-07-05'
+    kind: update
+    who: RoboCup Federation
+    url: https://robocup.org/news/192
+    note: 'First 11-vs-11 humanoid robot match at RoboCup 2026 in Incheon: B-Human (Bremen) beat HTWK Robots (Leipzig)
+      4:0.'
+- id: sae-level-5-autonomy
+  title: Fully autonomous driving (SAE Level 5)
+  domain: engineering-technology
+  subdomain: autonomous vehicles
+  kind: problem
+  status: open
+  posed_by: SAE International (J3016 levels)
+  summary: Can a car drive itself anywhere a human could, in any weather, with no human fallback? No system has
+    full autonomy in all domains. Waymo runs Level 4 robotaxis in defined service areas, in 14 US cities by September
+    2026, while Mercedes-Benz stepped back from its Level 3 traffic-jam system in early 2026 in favour of a Level
+    2 product.
+  why_it_matters: General autonomy would change road safety, freight and urban transport.
+  events:
+  - date: 2026-01
+    kind: update
+    who: Mercedes-Benz
+    url: https://wardsauto.com/news/mercedes-benz-shifts-autonomous-driving-tech-in-2026-s-class/811431
+    note: Level 3 Drive Pilot removed in favour of an upcoming Level 2 system; WardsAuto reported on 11 February
+      2026 that the facelifted S-Class would get MB.Drive Assist Pro in the US instead of an updated Level 3 system.
+  - date: '2026-09-01'
+    kind: update
+    who: Waymo
+    url: https://techcrunch.com/2026/09/01/waymo-accelerates-robotaxi-expansion-with-launches-in-denver-san-diego-and-tampa/
+    note: Waymo opened service in Denver, San Diego and Tampa, bringing its commercial robotaxi operations to 14
+      US cities.
+  ai_involvement: none
+  links:
+  - label: Self-driving car (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Self-driving_car
+  - label: WardsAuto on Mercedes-Benz and Level 3 (February 2026)
+    url: https://wardsauto.com/news/mercedes-benz-shifts-autonomous-driving-tech-in-2026-s-class/811431
+  - label: TechCrunch on Waymo's expansion to 14 cities (September 2026)
+    url: https://techcrunch.com/2026/09/01/waymo-accelerates-robotaxi-expansion-with-launches-in-denver-san-diego-and-tampa/
+  in_catalogs: []
+  tags:
+  - autonomy
+  - robotaxi
+  - robotics
+  last_verified: '2026-11-26'
+  confidence: Wikipedia article (first part), WardsAuto, Motor1 and TechCrunch read 2026-11-26; two 2026 searches
+    run. January 2026 for the Mercedes change is from Wikipedia. Tesla's self-certified Level 4 robotaxi service
+    in Texas appeared only in search summaries with conflicting accounts and is not listed.
+- id: sikorsky-human-powered-helicopter
+  title: Igor I. Sikorsky Human Powered Helicopter Competition
+  domain: engineering-technology
+  subdomain: aeronautics
+  kind: challenge
+  status: prize_closed
+  posed_by: American Helicopter Society
+  year_posed: 1980
+  summary: A prize for a human-powered helicopter that hovers for 60 seconds, reaches 3 m altitude and keeps its
+    centre within a 10 m square. It stood for 33 years, rising from $25,000 to $250,000. AeroVelo's Atlas, from
+    the University of Toronto, flew the qualifying flight on 13 June 2013.
+  why_it_matters: The prize was long thought unwinnable, which makes it a useful case of a prize finally won by
+    a student team.
+  prize:
+    amount: 250000
+    currency: USD
+    usd_approx: 250000
+    sponsor: AHS International (Sikorsky)
+    active: false
+    deadline: null
+  events:
+  - date: '2013-07-11'
+    kind: award
+    who: AeroVelo (Atlas)
+    url: https://en.wikipedia.org/wiki/Igor_I._Sikorsky_Human_Powered_Helicopter_Competition
+    note: Prize awarded after the 13 June 2013 qualifying flight.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Igor_I._Sikorsky_Human_Powered_Helicopter_Competition
+  in_catalogs: []
+  tags:
+  - human-powered-flight
+  - rotorcraft
+  last_verified: '2026-11-26'
+  confidence: 'Wikipedia article read 2026-11-26: 1980 start, requirements, purse history, 13 June 2013 flight and
+    11 July 2013 award confirmed. The Vertical Flight Society page was not fetched.'
+- id: space-elevator-tether
+  title: Space elevator tether material
+  domain: engineering-technology
+  subdomain: materials / space access
+  kind: problem
+  status: open
+  summary: An Earth space elevator needs a tether far stronger per unit mass than any material made in bulk. Carbon
+    nanotubes have the right strength at the molecular scale, but nobody can yet make long, nearly defect-free macroscopic
+    fibres. NASA's Centennial Challenges paid LaserMotive $900,000 for power beaming in 2009, but the Strong Tether
+    challenge was never won.
+  why_it_matters: A working elevator would cut the cost of reaching orbit by orders of magnitude.
+  events:
+  - date: '2009'
+    kind: award
+    who: LaserMotive
+    url: https://en.wikipedia.org/wiki/Centennial_Challenges
+    note: Won $900,000 in the Power Beaming challenge.
+  - date: '2011-08-12'
+    kind: update
+    who: NASA Centennial Challenges
+    url: https://en.wikipedia.org/wiki/Centennial_Challenges
+    note: Last Strong Tether challenge event listed, in Redmond, Washington; still no winner.
+  ai_involvement: none
+  links:
+  - label: Space elevator (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Space_elevator
+  - label: Centennial Challenges (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Centennial_Challenges
+  in_catalogs: []
+  tags:
+  - materials
+  - carbon-nanotubes
+  - space-access
+  confidence: Centennial Challenges Wikipedia article read 2026-11-26. One 2026 search found no new tether-material
+    milestone.
+  last_verified: '2026-11-26'
+- id: xprize-quantum-applications
+  title: XPRIZE Quantum Applications
+  domain: engineering-technology
+  subdomain: quantum computing
+  kind: challenge
+  status: open
+  posed_by: XPRIZE with Google Quantum AI, Google.org and GESDA
+  summary: A three-year, $5 million competition for quantum algorithms that solve a real-world problem better than
+    classical methods and could run on near-term or early fault-tolerant hardware. Seven Phase I finalists were
+    named in December 2025 and shared $1 million; five wildcard finalists were added in May 2026. The remaining
+    $4 million, including a $3 million grand prize, is due to be awarded in spring 2027.
+  why_it_matters: Useful applications, not qubit counts, will decide whether quantum computing pays off.
+  prize:
+    amount: 5000000
+    currency: USD
+    usd_approx: 5000000
+    sponsor: Google Quantum AI, Google.org, GESDA
+    active: true
+    deadline: '2027'
+    url: https://xprize.org/qc-apps
+  events:
+  - date: '2025-12-10'
+    kind: update
+    who: XPRIZE, Google
+    url: https://blog.google/technology/research/google-gesda-xprize-quantum-applications-finalists/
+    note: Seven finalists chosen from 133 submissions; $1M shared.
+  - date: '2026-05-07'
+    kind: update
+    who: XPRIZE
+    url: https://annualreport.xprize.org/news/from-wildcard-entry-to-impact-xprize-quantum-applications-wildcard-finalists-advancing-to-next-phase
+    note: 'Five wildcard finalists chosen from 62 submissions advanced to Phase II: Nature, Neutronium, Pasqal,
+      Team algorithmiq and Q4B.'
+  ai_involvement: none
+  links:
+  - label: XPRIZE Quantum Applications
+    url: https://xprize.org/qc-apps
+  - label: Google blog, the 7 finalists
+    url: https://blog.google/technology/research/google-gesda-xprize-quantum-applications-finalists/
+  - label: XPRIZE on the wildcard finalists (May 2026)
+    url: https://annualreport.xprize.org/news/from-wildcard-entry-to-impact-xprize-quantum-applications-wildcard-finalists-advancing-to-next-phase
+  - label: The Quantum Insider
+    url: https://thequantuminsider.com/2025/12/10/xprize-quantum-applications-names-seven-finalists-advancing-approaches-toward-real-world-impact/
+  in_catalogs:
+  - xprize
+  tags:
+  - xprize
+  - quantum-algorithms
+  - quantum
+  - algorithms
+  last_verified: '2026-11-26'
+  confidence: 'XPRIZE prize page, Google blog and XPRIZE wildcard announcement read 2026-11-26: $5M purse, 2024
+    launch, winners due spring 2027 (Google says March 2027), so the prize is still open. The earlier ''20 semifinalists''
+    figure is not on the pages read and was removed. The physics or CS group may also have this entry.'
+  year_posed: 2024

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Problems: open problems, prizes and claimed proofs</title>
+<meta name="description" content="A curated catalog of unsolved problems, open conjectures and inducement prizes across twelve fields, with the current status of each, dated claims including AI-assisted ones, and source links.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Big Problems: open problems, prizes and claimed proofs">
+<meta property="og:description" content="Unsolved problems, open conjectures and inducement prizes across twelve fields, with current status, dated claims and sources.">
+<meta property="og:url" content="https://thirtysix.github.io/awesome-open-problems/">
+<meta property="og:image" content="https://thirtysix.github.io/awesome-open-problems/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="Big Problems: recent events" href="feed.xml">
+<script>
+(function () {
+  try { document.documentElement.setAttribute('data-theme', localStorage.getItem('bigproblems-theme') || 'light'); }
+  catch (_) { document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="logo">∞</span> Big Problems</div>
+  <nav class="tabs" role="tablist">
+    <button data-tab="overview">Overview</button>
+    <button data-tab="problems">Catalog</button>
+    <button data-tab="prizes">Prizes</button>
+    <button data-tab="activity">Recent activity</button>
+    <button data-tab="bookmarks">★ Bookmarks<span id="bm-count"></span></button>
+    <button data-tab="catalogs">Other catalogs</button>
+    <button data-tab="about">About</button>
+  </nav>
+  <div class="bar-right">
+    <span id="stamp" class="stamp"></span>
+    <button id="theme-toggle" class="ghost" aria-label="Toggle theme"><span class="theme-toggle-label">Dark mode</span></button>
+  </div>
+</header>
+
+<main>
+<!-- OVERVIEW -->
+<section class="panel-tab" id="p-overview" data-panel="overview">
+  <h1>Unsolved problems, open prizes and claimed proofs</h1>
+  <p class="lead">A hand-curated catalog of open problems, conjectures and inducement prizes across every field,
+    with the current status of each, dated claims, and links to the sources.</p>
+  <div class="takeaway" id="ov-bottom"></div>
+  <div class="stats" id="ov-stats"></div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Entries by field and status</h2>
+      <dl class="ww">
+        <dt>What</dt><dd>Number of catalog entries in each field, split by current status.</dd>
+        <dt>Read it</dt><dd id="ov-dom-read"></dd>
+      </dl>
+      <div id="ov-legend" class="legend"></div>
+      <div id="ov-domain-chart" class="hbars"></div>
+    </div>
+    <div class="card">
+      <h2>Active prize money by field</h2>
+      <dl class="ww">
+        <dt>What</dt><dd>Sum of approximate USD value of prizes still open, per field.</dd>
+        <dt>Caveat</dt><dd>Prizes paid in instalments or as "up to" amounts are counted at their headline value.</dd>
+      </dl>
+      <div id="ov-prize-chart" class="hbars"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Claims per month, by AI involvement</h2>
+    <dl class="ww">
+      <dt>What</dt><dd>Recorded claims, preprints and formal verifications since January 2024, counted in the month
+        they were made public and split by whether an AI system contributed.</dd>
+      <dt>Read it</dt><dd id="ov-ai-read"></dd>
+      <dt>Caveat</dt><dd>These are the events recorded in this catalog, not every claim made anywhere, and a claim
+        is not an accepted result.</dd>
+    </dl>
+    <div id="ov-ai-legend" class="legend"></div>
+    <div id="ov-ai-chart" class="aichart"></div>
+    <details class="tableview"><summary>Show as a table</summary><div class="tablewrap"><table id="ov-ai-table" class="data mini"></table></div></details>
+  </div>
+
+  <div class="card">
+    <h2>Latest developments</h2>
+    <p class="hint">The ten most recent dated events across the catalog. Click a title for the full entry.</p>
+    <ul id="ov-latest" class="timeline"></ul>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section class="panel-tab" id="p-problems" data-panel="problems">
+  <h1>Catalog</h1>
+  <p class="lead">Every entry, filterable from the row under each column header. Click a row for details,
+    events and sources.</p>
+  <div class="tablebar"><span id="pr-meta" class="hint"></span>
+    <button id="pr-clear" class="ghost small">Clear filters</button>
+    <span class="dl">Download: <a href="catalog.csv" download>CSV</a> · <a href="data.json" download>JSON</a></span></div>
+  <div class="tablewrap"><table id="pr-table" class="data"></table></div>
+</section>
+
+<!-- PRIZES -->
+<section class="panel-tab" id="p-prizes" data-panel="prizes">
+  <h1>Prizes</h1>
+  <p class="lead">Entries that carry money for a result, largest first. Recognition awards (Fields, Nobel,
+    Breakthrough) are left out on purpose: they reward past work rather than set a target.</p>
+  <div class="takeaway" id="pz-bottom"></div>
+  <div class="tablebar"><span id="pz-meta" class="hint"></span>
+    <button id="pz-clear" class="ghost small">Clear filters</button></div>
+  <div class="tablewrap"><table id="pz-table" class="data"></table></div>
+</section>
+
+<!-- ACTIVITY -->
+<section class="panel-tab" id="p-activity" data-panel="activity">
+  <h1>Recent activity</h1>
+  <p class="lead">Dated claims, preprints, formal verifications, records, awards and refutations, newest first.
+    A claim is not a result: status stays <em>claimed</em> until the field or the prize body accepts it.
+    Follow changes with the <a href="feed.xml">Atom feed</a>.</p>
+  <div class="filters" id="ac-filters"></div>
+  <ul id="ac-list" class="timeline"></ul>
+</section>
+
+<!-- BOOKMARKS -->
+<section class="panel-tab" id="p-bookmarks" data-panel="bookmarks">
+  <h1>Bookmarks</h1>
+  <p class="lead">Entries you have starred, newest bookmark first, each with its latest development. Bookmarks are
+    saved in this browser for this address only; export them to keep a copy or move them to another browser.</p>
+  <div class="filters">
+    <button id="bm-export" class="ghost">Export…</button>
+    <button id="bm-import" class="ghost">Import…</button>
+    <input type="file" id="bm-file" accept="application/json,.json" hidden>
+    <button id="bm-clear" class="ghost">Clear all</button>
+    <span id="bm-meta" class="hint"></span>
+    <span id="bm-msg" class="hint"></span>
+  </div>
+  <div class="card"><ul id="bm-list" class="bm-list"></ul></div>
+</section>
+
+<!-- CATALOGS -->
+<section class="panel-tab" id="p-catalogs" data-panel="catalogs">
+  <h1>Other catalogs</h1>
+  <p class="lead">Existing lists and databases of open problems and prizes. We link to them rather than copy their
+    rows; several are far larger than this catalog but cover a single field or lack status tracking.</p>
+  <div class="tablebar"><span id="ct-meta" class="hint"></span>
+    <button id="ct-clear" class="ghost small">Clear filters</button></div>
+  <div class="tablewrap"><table id="ct-table" class="data"></table></div>
+</section>
+
+<!-- ABOUT -->
+<section class="panel-tab narrow" id="p-about" data-panel="about">
+  <h1>About this catalog</h1>
+  <div class="card">
+    <h2>How entries are chosen</h2>
+    <p>We include named open problems and conjectures that a field treats as important, problems resolved
+      recently enough that their story is still unfolding, and inducement prizes and grand challenges with money
+      attached to a defined goal. Each entry has at least one source link and a <em>last verified</em> date.</p>
+  </div>
+  <div class="card">
+    <h2>What this catalog does and does not say</h2>
+    <p>The catalog records public claims: who made them, when, and who has accepted them. It does not judge whether
+      a proof or result is correct. <em>Claimed</em> and <em>under review</em> mean only that a claim exists and has
+      not yet been accepted by the field or the prize body. Each entry shows when it was last verified; a status can
+      have moved since then.</p>
+    <p>If an entry is wrong, out of date or unfair to you, <a id="ab-correct" href="#" target="_blank" rel="noopener">report
+      a correction</a>. Corrections with a source are applied first.</p>
+  </div>
+  <div class="card">
+    <h2>Status terms</h2>
+    <dl class="gloss" id="ab-status"></dl>
+  </div>
+  <div class="card">
+    <h2>Kinds of entry</h2>
+    <dl class="gloss" id="ab-kind"></dl>
+  </div>
+  <div class="card">
+    <h2>Adding or updating an entry</h2>
+    <ol>
+      <li>Edit the YAML file for the field in <code>data/problems/</code> (see <code>schema/problem.schema.json</code>).</li>
+      <li>Record any change of status as a dated event with a source URL.</li>
+      <li>Run <code>python3 scripts/build.py</code> to validate and regenerate <code>site/data.json</code>.</li>
+      <li>Run <code>python3 scripts/refresh.py</code> now and then to list dead links and entries due for a re-check.</li>
+    </ol>
+    <p>The data and scripts are in the <a id="ab-repo" href="#" target="_blank" rel="noopener">GitHub repository</a>;
+      pull requests and <a id="ab-suggest" href="#" target="_blank" rel="noopener">suggestions</a> are welcome.</p>
+  </div>
+  <div class="card">
+    <h2>Data and licence</h2>
+    <p>Download the catalog as <a href="catalog.csv" download>CSV</a> (one row per entry) or
+      <a href="data.json" download>JSON</a> (everything, including events and links), or follow new events with the
+      <a href="feed.xml">Atom feed</a>. The data is licensed CC BY 4.0 and the code MIT. Problem names, prize rules
+      and linked pages belong to their authors.</p>
+  </div>
+  <div class="card">
+    <h2>Bookmarks</h2>
+    <p>Click ☆ beside an entry to bookmark it. Bookmarks are kept in your browser's local storage, which is tied to the
+      exact address you opened: a different address or browser starts with none. Use Export and Import on the Bookmarks tab to carry them across. Rebuilding the data never removes them.</p>
+  </div>
+</section>
+</main>
+
+<aside id="drawer" class="drawer" hidden>
+  <button id="drawer-close" class="ghost close" aria-label="Close">✕</button>
+  <div id="drawer-body"></div>
+</aside>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

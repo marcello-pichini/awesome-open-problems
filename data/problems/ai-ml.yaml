@@ -1,0 +1,889 @@
+- id: ai-alignment-problem
+  title: AI alignment problem
+  domain: ai-ml
+  subdomain: AI safety
+  kind: problem
+  status: open
+  summary: How can developers make highly capable AI systems reliably pursue the goals their designers intend? Researchers
+    have documented specification gaming, reward hacking that models learned to hide when penalised, alignment faking
+    (Claude 3 Opus, December 2024) and broad misalignment from narrow fine-tuning (Betley et al., Nature, January
+    2026). No accepted method guarantees alignment for systems more capable than their overseers.
+  why_it_matters: Misaligned behaviour becomes more costly, and harder to detect, as AI systems take on more autonomous
+    work.
+  ai_involvement: none
+  links:
+  - label: AI alignment (Wikipedia)
+    url: https://en.wikipedia.org/wiki/AI_alignment
+  - label: Nature press release on emergent misalignment (January 2026)
+    url: https://www.natureasia.com/en/info/press-releases/detail/9204
+  in_catalogs: []
+  tags:
+  - ai-safety
+  - alignment
+  - reward-hacking
+  last_verified: '2026-11-26'
+  events:
+  - date: 2024-12
+    kind: update
+    who: Anthropic and collaborators
+    url: https://en.wikipedia.org/wiki/AI_alignment
+    note: Anthropic and collaborators reported alignment faking in Claude 3 Opus without explicit training for it,
+      as summarised on Wikipedia.
+  - date: '2026-01-14'
+    kind: update
+    who: Jan Betley et al.
+    url: https://www.natureasia.com/en/info/press-releases/detail/9204
+    note: '''Training large language models on narrow tasks can lead to broad misalignment'', Nature 649, 584-589;
+      first posted as an arXiv preprint in February 2025.'
+  confidence: Wikipedia article and the Nature press release read 2026-11-26. The Nature paper is dated 14 January
+    2026 (the entry previously said 2025). No separate 2026 search was run for this entry beyond confirming that
+    date.
+- id: aimo-prize
+  title: AI Mathematical Olympiad (AIMO) Prize
+  domain: ai-ml
+  subdomain: mathematical reasoning
+  kind: challenge
+  status: prize_closed
+  posed_by: XTX Markets
+  year_posed: 2023
+  summary: 'XTX Markets set up a $10 million fund in November 2023: a $5 million grand prize for the first publicly
+    shared AI model to reach IMO-gold standard in an AIMO-approved competition, and up to $5 million in Kaggle progress
+    prizes. Numina won Progress Prize 1 (July 2024), NVIDIA''s NemoSkills won Progress Prize 2 with 34/50 (April
+    2025), and Exalted Joseph placed first in Progress Prize 3 (June 2026). On 16 September 2026 XTX announced that
+    it was closing the AIMO Prize and would not proceed with the grand prize, which was never awarded.'
+  why_it_matters: It pushed for open, reproducible models at olympiad level rather than closed lab demonstrations;
+    XTX closed it after open-weight models reportedly reached perfect IMO scores.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: XTX Markets
+    active: false
+    deadline: null
+    conditions: Grand prize $5M for a publicly shared model performing at IMO-gold standard in an AIMO-approved
+      competition; withdrawn on 16 September 2026 before its rules were finalised. XTX states about $1.6M was awarded
+      across the series and that unspent funds go to other AI-for-maths work.
+    url: https://aimoprize.com/
+  events:
+  - date: '2023-11-27'
+    kind: launched
+    who: XTX Markets
+    url: https://aimoprize.com/updates
+    note: $10M AIMO Prize announced.
+  - date: '2024-07-20'
+    kind: award
+    who: Team Numina
+    url: https://persportaal.anp.nl/artikel/CSN-220724069/-first-ai-mathematical-olympiad-progress-prize-won-by-team-numina
+    note: Progress Prize 1 results; winner received $131,072 (press release of 22 July 2024).
+  - date: '2025-04-15'
+    kind: award
+    who: NVIDIA NemoSkills
+    url: https://blogs.nvidia.com/?p=79847
+    note: Progress Prize 2 winner with 34/50 ($262,144).
+  - date: '2025-11-19'
+    kind: launched
+    who: XTX Markets
+    url: https://aimoprize.com/updates
+    note: Progress Prize 3 launched on Kaggle with a $2.2M pot.
+  - date: '2026-06-24'
+    kind: award
+    who: Exalted Joseph; varianceofx; SKobayak; TAMU-TACO; yemao ye
+    url: https://aimoprize.com/updates
+    note: AIMO3 winning teams announced (ranks 1, 2, 3, 5 and 7); scores not listed in the update. Proof Pilot launched
+      the same day.
+  - date: '2026-07-07'
+    kind: award
+    who: Yi-Chia Chen
+    url: https://aimoprize.com/updates
+    note: AIMO Proof Pilot winner announced; the pilot asked for full olympiad-style proofs from fully open-source
+      models.
+  - date: '2026-09-16'
+    kind: closed
+    who: XTX Markets
+    url: https://aimoprize.com/updates/2026-09-16-update-on-xtx-markets-ai-philanthropy
+    note: 'XTX announced it had decided to close the AIMO Prize, "including not progressing with the Grand Prize",
+      and to reallocate unspent funds. Reasons given: most AIMO3 teams built on the same base model and notebook,
+      and open-weight models were claiming perfect IMO scores.'
+  ai_involvement: none
+  links:
+  - label: AIMO Prize
+    url: https://aimoprize.com/
+  - label: AIMO updates
+    url: https://aimoprize.com/updates
+  - label: XTX update closing the prize (16 September 2026)
+    url: https://aimoprize.com/updates/2026-09-16-update-on-xtx-markets-ai-philanthropy
+  - label: Progress Prize 3 on Kaggle
+    url: https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-3
+  in_catalogs:
+  - kaggle
+  tags:
+  - math-olympiad
+  - open-models
+  - kaggle
+  confidence: aimoprize.com updates page and the 16 September 2026 update read in full 2026-11-26; NVIDIA and ANP
+    releases read. AIMO3 winning scores and prize amounts are not given on the updates page. The amount of unspent
+    funds is not stated.
+  last_verified: '2026-11-26'
+- id: arc-agi-2
+  title: ARC-AGI-2 benchmark
+  domain: ai-ml
+  subdomain: abstraction and reasoning
+  kind: benchmark
+  status: open
+  posed_by: François Chollet and ARC Prize Foundation
+  year_posed: 2025
+  summary: ARC-AGI-2 is a set of grid-transformation puzzles that people solve easily but that require on-the-fly
+    abstraction. Under Kaggle's compute limits the best 2025 competition score was 24%, and the best verified commercial
+    model then scored 37.6%. In November 2026 the ARC Prize results page lists frontier systems at 93.8-95.8% (GPT-6.2
+    at 95.8%, Gemini 4 Carbon at 94.2%, Gemini 4 Neon at 93.8%). Whether compute-limited open systems can match
+    those scores is the remaining open question.
+  why_it_matters: It tracks how quickly reasoning that once defeated language models has become routine for them,
+    and at what cost.
+  events:
+  - date: '2025-12-05'
+    kind: record
+    who: NVARC
+    url: https://arcprize.org/blog/arc-prize-2025-results-analysis
+    note: 24.03% on the private set within Kaggle limits (ARC Prize 2025 winner). The same post lists Opus 4.5 at
+      37.6% as the top verified commercial model at the time.
+  - date: '2026-11-17'
+    kind: record
+    who: OpenAI (GPT-6.2)
+    url: https://arcprize.org/results
+    note: 95.8% listed on the ARC Prize results page; no cost shown.
+  ai_involvement: none
+  links:
+  - label: ARC Prize results
+    url: https://arcprize.org/results
+  - label: ARC-AGI (Wikipedia)
+    url: https://en.wikipedia.org/wiki/ARC-AGI
+  - label: ARC Prize testing policy
+    url: https://arcprize.org/policy
+  in_catalogs: []
+  tags:
+  - arc-agi
+  - reasoning
+  - benchmark
+  confidence: Results page, 2025 results post and testing policy read 2026-11-26. The policy says the ARC Prize
+    Foundation runs verified tests on the semi-private set, but the results page does not mark which entries are
+    verified, gives no costs and does not name the test harness. No second source checked for the 95.8% figure.
+  last_verified: '2026-11-26'
+- id: arc-agi-3
+  title: ARC-AGI-3 interactive benchmark
+  domain: ai-ml
+  subdomain: agentic reasoning
+  kind: benchmark
+  status: open
+  posed_by: ARC Prize Foundation
+  year_posed: 2026
+  summary: 'ARC-AGI-3 consists of novel turn-based games that an agent must learn by playing, without instructions;
+    ARC Prize reports that humans can solve all of them. Frontier models scored under 1% at launch in March 2026.
+    The ARC Prize results page now lists GPT-6.2 at 100.00% (17 November 2026), Gemini 4 Carbon at 99.09% and Claude
+    Fable 5.2 at 97.72%, but such scores depend on the test harness: ARC Prize measured GPT-6 Astra at 62.7% with
+    its standard harness and 99.9% with a provider adapter that keeps reasoning state between requests. The $700K
+    grand prize requires 100% from an open agent running offline on Kaggle; no award had been announced by 26 November
+    2026.'
+  why_it_matters: It measures skill acquisition in unfamiliar environments rather than recall, the capability its
+    designers equate with general intelligence.
+  events:
+  - date: '2026-03-24'
+    kind: launched
+    who: ARC Prize Foundation
+    url: https://arxiv.org/abs/2603.24621
+    note: '''ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence'' posted to arXiv; the competition opened
+      on 25 March 2026.'
+  - date: '2026-09-03'
+    kind: record
+    who: OpenAI (GPT-6 Astra)
+    url: https://arcprize.org/blog/astra
+    note: ARC Prize reported GPT-6 Astra at 62.7% with the standard harness and 99.9% with the provider adapter
+      harness, on the semi-private set.
+  - date: '2026-10-30'
+    kind: update
+    who: Epoch AI
+    url: https://epoch.ai/benchmarks/arc-agi-3/review
+    note: 'Epoch AI benchmark review rated ARC-AGI-3 "Flawed": the headline score is not a true percentage, results
+      differ widely between harnesses, and some verified runs exceeded the stated $10,000 cost cap.'
+  - date: '2026-11-17'
+    kind: record
+    who: OpenAI (GPT-6.2)
+    url: https://arcprize.org/results
+    note: 100.00% listed on the results page (frontier model, not the Kaggle competition).
+  ai_involvement: none
+  links:
+  - label: ARC Prize results
+    url: https://arcprize.org/results
+  - label: ARC-AGI-3 competition
+    url: https://arcprize.org/competitions/2026/arc-agi-3
+  - label: ARC-AGI-3 paper
+    url: https://arxiv.org/abs/2603.24621
+  - label: ARC Prize post on GPT-6 Astra and harnesses
+    url: https://arcprize.org/blog/astra
+  - label: Epoch AI review of ARC-AGI-3
+    url: https://epoch.ai/benchmarks/arc-agi-3/review
+  in_catalogs: []
+  tags:
+  - arc-agi
+  - agents
+  - benchmark
+  confidence: Results page, competition page, arXiv abstract, ARC Prize post of 3 September 2026 and the Epoch review
+    read 2026-11-26. The results page does not say which harness the 100.00% used; search results quoting an ARC
+    Prize post give 100% with the provider adapter and 70.3% with the standard harness for GPT-6.2, which I did
+    not open directly. Kaggle competition results are due 4 December 2026.
+  last_verified: '2026-11-26'
+- id: arc-prize
+  title: ARC Prize
+  domain: ai-ml
+  subdomain: abstraction and reasoning
+  kind: challenge
+  status: open
+  posed_by: François Chollet and Mike Knoop (ARC Prize Foundation)
+  year_posed: 2024
+  summary: ARC Prize runs annual Kaggle competitions on the ARC-AGI benchmarks, offline and with limited compute,
+    and requires winners to open-source their solutions. ARC Prize 2025 (ARC-AGI-2) left the grand prize unclaimed;
+    NVARC took first with 24% on the private set. ARC Prize 2026 offered $2M across ARC-AGI-3, ARC-AGI-2 and paper
+    tracks; submissions closed on 2 November 2026 and results are due on 4 December 2026. The $700K ARC-AGI-3 grand
+    prize carries over to the next year if it is not won.
+  why_it_matters: The competition tests whether efficient, open systems can match the skill-acquisition ability
+    that frontier models show only with large compute budgets.
+  prize:
+    amount: 2000000
+    currency: USD
+    usd_approx: 2000000
+    sponsor: ARC Prize Foundation
+    active: true
+    deadline: '2026-11-02'
+    conditions: 'ARC-AGI-3 track $850K: $700K grand prize for the first eligible agent scoring 100% on the ARC-AGI-3
+      evaluation via Kaggle (carries over if unclaimed), $75K top-score awards, $75K milestone prizes. No internet
+      during evaluation; solutions must be open-sourced under a permissive licence. The 2026 edition is closed to
+      submissions.'
+    url: https://arcprize.org/competitions/2026
+  events:
+  - date: '2025-12-05'
+    kind: award
+    who: NVARC; the ARChitects; MindsAI
+    url: https://arcprize.org/blog/arc-prize-2025-results-analysis
+    note: ARC Prize 2025 top scores 24.03%, 16.53%, 12.64% on ARC-AGI-2; grand prize unclaimed.
+  - date: '2026-03-25'
+    kind: launched
+    who: ARC Prize Foundation
+    url: https://arcprize.org/competitions/2026
+    note: ARC Prize 2026 opened with ARC-AGI-3 as a new interactive track.
+  - date: '2026-07-06'
+    kind: award
+    who: Tufa Labs ("The Duck"); Reki; Md Boktiar Mahbub Murad
+    url: https://arcprize.org/blog/arc-prize-2026-milestone-1
+    note: 'ARC-AGI-3 Milestone Prize #1 winners announced (first, second, third); $37.5K awarded in total.'
+  - date: '2026-11-02'
+    kind: update
+    who: ARC Prize Foundation
+    url: https://arcprize.org/competitions/2026
+    note: Submissions closed (papers due 8 November); results to be announced 4 December 2026.
+  ai_involvement: none
+  links:
+  - label: ARC Prize 2026
+    url: https://arcprize.org/competitions/2026
+  - label: ARC-AGI-3 competition
+    url: https://arcprize.org/competitions/2026/arc-agi-3
+  - label: ARC Prize 2025 technical report
+    url: https://arxiv.org/html/2601.10904v1
+  in_catalogs:
+  - kaggle
+  tags:
+  - arc-agi
+  - reasoning
+  - kaggle
+  - open-source
+  confidence: 'ARC Prize 2026 overview, ARC-AGI-3 track page, Milestone #1 post and 2025 results post read 2026-11-26.
+    Milestone #2 (30 September 2026) winners were not found by fetch or search. The overview page gives no per-track
+    split; the $850K ARC-AGI-3 breakdown is from the track page. Status stays open because results are pending and
+    the grand prize carries over; re-check after 4 December 2026.'
+  last_verified: '2026-11-26'
+- id: eliciting-latent-knowledge-prize
+  title: Eliciting Latent Knowledge (ELK) prize
+  aliases:
+  - ELK
+  domain: ai-ml
+  subdomain: AI safety
+  kind: prize
+  status: prize_closed
+  posed_by: Alignment Research Center (Paul Christiano)
+  year_posed: 2021
+  summary: 'ARC asked for methods that get an AI system to report what it actually knows rather than what a human
+    would believe. The January-February 2022 contest paid $274,000: 32 prizes of $5,000-$20,000 and 24 honorable
+    mentions of $1,000. The underlying problem remains open.'
+  why_it_matters: A solution would let people detect when a model knows its outputs are misleading.
+  prize:
+    amount: 274000
+    currency: USD
+    usd_approx: 274000
+    sponsor: Alignment Research Center
+    active: false
+    deadline: 2022-02
+    conditions: Awards for proposed ELK algorithms and counterexamples; contest closed.
+    url: https://www.alignment.org/blog/elk-prize-results/
+  events:
+  - date: '2022-03-08'
+    kind: award
+    who: Alignment Research Center
+    url: https://www.alignment.org/blog/elk-prize-results/
+    note: Results announced; $274,000 paid out.
+  ai_involvement: none
+  links:
+  - label: ELK prize results
+    url: https://www.alignment.org/blog/elk-prize-results/
+  in_catalogs: []
+  tags:
+  - ai-safety
+  - honesty
+  - inducement-prize
+  last_verified: '2026-11-26'
+  confidence: ARC results post (8 March 2022, Paul Christiano and Mark Xu) read 2026-11-26; amounts and counts match.
+    No search run; the contest is closed.
+- id: frontiermath
+  title: FrontierMath benchmark
+  domain: ai-ml
+  subdomain: mathematical reasoning
+  kind: benchmark
+  status: partially_resolved
+  posed_by: Epoch AI
+  year_posed: 2024
+  summary: 'FrontierMath consists of unpublished research-level problems with checkable answers, now 295 base problems
+    (Tiers 1-3) and 43 Tier 4 problems after a June 2026 revision that addressed errors in 42% of problems. GPT-5
+    Pro held the Tier 4 record at 13% in October 2025. In September 2026 news sites reported that OpenAI''s GPT-6
+    Astra scored about 98% on Tier 4 and that Epoch AI regarded the tier as saturated; Epoch''s own benchmark pages
+    showed no scores when read. Epoch''s site also lists a FrontierMath: Open Problems set.'
+  why_it_matters: It was designed to resist saturation for years, and its rapid saturation is itself a measurement
+    of AI progress.
+  events:
+  - date: '2025-10-13'
+    kind: record
+    who: OpenAI (GPT-5 Pro)
+    url: https://epochai.substack.com/p/frontiermath-tier-4-battle-royale
+    note: Epoch reported GPT-5 Pro solving 6 of 48 Tier 4 problems (13%), then a record.
+  - date: '2026-06-12'
+    kind: update
+    who: Epoch AI
+    url: https://epoch.ai/benchmarks/frontiermath-tier-4/
+    note: 'Version 2 released: 123 problems corrected in Tiers 1-3 and 12 in Tier 4, 12 removed; described as addressing
+      errors in 42% of problems.'
+  - date: 2026-09
+    kind: record
+    who: OpenAI (GPT-6 Astra)
+    url: https://cryptobriefing.com/epoch-frontiermath-major-advance-gpt6-astra/
+    note: Secondary reports (11 and 18 September 2026) give an OpenAI-reported 97.6% on Tier 4 and say Epoch gave
+      one solution, to a problem by Jay Pantone, its first "Major Advance" label. Neither statement was found on
+      Epoch's pages.
+  ai_involvement: none
+  links:
+  - label: Epoch FrontierMath Tier 4 (v2)
+    url: https://epoch.ai/benchmarks/frontiermath-tier-4/
+  - label: Epoch FrontierMath hub
+    url: https://epoch.ai/benchmarks/frontiermath
+  - label: Epoch on Tier 4 results, October 2025
+    url: https://epochai.substack.com/p/frontiermath-tier-4-battle-royale
+  in_catalogs: []
+  tags:
+  - math
+  - benchmark
+  - saturation
+  confidence: 'Epoch hub and Tier 4 pages read 2026-11-26: version history confirmed, no model scores shown. The
+    97.6-98% Tier 4 figure and the "Major Advance" label rest on two secondary news sites that link to no Epoch
+    source; one search found no primary confirmation. Treat the September 2026 event as unconfirmed.'
+  last_verified: '2026-11-26'
+- id: humanitys-last-exam
+  title: Humanity's Last Exam (HLE)
+  domain: ai-ml
+  subdomain: expert knowledge and reasoning
+  kind: benchmark
+  status: open
+  posed_by: Center for AI Safety and Scale AI
+  year_posed: 2025
+  summary: 'HLE is 2,500 expert-written questions across many fields, released in January 2025 and finalised in
+    April 2025. A FutureHouse audit suggested about 30% of text-only chemistry and biology answers could be wrong,
+    leading to HLE-Rolling and, on 22 September 2026, a 1,000-question HLE-Diamond subset. Reported top scores differ
+    by leaderboard and settings: 54.8% (GPT 6 Astra) on Scale''s original-HLE board, 74.3% (Claude Fable 5.2) on
+    Artificial Analysis, and 80.2% (Claude Fable 5.2) on HLE-Diamond as of 19 November 2026.'
+  why_it_matters: It is a widely cited test of whether models can answer questions at the edge of human expertise.
+  events:
+  - date: 2025-01
+    kind: launched
+    who: CAIS; Scale AI
+    url: https://en.wikipedia.org/wiki/Humanity%27s_Last_Exam
+    note: Public release.
+  - date: 2025-07
+    kind: update
+    who: FutureHouse
+    url: https://en.wikipedia.org/wiki/Humanity%27s_Last_Exam
+    note: Audit suggested around 30% of answers to text-only chemistry and biology questions could be incorrect;
+      the HLE team partially replicated it (date per Wikipedia; its reference is dated September 2025).
+  - date: '2026-09-22'
+    kind: update
+    who: HLE team
+    url: https://en.wikipedia.org/wiki/Humanity%27s_Last_Exam
+    note: HLE-Diamond (1,000-question refined subset) launched.
+  - date: '2026-11-19'
+    kind: record
+    who: Anthropic (Claude Fable 5.2)
+    url: https://en.wikipedia.org/wiki/Humanity%27s_Last_Exam
+    note: 'HLE-Diamond top scores per Artificial Analysis, as cited on Wikipedia: Claude Fable 5.2 80.2%, GPT-6.2
+      Astra 72.2%, Gemini 4 Neon 71.3%.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Humanity%27s_Last_Exam
+  - label: Scale Labs leaderboard
+    url: https://labs.scale.com/leaderboard/humanitys_last_exam
+  - label: Artificial Analysis HLE
+    url: https://www.artificialanalysis.ai/evaluations/humanitys-last-exam
+  in_catalogs: []
+  tags:
+  - benchmark
+  - expert-qa
+  confidence: Wikipedia, the Scale Labs leaderboard and the Artificial Analysis page read 2026-11-26. Scale lists
+    GPT 6 Astra at 54.80 +/- 1.94 on the original 2,500 questions (HLE-Rolling version dated 17 September 2026);
+    Artificial Analysis lists Claude Fable 5.2 (Max) at 74.3% on the original set, undated. The HLE-Diamond figures
+    come from Wikipedia, not from the Artificial Analysis Diamond page itself.
+  last_verified: '2026-11-26'
+- id: hutter-prize
+  title: Hutter Prize for Compressing Human Knowledge
+  aliases:
+  - H-Prize
+  - 500'000€ Prize for Compressing Human Knowledge
+  domain: ai-ml
+  subdomain: compression as a proxy for intelligence
+  kind: prize
+  status: open
+  posed_by: Marcus Hutter
+  year_posed: 2006
+  summary: Entrants must losslessly compress enwik9, the first 10^9 bytes of a 2006 English Wikipedia dump, so that
+    compressor plus archive beat the previous record total, running in about 50 hours on one CPU core with under
+    10 GB RAM. The official record is 100,424,672 bytes by Vladimir Ivanov (fx2-cmix-T, 24 July 2026, award €37,300),
+    the third award of 2026; about €85,485 has been paid out in total. Several larger improvements were pending
+    verification in November 2026, led by Marcus Wölk's cmix-neif 2.0 at 93,388,956 bytes (submitted 30 October
+    2026).
+  why_it_matters: Hutter argues that better prediction of human knowledge requires better models of it, so file
+    size is a hard number for progress towards general intelligence that is difficult to game.
+  prize:
+    amount: 500000
+    currency: EUR
+    sponsor: Marcus Hutter (arbiter and fund manager); the 2026 awards list the Computer History Museum (CHM) as
+      sponsor
+    active: true
+    deadline: null
+    conditions: Award = €500,000 × (1 − S/L), where S is the new total size and L the previous record; minimum claim
+      €5,000 (1% improvement); must run in ≲50 h on a single core with <10 GB RAM and <100 GB disk on the committee's
+      machine; code must be published.
+    url: http://prize.hutter1.net/
+  events:
+  - date: '2006-08-06'
+    kind: launched
+    who: Marcus Hutter
+    url: https://en.wikipedia.org/wiki/Hutter_Prize
+    note: Launched as a €50,000 prize on the 100 MB enwik8 file.
+  - date: '2020-02-21'
+    kind: update
+    who: Marcus Hutter
+    url: https://en.wikipedia.org/wiki/Hutter_Prize
+    note: Expanded tenfold to enwik9 (1 GB) and a €500,000 fund; baseline phda9 at 116,673,681 bytes (2019).
+  - date: '2024-09-03'
+    kind: award
+    who: Kaido Orav, Byron Knoll
+    url: http://prize.hutter1.net/
+    note: fx2-cmix, 110,793,128 bytes, €7,950.
+  - date: '2026-06-26'
+    kind: award
+    who: Ibrahim Marcouch, Kaido Orav
+    url: http://prize.hutter1.net/
+    note: cmix-lex, 109,671,639 bytes, €5,050 (ninth winner).
+  - date: '2026-07-19'
+    kind: award
+    who: David Freelan
+    url: http://prize.hutter1.net/
+    note: cmix-obias, 108,521,870 bytes, €5,240 (tenth winner).
+  - date: '2026-07-24'
+    kind: record
+    who: Vladimir Ivanov
+    url: http://prize.hutter1.net/
+    note: fx2-cmix-T (transformer), 100,424,672 bytes, 7.46% improvement, €37,300 (eleventh winner); current official
+      record.
+  - date: '2026-10-30'
+    kind: claim
+    who: Marcus Wölk
+    url: https://mattmahoney.net/dc/text.html
+    note: cmix-neif 2.0 submitted at 93,388,956 bytes total (49.2 h, 9.75 GB); listed as pending; about 7% below
+      the record.
+  ai_involvement: none
+  links:
+  - label: Official prize page
+    url: http://prize.hutter1.net/
+  - label: Epoch AI Hutter Prize data
+    url: https://epoch.ai/data/hutter-prize
+  - label: Large Text Compression Benchmark (pending entries)
+    url: https://mattmahoney.net/dc/text.html
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hutter_Prize
+  in_catalogs:
+  - epoch-hutter
+  tags:
+  - compression
+  - enwik9
+  - inducement-prize
+  - transformers
+  confidence: 'Winners table read from prize.hutter1.net on 2026-11-26 over plain HTTP (its TLS certificate has
+    expired): the three 2026 awards and the 2024 award match. The €85,485 total is a sum of the awards listed on
+    Wikipedia. Pending-entry sizes come from Matt Mahoney''s LTCB page (updated 25 November 2026), where he notes
+    he has not verified results submitted by others. Other pending Hutter entries listed there: cmix-neif-beehive
+    (Vladimir Malinovskii, 94,705,591), lexth11c (Neel Patel, 99,313,750) and zmix 1.0 (James Byrne, 99,312,424).'
+  last_verified: '2026-11-26'
+- id: imo-grand-challenge
+  title: IMO Grand Challenge (AI gold at the International Mathematical Olympiad)
+  domain: ai-ml
+  subdomain: mathematical reasoning / formal proof
+  kind: challenge
+  status: claimed
+  year_posed: 2019
+  summary: 'The challenge asks for an AI that earns a gold medal at the IMO in a formal-to-formal setting: Lean
+    statements in, machine-checkable Lean proofs out, within contest time and with open-source code. In 2025 OpenAI
+    and Google DeepMind reported gold-level natural-language performance. For IMO 2026, Huawei and Xiaohongshu each
+    said its model scored 42/42, and Axiom Math published Lean 4 proofs of all six problems from AxiomProver. No
+    statement from the challenge''s organisers or from the IMO that the challenge has been met was found.'
+  why_it_matters: It was long treated as a milestone for machine reasoning, and a formal Lean proof can be checked
+    by machine without relying on human graders.
+  events:
+  - date: 2025-07
+    kind: claim
+    who: OpenAI; Google DeepMind
+    ai_involved: true
+    url: https://en.wikipedia.org/wiki/International_Mathematical_Olympiad
+    note: Both claimed gold-medal-level performance at IMO 2025 in natural language; Terence Tao and Kevin Buzzard
+      cautioned about the conditions.
+  - date: '2026-07-16'
+    kind: claim
+    who: Axiom Math (AxiomProver)
+    ai_involved: true
+    url: https://github.com/AxiomMath/IMO2026
+    note: Repository of Lean 4 statements and proofs for all six IMO 2026 problems, which Axiom Math scores as 42/42;
+      statements and proofs were generated by AxiomProver. The README lists solve times of up to 869 minutes for
+      one problem, against the challenge's 4.5 hours per set of three, and reports no IMO grading.
+  - date: '2026-07-22'
+    kind: claim
+    who: Huawei (Celia); Xiaohongshu (dots-note-3.0)
+    ai_involved: true
+    url: https://e.vnexpress.net/news/news/education/chinese-ai-models-ace-world-s-most-prestigious-math-exam-5100867.html
+    note: Each company said its model scored 100% on the IMO 2026 problems in natural language. Xiaohongshu said
+      its solutions were submitted to IMO organisers for grading with no human intervention; AFP quoted no IMO official.
+  ai_involvement: primary
+  links:
+  - label: IMO Grand Challenge (rules and committee)
+    url: https://imo-grand-challenge.github.io/
+  - label: AxiomMath IMO 2026 repository
+    url: https://github.com/AxiomMath/IMO2026
+  - label: AFP report on IMO 2026 AI results (VnExpress)
+    url: https://e.vnexpress.net/news/news/education/chinese-ai-models-ace-world-s-most-prestigious-math-exam-5100867.html
+  - label: Lean Zulip IMO-grand-challenge stream
+    url: https://leanprover-community.github.io/archive/stream/208328-IMO-grand-challenge/topic/AI.20Math.20Olympiad.20Prize.html
+  in_catalogs: []
+  tags:
+  - math-olympiad
+  - lean
+  - formal-verification
+  confidence: 'Read on 2026-11-26: the challenge page (rules are marked preliminary; it does not say the challenge
+    is met), the AxiomMath README, an AFP report and a China Daily report. Three web searches found no IMO-issued
+    statement on the 2026 AI results, so the official-grading claims rest on the companies'' statements. Whether
+    any 2026 system satisfies the formal-to-formal rules is not established by these sources.'
+  last_verified: '2026-11-26'
+- id: konwinski-prize
+  title: Konwinski Prize (K Prize)
+  aliases:
+  - K Prize
+  domain: ai-ml
+  subdomain: AI software engineering
+  kind: challenge
+  status: open
+  posed_by: Andy Konwinski (Laude Institute)
+  year_posed: 2024
+  summary: 'The K Prize is a contamination-free version of SWE-bench: offline, compute-limited models must fix GitHub
+    issues collected after submissions close. The Laude Institute announced the round 1 winner in July 2025: Eduardo
+    Rocha de Andrade with 7.5%, for $50,000. Konwinski pledged $1 million to the first open-source model scoring
+    above 90%; no later round results were found.'
+  why_it_matters: It tests whether high scores on public coding benchmarks reflect real skill or training-data contamination.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Andy Konwinski
+    active: true
+    deadline: null
+    conditions: First open-source model to score above 90% on the K Prize test.
+    url: https://andykonwinski.com/2025/03/12/kprize-next-steps.html
+  events:
+  - date: '2025-03-12'
+    kind: update
+    who: Andy Konwinski
+    url: https://andykonwinski.com/2025/03/12/kprize-next-steps.html
+    note: Round 1 submissions closed with 616 teams; test set collection began.
+  - date: '2025-07-23'
+    kind: award
+    who: Eduardo Rocha de Andrade
+    url: https://techcrunch.com/2025/07/23/a-new-ai-coding-challenge-just-published-its-first-results-and-they-arent-pretty
+    note: Round 1 winner at 7.5%, $50,000, announced by the Laude Institute.
+  ai_involvement: none
+  links:
+  - label: TechCrunch on round 1
+    url: https://techcrunch.com/2025/07/23/a-new-ai-coding-challenge-just-published-its-first-results-and-they-arent-pretty
+  - label: Konwinski blog
+    url: https://andykonwinski.com/2025/03/12/kprize-next-steps.html
+  in_catalogs: []
+  tags:
+  - swe-bench
+  - coding-agents
+  - contamination
+  - open-source
+  confidence: Konwinski blog post and TechCrunch report read 2026-11-26. kprize.ai returned no readable content
+    and one search for 2026 round results found nothing, so whether the prize is still running is not confirmed.
+    The "9 of 120 issues" detail came from a secondary report and was removed.
+  last_verified: '2026-11-26'
+- id: large-text-compression-benchmark
+  title: Large Text Compression Benchmark (enwik9)
+  aliases:
+  - LTCB
+  domain: ai-ml
+  subdomain: compression / language modelling
+  kind: benchmark
+  status: open
+  posed_by: Matt Mahoney
+  year_posed: 2006
+  summary: Matt Mahoney ranks lossless compressors by the compressed size of enwik9 plus the decompressor, with
+    no limits on time, memory or hardware and no prize money. As of the 25 November 2026 update the top entry is
+    Ryan Landay's ex-girlfriend 2.0, a self-extracting archive of 88,983,124 bytes (93,040,255 including the compressor),
+    submitted on 18 November 2026; it follows the Hutter Prize format but exceeds that prize's time and memory limits.
+    Transformer-plus-context-mixing compressors derived from cmix fill the top ranks.
+  why_it_matters: It is the open-ended companion to the Hutter Prize and shows how much compute-unconstrained modelling
+    can gain.
+  events:
+  - date: '2026-10-14'
+    kind: record
+    who: Ryan Landay
+    url: https://mattmahoney.net/dc/text.html
+    note: 'ex-girlfriend 1.0: archive 91,778,237 bytes, 95,773,359 with compressor.'
+  - date: '2026-10-30'
+    kind: record
+    who: Marcus Wölk
+    url: https://mattmahoney.net/dc/text.html
+    note: 'cmix-neif 2.0: archive 89,346,392 bytes; a pending Hutter Prize submission.'
+  - date: '2026-11-18'
+    kind: record
+    who: Ryan Landay
+    url: https://mattmahoney.net/dc/text.html
+    note: 'ex-girlfriend 2.0: archive 88,983,124 bytes, top of the table; not a Hutter Prize candidate.'
+  ai_involvement: none
+  links:
+  - label: Benchmark page
+    url: https://mattmahoney.net/dc/text.html
+  in_catalogs: []
+  tags:
+  - compression
+  - enwik9
+  - leaderboard
+  confidence: Benchmark page downloaded and read 2026-11-26 (last update 25 November 2026). Results are self-reported
+    by testers; the page states Mahoney has not verified results submitted by others.
+  last_verified: '2026-11-26'
+- id: loebner-prize
+  title: Loebner Prize (Turing test competition)
+  domain: ai-ml
+  subdomain: conversational AI
+  kind: challenge
+  status: prize_closed
+  posed_by: Hugh Loebner
+  year_posed: 1990
+  summary: An annual Turing-test contest offered small yearly prizes plus never-awarded one-time prizes of $25,000
+    and $100,000 for a program indistinguishable from a human. The final contest, at Swansea in September 2019,
+    replaced judges and human confederates with public chat sessions; Steve Worswick's Mitsuku won, and the prize
+    has been reported defunct since 2020.
+  why_it_matters: It was the best-known attempt to run Turing's imitation game as a contest, and its limits shaped
+    later criticism of the test.
+  prize:
+    amount: 100000
+    amount_paid: 0
+    currency: USD
+    usd_approx: 100000
+    sponsor: Hugh Loebner
+    active: false
+    deadline: null
+    conditions: One-time prize for a program judges cannot distinguish from a human in a multimodal Turing test;
+      never awarded.
+    url: https://en.wikipedia.org/wiki/Loebner_Prize
+  events:
+  - date: '2019-09-15'
+    kind: closed
+    who: Mitsuku (Steve Worswick)
+    url: https://en.wikipedia.org/wiki/Loebner_Prize
+    note: Final competition, held at Swansea University on 12-15 September 2019; prize reported defunct as of 2020.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Loebner_Prize
+  in_catalogs: []
+  tags:
+  - turing-test
+  - chatbots
+  last_verified: '2026-11-26'
+  confidence: Wikipedia article read 2026-11-26; it cites a 2020 BBC report for the defunct status. The claim that
+    this was Mitsuku's fifth win was not on the fetched text and was removed. No search run.
+- id: mechanistic-interpretability-open-problems
+  title: Open problems in mechanistic interpretability
+  domain: ai-ml
+  subdomain: interpretability
+  kind: problem
+  status: open
+  summary: Can we reverse-engineer the algorithms a trained neural network implements, in human-understandable terms
+    and at the scale of frontier models? A January 2025 survey by Sharkey, Chughtai, Batson and 26 co-authors set
+    out the field's open conceptual, methodological and practical problems, including how to define features, handle
+    superposition and validate explanations. Attribution-graph work such as Anthropic's "On the Biology of a Large
+    Language Model" (March 2025) traces some behaviours, but no method yet explains a whole model.
+  why_it_matters: Reliable interpretability would let developers check what a model is doing rather than only how
+    it behaves on tests.
+  events:
+  - date: '2025-01-27'
+    kind: update
+    who: Lee Sharkey, Bilal Chughtai, Joshua Batson et al.
+    url: https://arxiv.org/abs/2501.16496
+    note: '''Open Problems in Mechanistic Interpretability'' survey.'
+  ai_involvement: none
+  links:
+  - label: Open Problems in Mechanistic Interpretability (arXiv)
+    url: https://arxiv.org/abs/2501.16496
+  - label: Mechanistic interpretability (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mechanistic_interpretability
+  in_catalogs: []
+  tags:
+  - interpretability
+  - ai-safety
+  - superposition
+  last_verified: '2026-11-26'
+  confidence: 'arXiv abstract page read 2026-11-26: 29 authors, submitted 27 January 2025, no journal reference
+    listed. No 2025-26 search was run for later surveys or results; the Anthropic March 2025 work is cited from
+    memory.'
+- id: netflix-prize
+  title: Netflix Prize
+  domain: ai-ml
+  subdomain: recommender systems
+  kind: challenge
+  status: prize_closed
+  posed_by: Netflix
+  year_posed: 2006
+  summary: Netflix offered $1,000,000 to the first team to beat its Cinematch rating predictor by 10% in RMSE. BellKor's
+    Pragmatic Chaos won in September 2009 with a large ensemble, and a planned sequel was cancelled.
+  why_it_matters: It popularised matrix-factorisation and ensemble methods and became a model for later data-science
+    competitions.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Netflix
+    active: false
+    deadline: null
+    conditions: 10% RMSE improvement over Cinematch on the held-out test set; awarded 2009.
+    url: https://en.wikipedia.org/wiki/Netflix_Prize
+  events:
+  - date: '2006-10-02'
+    kind: launched
+    who: Netflix
+    url: https://en.wikipedia.org/wiki/Netflix_Prize
+    note: Competition opened with a $1,000,000 grand prize.
+  - date: '2009-09-21'
+    kind: award
+    who: BellKor's Pragmatic Chaos
+    url: https://en.wikipedia.org/wiki/Netflix_Prize
+    note: Grand prize awarded for a 10.06% improvement.
+  - date: '2010-03-12'
+    kind: closed
+    who: Netflix
+    url: https://en.wikipedia.org/wiki/Netflix_Prize
+    note: Netflix announced it would not run the planned second prize, after a lawsuit and FTC privacy concerns.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Netflix_Prize
+  in_catalogs: []
+  tags:
+  - recommender-systems
+  - competition
+  - inducement-prize
+  last_verified: '2026-11-26'
+  confidence: Wikipedia article read 2026-11-26; dates and amounts match. No search run; the prize is closed.
+- id: scalable-oversight
+  title: Scalable oversight of superhuman AI
+  domain: ai-ml
+  subdomain: AI safety
+  kind: problem
+  status: open
+  summary: How can people supervise AI systems on tasks too complex for them to evaluate directly? Proposed approaches
+    include iterated amplification, debate and AI-assisted evaluation, but none has been shown to work when the
+    system being supervised is much more capable than the supervisor.
+  why_it_matters: Most alignment plans assume humans can check AI work, an assumption that weakens as capabilities
+    grow.
+  ai_involvement: none
+  links:
+  - label: AI alignment, scalable oversight section (Wikipedia)
+    url: https://en.wikipedia.org/wiki/AI_alignment
+  in_catalogs: []
+  tags:
+  - ai-safety
+  - oversight
+  last_verified: '2026-11-26'
+  confidence: Wikipedia AI alignment article read 2026-11-26; it describes debate and iterated amplification as
+    proposals. No 2025-26 search was run for empirical results on debate or other oversight methods.
+- id: winograd-schema-challenge
+  title: Winograd Schema Challenge
+  domain: ai-ml
+  subdomain: commonsense reasoning
+  kind: challenge
+  status: prize_closed
+  posed_by: Hector Levesque
+  year_posed: 2011
+  summary: The challenge used pronoun-resolution sentence pairs that need commonsense knowledge. Nuance offered
+    $25,000 for human-level performance (over 90%); the best 2016 score was 58%, the 2018 contest was cancelled,
+    and the prize is no longer offered. Transformer language models passed 90% in 2019, after which the challenge
+    was considered defeated.
+  why_it_matters: It was an early, cheap test of commonsense reasoning that language models outgrew within a few
+    years.
+  prize:
+    amount: 25000
+    amount_paid: 0
+    currency: USD
+    usd_approx: 25000
+    sponsor: Nuance Communications
+    active: false
+    deadline: null
+    conditions: Top scorer above 90%; never awarded.
+    url: https://en.wikipedia.org/wiki/Winograd_schema_challenge
+  events:
+  - date: 2014-07
+    kind: launched
+    who: Nuance Communications
+    url: https://en.wikipedia.org/wiki/Winograd_schema_challenge
+    note: Nuance announced sponsorship of an annual competition with a $25,000 prize.
+  - date: '2016-07-11'
+    kind: update
+    who: Quan Liu et al.
+    url: https://en.wikipedia.org/wiki/Winograd_schema_challenge
+    note: Best score 58% at IJCAI-16; no prize awarded.
+  - date: '2019'
+    kind: closed
+    url: https://en.wikipedia.org/wiki/Winograd_schema_challenge
+    note: Transformer models exceeded 90% (fine-tuned BERT at 90.1%); challenge considered defeated and prize no
+      longer offered.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Winograd_schema_challenge
+  in_catalogs: []
+  tags:
+  - commonsense
+  - nlp
+  - benchmark-saturation
+  last_verified: '2026-11-26'
+  confidence: Wikipedia article read 2026-11-26. It dates Levesque's proposal to 2012; the entry keeps 2011, the
+    year of his first symposium paper, which I did not re-check. No search run; the prize is closed.

@@ -1,0 +1,414 @@
+- id: demarcation-problem
+  title: The demarcation problem
+  domain: philosophy
+  subdomain: philosophy of science
+  kind: problem
+  status: open
+  posed_by: Karl Popper (modern formulation)
+  year_posed: 1934
+  summary: What distinguishes science from non-science and pseudoscience? Popper proposed falsifiability; later
+    critics, including Larry Laudan in 1983, argued no single criterion works. Many philosophers now favour multi-criteria
+    or family-resemblance accounts.
+  why_it_matters: Courts, funders and regulators need some way to tell science from pseudoscience.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/pseudo-science/
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - philosophy-of-science
+  - falsifiability
+  - pseudoscience
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision July 2025).
+    Long-standing open question; Popper's 1934 date and Laudan's 1983 paper are standard references. No search run.
+  last_verified: '2026-11-26'
+- id: free-will
+  title: Free will and determinism
+  domain: philosophy
+  subdomain: metaphysics / ethics
+  kind: problem
+  status: open
+  summary: Can people act freely, in the sense needed for moral responsibility, if their actions are fixed by prior
+    causes or by chance? Compatibilists say freedom is consistent with determinism; libertarians and free-will sceptics
+    deny it. In the 2020 PhilPapers survey about 59% of philosophers favoured compatibilism, 19% libertarianism
+    and 11% no free will.
+  why_it_matters: The answer bears on blame, punishment and how responsibility is assigned in law.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/freewill/
+  - label: PhilPapers 2020 survey results
+    url: https://survey2020.philpeople.org/survey/results/all
+  tags:
+  - free-will
+  - determinism
+  - responsibility
+  confidence: 'Stanford Encyclopedia of Philosophy entry loaded 2026-11-26; PhilPapers 2020 survey page read 2026-11-26:
+    compatibilism 59.2%, libertarianism 18.8%, no free will 11.2% (accept or lean towards, N = 1,758). No search
+    run.'
+  last_verified: '2026-11-26'
+- id: gettier-problem
+  title: The Gettier problem (analysis of knowledge)
+  domain: philosophy
+  subdomain: epistemology
+  kind: problem
+  status: open
+  posed_by: Edmund Gettier
+  year_posed: 1963
+  summary: Gettier gave cases of justified true belief that intuitively are not knowledge, which undermined the
+    traditional analysis. Many added conditions have been proposed, each followed by new counterexamples. Some philosophers,
+    such as Timothy Williamson, argue knowledge cannot be analysed into simpler parts.
+  why_it_matters: It is the central test case for whether core concepts can be given necessary and sufficient conditions.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy, Analysis of Knowledge
+    url: https://plato.stanford.edu/entries/knowledge-analysis/
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - knowledge
+  - epistemology
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision January 2026).
+    Long-standing open question; no search run.
+  last_verified: '2026-11-26'
+- id: hard-problem-of-consciousness
+  title: The hard problem of consciousness
+  domain: philosophy
+  subdomain: philosophy of mind
+  kind: problem
+  status: open
+  posed_by: David Chalmers
+  year_posed: 1995
+  summary: Why does any physical processing give rise to subjective experience at all, rather than proceeding without
+    it? Chalmers separated this from the "easy problems" of explaining functions such as attention and report. Empirical
+    work tests rival theories of the neural correlates of consciousness, but no theory explains why experience exists.
+  why_it_matters: The answer decides how we could ever tell whether animals, patients or machines are conscious.
+  events:
+  - date: 2023-06
+    kind: update
+    who: Christof Koch, David Chalmers
+    url: https://nautil.us/inside-the-big-bet-on-consciousness-1207750/
+    note: Koch conceded his 1998 bet with Chalmers that the neural correlates of consciousness would be found within
+      25 years. The linked 2025 article recounts the concession.
+  - date: '2025-04-30'
+    kind: update
+    who: Cogitate Consortium
+    url: https://pubmed.ncbi.nlm.nih.gov/40307561/
+    note: Preregistered adversarial test in Nature (n=256) substantially challenged key predictions of both integrated
+      information theory and global neuronal workspace theory.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy, Consciousness
+    url: https://plato.stanford.edu/entries/consciousness/
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hard_problem_of_consciousness
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - consciousness
+  - mind
+  - qualia
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26; Wikipedia read as raw wikitext; Nautilus
+    article (2025-04-30) read 2026-11-26. One search found no later adversarial-collaboration results than the 2025
+    Cogitate paper in Nature. The PubMed page did not load for direct reading; the paper's title and findings are
+    from the search result and Nautilus. The June 2023 date of the Koch concession is from memory; Nautilus says
+    only 'a couple years ago'. Machine-learning decoding was an analysis method in Cogitate, not a contributor to
+    a claim about the hard problem.
+  last_verified: '2026-11-26'
+- id: interpretation-of-probability
+  title: The interpretation of probability
+  domain: philosophy
+  subdomain: philosophy of science
+  kind: problem
+  status: open
+  summary: 'What are probabilities: long-run frequencies, physical propensities, degrees of rational belief, or
+    something else? Each interpretation fits some uses and struggles with others, such as single-case probabilities
+    or probabilities in deterministic physics. The mathematics is settled by Kolmogorov''s axioms; the meaning is
+    not.'
+  why_it_matters: Statistics, quantum mechanics and risk assessment each rely on a view of what probability statements
+    mean.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/probability-interpret/
+  tags:
+  - probability
+  - bayesianism
+  - frequentism
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision November 2023).
+    Long-standing open question; no search run.
+  last_verified: '2026-11-26'
+- id: molyneux-problem
+  title: Molyneux's problem
+  domain: philosophy
+  subdomain: philosophy of perception
+  kind: problem
+  status: partially_resolved
+  posed_by: William Molyneux
+  year_posed: 1688
+  summary: 'Molyneux asked John Locke whether a person born blind who learned to tell a cube from a sphere by touch
+    could tell them apart by sight alone on gaining vision. In 2011 Held and colleagues tested children just after
+    cataract surgery: they could not match felt and seen shapes at first but learned within days. Philosophers still
+    dispute whether such experiments settle the original question.'
+  why_it_matters: It asks whether the senses share innate spatial concepts or must learn to link them.
+  events:
+  - date: 2011-04
+    kind: partial
+    who: Richard Held et al.
+    url: https://www.discovermagazine.com/health/when-the-blind-can-suddenly-see-do-they-know-what-theyre-looking-at
+    note: 'Nature Neuroscience study of five newly sighted patients aged 8 to 17: they could not match felt and
+      seen shapes within two days of surgery but could about a week later.'
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/molyneux-problem/
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - perception
+  - empiricism
+  - cross-modal
+  confidence: 'Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision January 2026),
+    which discusses Held et al. (2011); Discover report (2011-04-11) read 2026-11-26. ''Partially resolved'' is
+    a judgement: the experiment answers an empirical version of the question and philosophers dispute what follows.
+    No search run.'
+  last_verified: '2026-11-26'
+- id: moral-realism
+  title: Moral realism
+  domain: philosophy
+  subdomain: metaethics
+  kind: problem
+  status: open
+  summary: Are there objective moral facts that hold independently of what anyone believes or feels? Realists say
+    yes; expressivists, error theorists and constructivists offer alternatives. About 62% of philosophers favoured
+    realism in the 2020 PhilPapers survey, but the arguments on each side are unresolved.
+  why_it_matters: The answer affects whether moral disagreement can be settled and what aligning AI with values
+    could mean.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/moral-realism/
+  - label: PhilPapers 2020 survey results
+    url: https://survey2020.philpeople.org/survey/results/all
+  tags:
+  - metaethics
+  - ethics
+  confidence: 'Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision July 2026);
+    PhilPapers 2020 survey page read 2026-11-26: moral realism 62.1%, anti-realism 26.1% (N = 1,719). No search
+    run.'
+  last_verified: '2026-11-26'
+- id: newcombs-problem
+  title: Newcomb's problem
+  domain: philosophy
+  subdomain: decision theory
+  kind: problem
+  status: open
+  posed_by: William Newcomb; published by Robert Nozick
+  year_posed: 1969
+  summary: 'A reliable predictor has put $1M in an opaque box only if it predicted you would take that box alone;
+    a transparent box holds $1,000. Evidential reasoning says take one box, causal dominance reasoning says take
+    both. Philosophers remain split: in the 2020 PhilPapers survey about 31% favoured one-boxing and 39% two-boxing,
+    and the problem drives work on causal, evidential and functional decision theory.'
+  why_it_matters: It tests which decision theory rational agents, including AI systems, should follow.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Newcomb%27s_problem
+  - label: PhilPapers 2020 survey results
+    url: https://survey2020.philpeople.org/survey/results/all
+  tags:
+  - decision-theory
+  - rationality
+  - paradox
+  confidence: 'Wikipedia article read as raw wikitext 2026-11-26 (the old URL was a redirect; replaced): devised
+    by William Newcomb, first analysed in print by Nozick in 1969. PhilPapers 2020 survey page read 2026-11-26:
+    one box 31.2%, two boxes 39.0% (N = 1,071). No search run.'
+  last_verified: '2026-11-26'
+- id: personal-identity
+  title: Personal identity over time
+  domain: philosophy
+  subdomain: metaphysics
+  kind: problem
+  status: open
+  posed_by: John Locke (modern formulation)
+  summary: What makes a person at one time the same person as someone at another time? Candidate answers include
+    psychological continuity, bodily or biological continuity, and the view, associated with Derek Parfit, that
+    identity is not what matters. Thought experiments about fission, teleportation and brain transplants still divide
+    philosophers.
+  why_it_matters: The answer affects views on survival, responsibility, advance directives and mind uploading.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/identity-personal/
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - identity
+  - metaphysics
+  - parfit
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision June 2023).
+    Long-standing open question; no search run.
+  last_verified: '2026-11-26'
+- id: problem-of-induction
+  title: The problem of induction
+  domain: philosophy
+  subdomain: epistemology
+  kind: problem
+  status: open
+  posed_by: David Hume
+  year_posed: 1739
+  summary: What justifies inferring that unobserved cases will resemble observed ones? Hume argued that any such
+    justification is either circular or assumes what it sets out to prove. Proposed answers include Popper's falsificationism,
+    Bayesian accounts and pragmatic vindications, and none is widely accepted as a full solution.
+  why_it_matters: All empirical science and machine learning rely on inductive inference.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/induction-problem/
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - epistemology
+  - hume
+  - inference
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26, which dates the original statement to
+    Hume's Treatise of 1739. Long-standing open question; no search run.
+  last_verified: '2026-11-26'
+- id: randi-paranormal-challenge
+  title: James Randi One Million Dollar Paranormal Challenge
+  aliases:
+  - Randi prize
+  domain: philosophy
+  subdomain: scientific scepticism / paranormal claims
+  kind: prize
+  status: prize_closed
+  posed_by: James Randi Educational Foundation
+  year_posed: 1964
+  summary: James Randi offered money, from $1,000 in 1964 to $1M from 1996 through his foundation, to anyone who
+    could demonstrate a paranormal ability under agreed test conditions. About a thousand people applied and none
+    passed. The foundation ended the challenge in 2015, the year Randi retired.
+  why_it_matters: It is the best-known prize designed to test extraordinary claims under controlled conditions.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: James Randi Educational Foundation
+    active: false
+    conditions: Demonstrate a paranormal ability under mutually agreed, controlled test conditions.
+    url: https://web.randi.org/the-million-dollar-challenge.html
+  events:
+  - date: '1964'
+    kind: launched
+    who: James Randi
+    url: https://en.wikipedia.org/wiki/One_Million_Dollar_Paranormal_Challenge
+    note: Randi first offered $1,000, soon raised to $10,000; the sum reached $1M in 1996 with a donation from Rick
+      Adams.
+  - date: 2015-09
+    kind: closed
+    who: James Randi Educational Foundation
+    url: https://web.randi.org/the-million-dollar-challenge.html
+    note: Foundation announced it would become a grant-making body and stop accepting applications; no one had won.
+      Randi had retired in January 2015.
+  ai_involvement: none
+  links:
+  - label: James Randi Educational Foundation notice
+    url: https://web.randi.org/the-million-dollar-challenge.html
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/One_Million_Dollar_Paranormal_Challenge
+  - label: List of prizes for evidence of the paranormal
+    url: https://en.wikipedia.org/wiki/List_of_prizes_for_evidence_of_the_paranormal
+  tags:
+  - paranormal
+  - scepticism
+  - prize
+  confidence: The foundation's own page read 2026-11-26; it says the Million Dollar Challenge has been terminated.
+    Dates, the 1996 $1M donation and the applicant count are from Wikipedia (read as raw wikitext), which gives
+    both 'about' and 'over' a thousand applicants. No search run.
+  last_verified: '2026-11-26'
+- id: sleeping-beauty-problem
+  title: The Sleeping Beauty problem
+  domain: philosophy
+  subdomain: formal epistemology
+  kind: problem
+  status: open
+  posed_by: Adam Elga (published formulation)
+  year_posed: 2000
+  summary: Beauty is put to sleep, woken once if a fair coin lands heads and twice (with memory erased) if tails.
+    On waking, what should her credence be that the coin landed heads? "Thirders" say 1/3 and "halfers", following
+    David Lewis, say 1/2; papers on both sides kept appearing in 2025-2026.
+  why_it_matters: It is the standard test for how to update beliefs about one's own location in time or among observers.
+  events:
+  - date: '2025-09-26'
+    kind: preprint
+    who: Ben Abramowitz
+    url: https://arxiv.org/abs/2510.15911
+    note: '"Sleeping Kelly": argued from Kelly-style betting that a Thirder is immune to diachronic Dutch books
+      and a Halfer is not.'
+  - date: '2026-03-03'
+    kind: preprint
+    who: Jiaxuan Zhang
+    url: https://arxiv.org/abs/2603.03553
+    note: Defended the Halfer answer for both the classical problem and a quantum version set in the many-worlds
+      interpretation.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Sleeping_Beauty_problem
+  tags:
+  - probability
+  - self-locating-belief
+  - anthropics
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; both arXiv abstracts read 2026-11-26. The two preprints
+    are examples of continuing disagreement, not turning points, and neither is peer reviewed as far as the arXiv
+    pages show. No search run.
+  last_verified: '2026-11-26'
+- id: sorites-paradox
+  title: The sorites paradox (vagueness)
+  domain: philosophy
+  subdomain: philosophy of language / logic
+  kind: problem
+  status: open
+  posed_by: Eubulides of Miletus
+  summary: Removing one grain never turns a heap into a non-heap, yet removing grains one by one ends with no heap.
+    Epistemicism, supervaluationism, degree theories and contextualism each resolve it at a cost, and none has majority
+    acceptance.
+  why_it_matters: Vague predicates are everywhere in law, medicine and ordinary language.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/entries/sorites-paradox/
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - vagueness
+  - logic
+  - paradox
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision August 2025).
+    Long-standing open question; no search run.
+  last_verified: '2026-11-26'
+- id: why-something-rather-than-nothing
+  title: Why is there something rather than nothing?
+  domain: philosophy
+  subdomain: metaphysics
+  kind: problem
+  status: open
+  posed_by: Gottfried Wilhelm Leibniz (classic formulation)
+  year_posed: 1714
+  summary: Why does anything exist at all? Answers appeal to a necessary being, to the claim that nothingness is
+    impossible or unstable, to brute fact, or reject the question as ill-formed. Physical accounts of the universe
+    arising from a quantum vacuum are often judged to presuppose something rather than nothing.
+  why_it_matters: It is the most general question about existence and tests the limits of explanation.
+  ai_involvement: none
+  links:
+  - label: Stanford Encyclopedia of Philosophy, Nothingness
+    url: https://plato.stanford.edu/entries/nothingness/
+  in_catalogs:
+  - wikipedia-unsolved-philosophy
+  tags:
+  - metaphysics
+  - existence
+  - cosmology
+  confidence: Stanford Encyclopedia of Philosophy entry loaded 2026-11-26 (last substantive revision February 2022).
+    Long-standing open question; no search run.
+  last_verified: '2026-11-26'

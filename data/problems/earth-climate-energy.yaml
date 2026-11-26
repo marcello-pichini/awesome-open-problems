@@ -1,0 +1,996 @@
+- id: abyssal-dark-oxygen
+  title: Dark oxygen production on the abyssal sea floor
+  domain: earth-climate-energy
+  subdomain: oceanography / geochemistry
+  kind: problem
+  status: claimed
+  posed_by: Andrew Sweetman et al.
+  year_posed: 2024
+  summary: In July 2024 Andrew Sweetman and colleagues reported oxygen rising in sealed chambers on a Pacific polymetallic-nodule
+    field at about 4,000 m depth, and proposed seawater electrolysis on nodule surfaces as a cause. In December
+    2025 Patrick Downes of The Metals Company, which part-funded the original work, and co-authors argued in Frontiers
+    in Marine Science that the oxygen rise was an experimental artefact. Sweetman announced a follow-up expedition
+    for May 2026; no results from it and no independent replication had been published when checked in November
+    2026.
+  why_it_matters: If real, it would change models of deep-ocean oxygen budgets and weigh on deep-sea mining decisions.
+  events:
+  - date: 2024-07
+    kind: claim
+    who: Andrew Sweetman et al. (Nature Geoscience)
+    url: https://eprints.whiterose.ac.uk/id/eprint/216310/1/s41561-024-01480-8.pdf
+    note: In-situ chamber experiments show net oxygen production; voltages up to 0.95 V on nodule surfaces.
+  - date: '2025-12-19'
+    kind: update
+    who: Patrick Downes, Angel Cuesta, Alden Denny and co-authors
+    url: https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1721853/full
+    note: 'Opinion article "Extraordinary claims require extraordinary evidence" (Frontiers in Marine Science):
+      control chambers without nodules also showed rising oxygen, the proposed electrolysis conflicts with thermodynamics,
+      and five comparable studies found no oxygen production. Several authors are employed by The Metals Company.
+      The article does not ask for retraction.'
+  - date: '2026-01-20'
+    kind: update
+    who: Andrew Sweetman
+    url: https://www.geo.tv/latest/646300-scientists-plan-deep-sea-expedition-to-probe-dark-oxygen
+    note: Sweetman presented two new deep-sea landers and a Nippon Foundation-funded expedition to the Clarion-Clipperton
+      Zone planned for May 2026 to test for oxygen production; Matthias Haeckel said his own measurements show no
+      sign of it.
+  ai_involvement: none
+  links:
+  - label: Paper (White Rose eprint)
+    url: https://eprints.whiterose.ac.uk/id/eprint/216310/1/s41561-024-01480-8.pdf
+  - label: Scimex summary
+    url: https://www.scimex.org/newsfeed/deep-sea-batteries-are-producing-dark-oxygen
+  - label: Downes et al. critique (Frontiers in Marine Science, 2025)
+    url: https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1721853/full
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Dark_oxygen
+  in_catalogs: []
+  tags:
+  - deep-sea
+  - nodules
+  - deep-sea-mining
+  confidence: Status stays claimed. The Frontiers article page and the AFP report of 2026-01-21 were read on 2026-11-26.
+    Three searches found no results from the May 2026 expedition and no correction or retraction of the 2024 paper;
+    the Nature page itself could not be fetched, so an editor's note there would have been missed. Wikipedia says
+    the original authors have backed away from two claims, citing a December 2025 AGU abstract; that page would
+    not load, so the statement is not used here. The Scimex link refuses automated requests and was not re-read.
+  last_verified: '2026-11-26'
+- id: amoc-tipping-point
+  title: Is the Atlantic Meridional Overturning Circulation near a tipping point?
+  aliases:
+  - AMOC collapse
+  - Gulf Stream system collapse
+  domain: earth-climate-energy
+  subdomain: physical oceanography
+  kind: problem
+  status: open
+  posed_by: Henry Stommel (bistability model)
+  year_posed: 1961
+  summary: 'The AMOC carries warm surface water north in the Atlantic and is widely agreed to be weakening. Whether
+    it has a tipping point this century, and when, is disputed: published estimates range from a collapse onset
+    around mid-century to collapse being unlikely before 2100, and the IPCC has medium confidence that there will
+    be no abrupt collapse before 2100. Direct measurements only go back to 2004, so most estimates rely on fingerprints
+    and models.'
+  why_it_matters: A collapse would sharply cool north-west Europe, shift tropical rain belts and raise US east-coast
+    sea level.
+  events:
+  - date: '2023-07-25'
+    kind: claim
+    who: Peter Ditlevsen and Susanne Ditlevsen (University of Copenhagen)
+    url: https://www.irishtimes.com/environment/climate-crisis/2023/07/25/gulf-stream-could-collapse-as-early-as-2025-study-suggests
+    note: Nature Communications paper used early-warning statistics to put collapse between 2025 and 2095, central
+      estimate 2050; Niklas Boers and others said the uncertainty was too large for a timing estimate.
+  - date: 2025-02
+    kind: update
+    who: Met Office-led modelling study in Nature (reported by The Guardian)
+    url: https://courses.seas.harvard.edu/climate/eli/Courses/EPS101/Sources/Critical-reading/option-4-tipping-points/05-Total-collapse-of-vital-Atlantic-currents-unlikely-this-century-The-Guardian.pdf
+    note: Study of 34 climate models found a total collapse unlikely this century, with the circulation sustained
+      by Southern Ocean upwelling; how to define collapse was debated afterwards.
+  - date: '2025-08-31'
+    kind: claim
+    who: Utrecht University group (René van Westen)
+    url: https://maritime-executive.com/article/study-collapse-of-key-atlantic-ocean-current-may-begin-as-early-as-2060
+    note: Press report of a CMIP6-based study in which a tipping point could begin as early as 2060; the report
+      does not name the journal. Carbon Brief lists a 2025 JGR Oceans paper by van Westen with onset as early as
+      2063 under medium emissions.
+  - date: '2026-02-10'
+    kind: preprint
+    who: René van Westen, Reyk Börner, Henk Dijkstra
+    url: https://arxiv.org/abs/2602.09964
+    note: 'Preprint argues the collapse threshold depends on how fast forcing rises: about +2.2 to +2.8 C of warming
+      under intermediate and high emissions, against about +5.5 C under a slow CO2 increase.'
+  - date: '2026-04-24'
+    kind: update
+    who: Carbon Brief
+    url: https://interactive.carbonbrief.org/amoc-explainer/
+    note: 'Explainer summarises 2026 work: a Science Advances paper combining observations with models projects
+      about 51% weakening by 2100 under medium emissions, and a WIREs review says evidence for AMOC bistability
+      has broadened.'
+  ai_involvement: none
+  links:
+  - label: Probability Estimates of a 21st Century AMOC Collapse (arXiv)
+    url: https://arxiv.org/pdf/2406.11738
+  - label: Dijkstra and van Westen, probability of an AMOC collapse onset (Annual Review of Marine Science, 2026)
+    url: https://research-portal.uu.nl/en/publications/the-probability-of-an-amoc-collapse-onset-in-the-twenty-first-cen/
+  - label: Carbon Brief AMOC explainer (April 2026)
+    url: https://interactive.carbonbrief.org/amoc-explainer/
+  in_catalogs: []
+  tags:
+  - tipping-points
+  - ocean-circulation
+  - climate
+  confidence: Irish Times, Maritime Executive, Carbon Brief explainer, Utrecht portal and arXiv 2602.09964 read
+    2026-11-26; one 2026 web search run. The field is split. Met Office leadership of the February 2025 Nature study
+    is from press coverage; the authors of the 2026 Science Advances paper were not confirmed, so they are not named.
+  last_verified: '2026-11-26'
+- id: deep-biosphere-limits
+  title: Extent and energy limits of the deep biosphere
+  domain: earth-climate-energy
+  subdomain: geomicrobiology
+  kind: problem
+  status: open
+  summary: Microbes live kilometres below the land surface and sea floor, on energy fluxes far below anything measured
+    for surface life. How deep life extends, how slowly cells can metabolise and still persist, and what microbes
+    do there are mostly unknown. A 2025 review argues the field needs to move from cataloguing taxa to measuring
+    activity and limits.
+  why_it_matters: The deep biosphere may hold most of Earth's bacteria and archaea and is a model for life on other
+    planets.
+  events:
+  - date: '2025-12-05'
+    kind: update
+    who: Sheik and colleagues (FEMS Microbiology Ecology)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12728820
+    note: Review 'Subsurface microbiology and the pressing societal need to support future exploration' argues the
+      field should move from asking which microbes are present to what they do and what limits them.
+  ai_involvement: none
+  links:
+  - label: Quanta, the pursuit of life where it seems unimaginable (2025)
+    url: https://www.quantamagazine.org/the-pursuit-of-life-where-it-seems-unimaginable-20250820/
+  - label: FEMS Microbiology Ecology review (PMC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12728820
+  in_catalogs: []
+  tags:
+  - microbiology
+  - subsurface
+  - astrobiology
+  last_verified: '2026-11-26'
+  confidence: Quanta interview with Karen Lloyd read 2026-11-26. The PMC page returned a browser check, so the review's
+    title, first author and date are from a search-result listing only; one 2025-26 search run, no newer milestone
+    found.
+- id: direct-air-capture-cost
+  title: Carbon removal below $100 per tonne
+  aliases:
+  - Carbon Negative Shot
+  domain: earth-climate-energy
+  subdomain: carbon dioxide removal
+  kind: problem
+  status: open
+  posed_by: US Department of Energy (Energy Earthshots)
+  year_posed: 2021
+  summary: DOE's Carbon Negative Shot set a goal of removing CO2 from the atmosphere and storing it durably at gigaton
+    scale for less than $100 per net tonne. Published cost estimates for operating direct air capture plants remain
+    several times that figure. Enhanced rock weathering, which won the 2025 XPRIZE Carbon Removal, and biochar are
+    cheaper but harder to verify.
+  why_it_matters: Most pathways to net zero assume billions of tonnes a year of carbon removal, which is unaffordable
+    at current prices.
+  events:
+  - date: 2025-01
+    kind: update
+    who: US Department of Energy
+    url: https://www.energy.gov/sites/default/files/2025-01/Strategy%20for%20the%20Carbon%20Negative%20Shot.pdf
+    note: Published strategy for the Carbon Negative Shot, restating the goal of less than $100 per net metric ton
+      CO2-equivalent.
+  ai_involvement: none
+  links:
+  - label: DOE, Strategy for the Carbon Negative Shot (2025)
+    url: https://www.energy.gov/sites/default/files/2025-01/Strategy%20for%20the%20Carbon%20Negative%20Shot.pdf
+  - label: Latitude Media on Carbon Negative Shot costs (2023)
+    url: https://www.latitudemedia.com/news/carbon-neg-shot-costs
+  in_catalogs: []
+  tags:
+  - carbon-removal
+  - dac
+  - net-zero
+  confidence: DOE strategy PDF and Latitude Media article read 2026-11-26. One 2026 search found only secondary
+    cost estimates (roughly $400-1,000 per tonne), none from a plant operator, so no figure is quoted. Target year
+    differs between sources and is left out. Whether DOE still pursues the Shot in 2026 was not confirmed.
+  last_verified: '2026-11-26'
+- id: earthquake-prediction
+  title: Short-term earthquake prediction
+  domain: earth-climate-energy
+  subdomain: seismology
+  kind: problem
+  status: open
+  summary: Can the time, place and size of a large earthquake be predicted days to hours ahead? Despite decades
+    of claimed precursors, none has held up, and probabilistic long-term forecasts remain the operational standard.
+    Machine learning now predicts laboratory stick-slip events and speeds up aftershock forecasting, but not natural
+    main shocks.
+  why_it_matters: Reliable warnings of large earthquakes would save many lives in cities on active faults.
+  events:
+  - date: '2025-02-10'
+    kind: update
+    who: Zhang Ying, Wen Congcong, Didier Sornette, Zhan Chengxiang (arXiv 2502.12161)
+    url: https://arxiv.org/abs/2502.12161
+    note: Cross-disciplinary review of AI in earthquake forecasting; calls for physics-informed models and closer
+      work between geophysicists and AI researchers.
+  - date: '2025-11-20'
+    kind: partial
+    who: Reiju Norisugi, Yoshihiro Kaneko, Bertrand Rouet-Leduc (Kyoto University)
+    url: https://www.kyoto-u.ac.jp/en/research-news/2025-11-20
+    note: Machine learning trained on foreshock acoustic emissions predicted meter-scale laboratory earthquakes
+      (Nature Communications); the authors call it a step toward forecasting, not field prediction.
+  - date: '2025-11-25'
+    kind: update
+    who: University of Edinburgh, British Geological Survey, University of Padua
+    url: https://www.ed.ac.uk/news/ai-tools-forecast-aftershock-risk-in-seconds
+    note: Machine-learning aftershock forecasts performed about as well as the ETAS model while running in seconds
+      (Earth, Planets and Space).
+  ai_involvement: none
+  links:
+  - label: Kyoto University, Can AI help us predict earthquakes? (2025)
+    url: https://www.kyoto-u.ac.jp/en/research-news/2025-11-20
+  - label: AI and geophysics for earthquake forecasting, review (arXiv)
+    url: https://arxiv.org/abs/2502.12161
+  in_catalogs: []
+  tags:
+  - seismology
+  - forecasting
+  - machine-learning
+  last_verified: '2026-11-26'
+  confidence: 'Kyoto and Edinburgh releases and the arXiv abstract read 2026-11-26. One 2026 search found no study
+    showing reliable prediction of natural main shocks. ai_involvement is none: machine learning was used as an
+    instrument here, which the catalog does not count as AI involvement.'
+- id: enso-dynamics
+  title: Cause and predictability of ENSO
+  aliases:
+  - El Nino-Southern Oscillation
+  domain: earth-climate-energy
+  subdomain: atmospheric and ocean dynamics
+  kind: problem
+  status: open
+  summary: What sets the timing and irregularity of El Nino and La Nina, and is ENSO best described as stochastically
+    forced, chaotic or deterministically paced? Forecasts lose skill across the northern spring, and models disagree
+    on how ENSO will change with warming.
+  why_it_matters: ENSO drives much of year-to-year variation in global weather, harvests and disease outbreaks.
+  ai_involvement: none
+  links:
+  - label: Wikipedia, ENSO
+    url: https://en.wikipedia.org/wiki/ENSO
+  in_catalogs: []
+  tags:
+  - climate-variability
+  - forecasting
+  confidence: One search on 2026-11-26 found no result that settles ENSO's dynamics or its response to warming.
+    Recent work is mostly deep-learning forecasts that report skill beyond a year and a weaker spring barrier (arXiv
+    preprints from 2025-2026 seen in search results, not opened); ai_involvement is left at none because no listed
+    event depends on them.
+  last_verified: '2026-11-26'
+- id: equilibrium-climate-sensitivity
+  title: Equilibrium climate sensitivity
+  aliases:
+  - ECS
+  - climate sensitivity
+  domain: earth-climate-energy
+  subdomain: climate science
+  kind: problem
+  status: open
+  posed_by: Jule Charney et al. (US National Academy report)
+  year_posed: 1979
+  summary: How much does global mean surface temperature eventually rise when atmospheric CO2 doubles? The 1979
+    Charney report gave 1.5-4.5 C, and the 2020 Sherwood et al. assessment used by IPCC AR6 narrowed the range.
+    A 2026 analysis of recent cloud observations by Zelinka and colleagues supports a value near 3 C with a likely
+    range of 2.7-4.1 C. Cloud feedbacks remain the main source of the spread, and several CMIP6 models run hotter
+    than the assessed range.
+  why_it_matters: The width of the sensitivity range sets the width of every warming projection and the size of
+    the remaining carbon budget.
+  events:
+  - date: '2025-12-11'
+    kind: partial
+    who: Werapitiya et al. (PNNL)
+    url: https://www.pnnl.gov/publications/extratropical-cloud-feedback-constrained-cloud-sources-and-sinks-cyclones
+    note: Southern Ocean observations cut a perturbed-parameter ensemble's range of cloud liquid water path by about
+      two thirds and did not rule out the high-sensitivity CMIP6 models (Journal of Climate).
+  - date: '2026'
+    kind: update
+    who: Sarah Wilson Kemsley, Peer Nowack, Paulo Ceppi
+    url: https://ueaeprints.uea.ac.uk/id/eprint/102503
+    note: Cloud-controlling-factor analyses point to a robustly positive cloud feedback and a somewhat higher ECS
+      (Geophysical Research Letters).
+  - date: '2026-09-22'
+    kind: update
+    who: Zelinka et al.
+    url: https://www.pnnl.gov/publications/recent-cloud-trends-and-extremes-reaffirm-established-bounds-cloud-feedback-and
+    note: 'Recent cloud trends and the record 2023 energy imbalance support earlier bounds: ECS near 3 C, likely
+      range 2.7-4.1 C, with no sign of a stronger-than-expected cloud feedback (Communications Earth & Environment).'
+  ai_involvement: none
+  links:
+  - label: Carbon Brief on Ceppi et al. 2021, low sensitivity extremely unlikely
+    url: https://www.carbonbrief.org/clouds-study-finds-that-low-climate-sensitivity-is-extremely-unlikely
+  - label: WEF explainer on equilibrium climate sensitivity
+    url: https://www.weforum.org/stories/climate-action/climate-change-equilibrium-climate-sensitivity-global-warming/
+  - label: UEA eprint, cloud controlling factor analyses (2026)
+    url: https://ueaeprints.uea.ac.uk/id/eprint/102503
+  - label: PNNL summary of Zelinka et al. 2026
+    url: https://www.pnnl.gov/publications/recent-cloud-trends-and-extremes-reaffirm-established-bounds-cloud-feedback-and
+  in_catalogs: []
+  tags:
+  - climate
+  - clouds
+  - feedbacks
+  - cmip6
+  confidence: PNNL summaries, UEA eprint and Carbon Brief read 2026-11-26; one 2026 search run. The Sherwood et
+    al. 2020 numbers were not checked in the paper, so the summary no longer quotes them; the Charney range is from
+    general knowledge.
+  last_verified: '2026-11-26'
+- id: faint-young-sun-paradox
+  title: Faint young Sun paradox
+  domain: earth-climate-energy
+  subdomain: paleoclimate
+  kind: problem
+  status: open
+  posed_by: Carl Sagan, George Mullen
+  year_posed: 1972
+  summary: The early Sun was about 25-30% dimmer, yet geological evidence shows liquid water on Earth more than
+    3.8 billion years ago. Proposed fixes include more greenhouse gases (CO2, methane), lower albedo and a more
+    massive early Sun, but no single explanation fits all the geochemical constraints.
+  why_it_matters: The answer sets the boundaries for early habitability on Earth, Mars and exoplanets.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Faint_young_Sun_paradox
+  in_catalogs: []
+  tags:
+  - paleoclimate
+  - early-earth
+  - habitability
+  - sun
+  - climate
+  confidence: Two searches on 2026-11-26 found no peer-reviewed 2025-2026 paper claiming a resolution; results were
+    conference abstracts and a thesis using 3D climate models, which lean towards a temperate Archean with moderate
+    CO2 and methane. Wikipedia link not re-read.
+  last_verified: '2026-11-26'
+- id: geomagnetic-reversal-prediction
+  title: Predicting geomagnetic reversals
+  domain: earth-climate-energy
+  subdomain: geomagnetism
+  kind: problem
+  status: open
+  summary: Earth's magnetic field has reversed polarity irregularly throughout geological time, and the geodynamo
+    that drives it cannot yet be modelled well enough to forecast the next reversal or excursion. The South Atlantic
+    Anomaly has grown over the satellite era, which prompts recurring reversal speculation. The lead author of a
+    2025 analysis of ESA Swarm data said it shows no sign of an impending reversal.
+  why_it_matters: The field shields satellites and power grids from radiation and space weather.
+  events:
+  - date: '2025-10-13'
+    kind: update
+    who: Chris Finlay et al. (ESA Swarm, DTU)
+    url: https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Swarm/Swarm_reveals_growing_weak_spot_in_Earth_s_magnetic_field
+    note: Eleven years of Swarm data show the South Atlantic Anomaly expanding since 2014 (Physics of the Earth
+      and Planetary Interiors). Finlay told Eos the change is more likely a decade-to-century fluctuation than the
+      start of a reversal.
+  ai_involvement: none
+  links:
+  - label: ESA, Swarm reveals growing weak spot in Earth's magnetic field
+    url: https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Swarm/Swarm_reveals_growing_weak_spot_in_Earth_s_magnetic_field
+  - label: Eos, a weak spot in Earth's magnetic field is going from bad to worse
+    url: https://eos.org/articles/a-weak-spot-in-earths-magnetic-field-is-going-from-bad-to-worse
+  in_catalogs: []
+  tags:
+  - geodynamo
+  - magnetic-field
+  - south-atlantic-anomaly
+  last_verified: '2026-11-26'
+  confidence: ESA release and Eos article read 2026-11-26. No 2026 search was run for this entry.
+- id: inertial-fusion-ignition-gain
+  title: Fusion ignition and target gain above one
+  aliases:
+  - scientific breakeven
+  - NIF ignition
+  domain: earth-climate-energy
+  subdomain: fusion energy
+  kind: problem
+  status: partially_resolved
+  posed_by: Lawson criterion
+  year_posed: 1955
+  summary: Can a controlled fusion reaction release more energy than is delivered to the fuel? The National Ignition
+    Facility first did so on 5 December 2022 and has repeated it with higher yields; a 7 April 2025 shot yielded
+    8.6 MJ from 2.08 MJ of laser light, a target gain of about 4.1. Gain counted against the electricity drawn by
+    the lasers is still far below one, so net energy at the plant level is unsolved.
+  why_it_matters: Target gain above one was the scientific prerequisite for any inertial fusion power plant.
+  events:
+  - date: '2022-12-05'
+    kind: accepted
+    who: Lawrence Livermore National Laboratory
+    url: https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf
+    note: First laboratory fusion ignition with target gain above one.
+  - date: '2025-04-07'
+    kind: record
+    who: Lawrence Livermore National Laboratory
+    url: https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf
+    note: Record 8.6 MJ yield from 2.08 MJ delivered, target gain 4.13.
+  - date: '2026-04-13'
+    kind: update
+    who: NNSA, Lawrence Livermore National Laboratory
+    url: https://www.energy.gov/nnsa/articles/nnsa-and-lawrence-livermore-national-laboratory-advance-laser-upgrade-nuclear-0
+    note: Enhanced Fusion Yield Capability project passed Critical Decision-1; it would raise NIF's peak recurring
+      laser energy from 2.2 MJ to 2.6 MJ.
+  ai_involvement: none
+  links:
+  - label: LLNL annual report 2025, National Ignition Facility
+    url: https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf
+  - label: LLNL NIF news, user groups celebrate milestones (2026)
+    url: https://lasers.llnl.gov/news/nif-jlf-user-groups-celebrate-milestones-new-capabilities
+  - label: NNSA on the NIF laser energy upgrade (April 2026)
+    url: https://www.energy.gov/nnsa/articles/nnsa-and-lawrence-livermore-national-laboratory-advance-laser-upgrade-nuclear-0
+  in_catalogs: []
+  tags:
+  - fusion
+  - inertial-confinement
+  - nif
+  confidence: LLNL annual report, LLNL user-group news and NNSA release read 2026-11-26. One 2026 search found no
+    shot above 8.6 MJ or gain 4.13. The 5 December 2022 date is not stated in the fetched pages (the NNSA release
+    says 2022) and is kept from general knowledge.
+  last_verified: '2026-11-26'
+- id: inner-core-rotation
+  title: Differential rotation of Earth's inner core
+  domain: earth-climate-energy
+  subdomain: deep-Earth geophysics
+  kind: problem
+  status: open
+  summary: Seismologists disagree about whether, and how fast, the solid inner core rotates relative to the mantle.
+    Yang and Song argued in 2023 that its relative rotation paused around 2009 and may oscillate on a roughly 70-year
+    cycle; in 2024 Vidale's group reported waveform evidence for a reversal around 2008. Other researchers attribute
+    the same signals to changes in the shape of the inner core's surface.
+  why_it_matters: Inner-core motion couples to the geodynamo and to tiny changes in the length of day.
+  events:
+  - date: '2023-01-23'
+    kind: claim
+    who: Yi Yang, Xiaodong Song (Peking University)
+    url: https://www.sciencenews.org/article/earths-inner-core-has-weird-rotation
+    note: 'Nature Geoscience paper: inner-core rotation relative to the mantle nearly stopped around 2009, possibly
+      part of a roughly 70-year oscillation.'
+  - date: '2024-06-12'
+    kind: update
+    who: W. Wang, John Vidale et al.
+    url: https://www.sciencenews.org/article/earth-inner-core-reverse-rotation
+    note: 'Nature paper: repeating-earthquake waveforms from the South Sandwich Islands suggest the relative rotation
+      reversed around 2008. Lianxing Wen and others dispute that the inner core rotates independently.'
+  - date: '2026-09-23'
+    kind: update
+    who: Huifeng Zhang, Mathieu Dumberry (University of Alberta)
+    url: https://sciencedaily.com/releases/2026/09/260928100540.htm
+    note: Nature paper links small changes in inner-core rotation to multidecadal changes in the length of day through
+      gravitational torque on the mantle.
+  ai_involvement: none
+  links:
+  - label: Science News, Earth's inner core may be reversing its rotation
+    url: https://www.sciencenews.org/article/earth-inner-core-reverse-rotation
+  - label: Scientific American, why Earth's inner core may be slowing down
+    url: https://scientificamerican.com/article/why-earths-inner-core-may-be-slowing-down/
+  - label: ScienceDaily on Zhang and Dumberry, Nature 2026
+    url: https://sciencedaily.com/releases/2026/09/260928100540.htm
+  in_catalogs: []
+  tags:
+  - inner-core
+  - seismology
+  confidence: Both Science News articles and the ScienceDaily summary read 2026-11-26; one 2025-26 search run. The
+    Vidale group paper is June 2024, not 2025 as the entry said. A February 2025 report of inner-core shape change
+    by Vidale's group turned up in the search but the page fetched gave no study details, so it is not listed.
+  last_verified: '2026-11-26'
+- id: long-duration-energy-storage
+  title: Cheap long-duration grid energy storage
+  domain: earth-climate-energy
+  subdomain: energy systems
+  kind: problem
+  status: open
+  summary: Grids that run mostly on wind and solar need storage that can cover days of low output at a small fraction
+    of lithium-ion cost. Candidates include iron-air batteries, flow batteries, compressed air and thermal storage.
+    Form Energy began installing its first commercial 100-hour iron-air system in Minnesota in October 2025; in
+    October 2026 MIT Technology Review reported that system as due online in 2027, with a far larger project for
+    Xcel Energy planned for 2028-2031.
+  why_it_matters: Multi-day storage would remove one of the main technical limits on fully decarbonised electricity.
+  events:
+  - date: '2025-10-29'
+    kind: update
+    who: Form Energy, Great River Energy
+    url: https://www.latitudemedia.com/news/forms-first-100-hour-batteries-have-hit-the-grid
+    note: Form Energy began deploying its first commercial 100-hour iron-air batteries at Great River Energy's 1.5
+      MW project in Minnesota; installation and commissioning were still under way.
+  - date: '2026-10-06'
+    kind: update
+    who: MIT Technology Review
+    url: https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/
+    note: Factory production under way; the 150 MWh Great River Energy system is described as set to come online
+      in 2027, and a roughly 30 GWh project for Xcel Energy is expected in phases between 2028 and 2031.
+  ai_involvement: none
+  links:
+  - label: Latitude Media, Form's first 100-hour batteries have hit the grid
+    url: https://www.latitudemedia.com/news/forms-first-100-hour-batteries-have-hit-the-grid
+  - label: 'MIT Technology Review, climate tech companies to watch: Form Energy (2026)'
+    url: https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/
+  - label: Great River Energy, Cambridge Energy Storage Project
+    url: https://greatriverenergy.com/what-we-do/cambridge-energy-storage-project
+  - label: Form Energy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Form_Energy
+  in_catalogs: []
+  tags:
+  - storage
+  - batteries
+  - renewables
+  - grid
+  confidence: 'Latitude Media, MIT Technology Review and the Great River Energy project page read 2026-11-26; one
+    2026 search run. Sources disagree on whether the Minnesota system is operating: Form said it was installed and
+    operated in late 2025, while later reports give commercial operation as end of 2026 or 2027. No formal cost
+    target verified; status is a judgement that cost and scale are not yet proven.'
+  last_verified: '2026-11-26'
+- id: low-cloud-feedback
+  title: Low-cloud feedback in a warming climate
+  domain: earth-climate-energy
+  subdomain: climate science / atmospheric physics
+  kind: problem
+  status: open
+  summary: Will low marine clouds thin or thicken as the planet warms, and by how much? Boundary-layer clouds form
+    at scales far smaller than climate-model grid cells, so their response has to be parameterised, and models disagree.
+    Observational constraints since about 2020 favour a positive (amplifying) feedback, but its size is still uncertain.
+  why_it_matters: Cloud feedback is the largest single contributor to uncertainty in climate sensitivity.
+  events:
+  - date: '2025-12-11'
+    kind: partial
+    who: Werapitiya et al. (PNNL)
+    url: https://www.pnnl.gov/publications/extratropical-cloud-feedback-constrained-cloud-sources-and-sinks-cyclones
+    note: Observations of cloud liquid water in Southern Ocean cyclones narrowed a model ensemble's range and point
+      to a more positive shortwave cloud feedback there than CESM2 shows (Journal of Climate).
+  - date: '2026-09-22'
+    kind: update
+    who: Zelinka et al.
+    url: https://www.pnnl.gov/publications/recent-cloud-trends-and-extremes-reaffirm-established-bounds-cloud-feedback-and
+    note: Reduced reflection by low clouds explains much of the recent rise in Earth's energy imbalance, but the
+      authors conclude that recent observations do not imply a stronger-than-expected cloud feedback (Communications
+      Earth & Environment).
+  ai_involvement: none
+  links:
+  - label: PNNL summary of Werapitiya et al. 2025
+    url: https://www.pnnl.gov/publications/extratropical-cloud-feedback-constrained-cloud-sources-and-sinks-cyclones
+  - label: PNNL summary of Zelinka et al. 2026
+    url: https://www.pnnl.gov/publications/recent-cloud-trends-and-extremes-reaffirm-established-bounds-cloud-feedback-and
+  - label: Carbon Brief on Ceppi et al. 2021 cloud constraints
+    url: https://www.carbonbrief.org/clouds-study-finds-that-low-climate-sensitivity-is-extremely-unlikely
+  in_catalogs: []
+  tags:
+  - climate
+  - clouds
+  - parameterisation
+  last_verified: '2026-11-26'
+  confidence: Both PNNL summaries and the Carbon Brief article read 2026-11-26; covered by the one ECS search.
+- id: marine-ice-cliff-instability
+  title: Marine ice cliff instability and the upper bound on sea-level rise
+  aliases:
+  - MICI
+  - Thwaites Glacier collapse
+  domain: earth-climate-energy
+  subdomain: glaciology
+  kind: problem
+  status: open
+  posed_by: David Pollard, Robert DeConto
+  year_posed: 2015
+  summary: Could tall ice cliffs left behind by collapsing Antarctic ice shelves fail in a runaway way and add a
+    metre or more to sea level this century? Higher-resolution modelling since 2024 makes rapid MICI-driven retreat
+    look less likely, but damaged ice and other processes keep the high end open. Thwaites Glacier remains the largest
+    single source of uncertainty.
+  why_it_matters: The high-end sea-level estimate drives coastal planning for hundreds of millions of people.
+  events:
+  - date: '2024-08-21'
+    kind: update
+    who: Morlighem et al. (Dartmouth-led)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11338217/
+    note: 'Science Advances paper: modelling suggests the West Antarctic Ice Sheet may not be vulnerable to marine
+      ice cliff instability this century, and that Thwaites would not retreat rapidly from this process alone.'
+  - date: 2025-09
+    kind: update
+    who: International Thwaites Glacier Collaboration
+    url: https://thwaitesglacier.org/findings
+    note: 'Programme summary of findings: full loss of Thwaites would raise sea level by 65 cm; modelling suggests
+      cliff-driven retreat may not be sustained, as tall cliffs deform and lower themselves.'
+  - date: '2026-10-15'
+    kind: update
+    who: Caroline Needell, Catherine Walker, Jeremy Bassis (WHOI, University of Michigan)
+    url: https://www.whoi.edu/?p=992728
+    note: 'Science paper using 15,330 satellite observations of ice cliffs: some of the processes described by MICI
+      occur in nature, but the rapid retreat seen was short-lived and glaciers tended to re-stabilise.'
+  ai_involvement: none
+  links:
+  - label: ITGC findings
+    url: https://thwaitesglacier.org/findings
+  - label: Morlighem et al. 2024, Science Advances (PMC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11338217/
+  - label: WHOI on the 2026 global ice-cliff survey
+    url: https://www.whoi.edu/?p=992728
+  - label: EGU25 abstract on ice-cliff failure
+    url: https://meetingorganizer.copernicus.org/EGU25/EGU25-2904.html
+  in_catalogs: []
+  tags:
+  - antarctica
+  - sea-level
+  - ice-sheets
+  last_verified: '2026-11-26'
+  confidence: ITGC findings PDF (September 2025) and WHOI release read 2026-11-26; one 2025-26 search run. The Morlighem
+    paper's date and title are from the search listing because PMC returned a redirect and the Live Science page
+    a 403.
+- id: onset-of-plate-tectonics
+  title: When did plate tectonics begin?
+  domain: earth-climate-energy
+  subdomain: geology / early Earth
+  kind: problem
+  status: open
+  summary: Estimates for the start of plate tectonics range from more than 4 billion to about 3 billion years ago,
+    or even later for modern-style subduction. Hadean zircons are almost the only direct record, and their trace-element
+    signatures can be read in more than one way. In 2024 a team used a machine-learning classifier on Jack Hills
+    zircons to argue for sediment subduction, and so some form of tectonics, by about 4.2 billion years ago.
+  why_it_matters: Plate tectonics regulates long-term climate and nutrient cycling, so its timing matters for the
+    early history of life.
+  events:
+  - date: '2021-05-14'
+    kind: claim
+    who: Michael Ackerson et al. (Smithsonian National Museum of Natural History)
+    url: https://www.aip.org/inside-science/tiny-crystals-point-to-date-plate-tectonics-began
+    note: Rising aluminium in Jack Hills zircons from about 3.6 billion years ago read as marking the onset of plate
+      tectonics (Geochemical Perspectives Letters).
+  - date: 2024-07
+    kind: claim
+    who: Jilian Jiang, Ross Mitchell et al. (Chinese Academy of Sciences)
+    url: https://phys.org/news/2024-07-machine-secrets-early-plate-tectonics.html
+    note: 'PNAS paper: a machine-learning classifier found sediment-derived (S-type) zircons in the Jack Hills record
+      back to about 4.24 billion years ago, which the authors read as Hadean sediment subduction.'
+  ai_involvement: none
+  links:
+  - label: Phys.org, machine learning and early plate tectonics (2024)
+    url: https://phys.org/news/2024-07-machine-secrets-early-plate-tectonics.html
+  - label: Inside Science, tiny crystals point to date plate tectonics began
+    url: https://www.aip.org/inside-science/tiny-crystals-point-to-date-plate-tectonics-began
+  - label: Live Science, plate tectonics earlier than thought (zircon study)
+    url: https://www.livescience.com/planet-earth/geology/earths-plate-tectonics-fired-up-hundreds-of-millions-of-years-earlier-than-we-thought-ancient-crystals-reveal
+  in_catalogs: []
+  tags:
+  - early-earth
+  - zircons
+  - tectonics
+  confidence: 'Inside Science and Phys.org articles read 2026-11-26; Smithsonian and Live Science pages returned
+    403. One 2026 search found no decisive newer result. ai_involvement is none: machine learning was used as an
+    instrument here, which the catalog does not count as AI involvement.'
+  last_verified: '2026-11-26'
+- id: origin-of-earths-water
+  title: Origin of Earth's water
+  domain: earth-climate-energy
+  subdomain: planetary geochemistry
+  kind: problem
+  status: open
+  summary: Did Earth's water come mostly from late-arriving water-rich asteroids and comets, or was hydrogen already
+    present in the rocky material from which the planet formed? Hydrogen and other isotope ratios have pointed in
+    different directions. In 2025 an Oxford team reported hydrogen bound to sulfur in an enstatite chondrite and
+    argued for a largely indigenous source; the argument depends on the hydrogen not being terrestrial contamination,
+    which the team considers very unlikely.
+  why_it_matters: The answer bears on how common water-bearing rocky planets are.
+  events:
+  - date: '2025-04-16'
+    kind: claim
+    who: Tom Barrett, James Bryson et al. (University of Oxford)
+    url: https://www.ox.ac.uk/news/2025-04-16-scientists-find-evidence-overturns-theories-origin-water-earth
+    note: 'Icarus paper: hydrogen sulphide in the Antarctic meteorite LAR 12252 suggests Earth''s building blocks
+      carried enough hydrogen for its water.'
+  ai_involvement: none
+  links:
+  - label: Oxford news release (2025)
+    url: https://www.ox.ac.uk/news/2025-04-16-scientists-find-evidence-overturns-theories-origin-water-earth
+  - label: Oxford Earth Sciences news item (2025)
+    url: https://www.earth.ox.ac.uk/node/4426891
+  in_catalogs: []
+  tags:
+  - planetary-science
+  - isotopes
+  - meteorites
+  last_verified: '2026-11-26'
+  confidence: Oxford Earth Sciences news item read 2026-11-26 (the main ox.ac.uk page returned 403). One search
+    found no 2026 published response to the claim.
+- id: virgin-earth-challenge
+  title: Virgin Earth Challenge
+  domain: earth-climate-energy
+  subdomain: carbon dioxide removal
+  kind: challenge
+  status: prize_closed
+  posed_by: Richard Branson
+  year_posed: 2007
+  summary: A $25 million prize for a commercially viable way to remove significant volumes of greenhouse gas from
+    the atmosphere each year for at least ten years. Eleven finalists were named in 2011, and Carbon Engineering
+    was reportedly told in 2019 that it met the technical criteria, but the prize was never awarded. It was discontinued
+    at the end of 2019.
+  why_it_matters: An early carbon-removal prize whose quiet end shaped the design of later ones such as XPRIZE Carbon
+    Removal.
+  prize:
+    amount: 25000000
+    amount_paid: 0
+    currency: USD
+    usd_approx: 25000000
+    sponsor: Richard Branson / Virgin
+    active: false
+    deadline: null
+    conditions: Net removal at scale for at least 10 years, scalable toward 1 Gt carbon-equivalent per year.
+  events:
+  - date: '2007-02-09'
+    kind: launched
+    who: Richard Branson, Al Gore
+    url: https://en.wikipedia.org/wiki/Virgin_Earth_Challenge
+    note: Announced in London.
+  - date: '2011-11-02'
+    kind: update
+    url: https://en.wikipedia.org/wiki/Virgin_Earth_Challenge
+    note: Eleven finalists named from more than 2,600 applications.
+  - date: 2019-12
+    kind: closed
+    url: https://en.wikipedia.org/wiki/Virgin_Earth_Challenge
+    note: Discontinued at the end of 2019 without an award; website taken offline. Carbon Engineering had been told
+      that year that it met the technical criteria.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Virgin_Earth_Challenge
+  in_catalogs:
+  - wikipedia-challenge-awards
+  tags:
+  - carbon-removal
+  - unawarded
+  - climate
+  confidence: Wikipedia article read 2026-11-26, including Al Gore's presence at the launch. The Virgin site is
+    offline, so there is no sponsor page to check.
+  last_verified: '2026-11-26'
+- id: wendy-schmidt-oil-cleanup-xchallenge
+  title: Wendy Schmidt Oil Cleanup XCHALLENGE
+  domain: earth-climate-energy
+  subdomain: environmental engineering
+  kind: challenge
+  status: prize_closed
+  posed_by: Schmidt Family Foundation via XPRIZE
+  year_posed: 2010
+  summary: A $1.4 million, one-year competition launched after the Deepwater Horizon spill to improve the speed
+    and efficiency of skimming crude oil from the sea surface. Elastec/American Marine won the $1 million first
+    prize in October 2011 with a grooved-disc skimmer; NOFI took second place.
+  why_it_matters: A short, focused prize launched within months of the disaster it responded to.
+  prize:
+    amount: 1400000
+    amount_paid: 1300000
+    currency: USD
+    usd_approx: 1400000
+    sponsor: Wendy Schmidt
+    active: false
+    deadline: null
+  events:
+  - date: '2010-07-29'
+    kind: launched
+    who: XPRIZE, Wendy Schmidt
+    url: https://en.wikipedia.org/wiki/Wendy_Schmidt_Oil_Cleanup_X_Challenge
+    note: Announced; the one-year competition began on 1 August 2010.
+  - date: '2011-10-11'
+    kind: award
+    who: Elastec/American Marine
+    url: https://en.wikipedia.org/wiki/Wendy_Schmidt_Oil_Cleanup_X_Challenge
+    note: $1M first prize; NOFI second ($300,000); the $100,000 third prize was not awarded.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Wendy_Schmidt_Oil_Cleanup_X_Challenge
+  in_catalogs:
+  - xprize
+  - wikipedia-challenge-awards
+  tags:
+  - xprize
+  - oil-spill
+  confidence: Wikipedia article read 2026-11-26; amounts and dates are from it. The sponsor page was not fetched.
+    The earlier efficiency comparison was not in the source and has been removed.
+  last_verified: '2026-11-26'
+- id: xprize-carbon-removal
+  title: XPRIZE Carbon Removal
+  domain: earth-climate-energy
+  subdomain: carbon dioxide removal
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation, Musk Foundation
+  year_posed: 2021
+  summary: A $100 million competition for carbon removal methods that could scale to gigatonnes. Finalists had to
+    remove at least 1,000 tonnes of CO2 in the final year. Mati Carbon won the $50 million grand prize in April
+    2025 for enhanced rock weathering on smallholder farms in India, Zambia and Tanzania; NetZero (biochar), Vaulted
+    Deep and UNDO Carbon were the runners-up.
+  why_it_matters: The largest incentive prize in history, and an early large-scale test of how to verify carbon
+    removal.
+  prize:
+    amount: 100000000
+    currency: USD
+    usd_approx: 100000000
+    sponsor: Musk Foundation via XPRIZE
+    active: false
+    deadline: null
+    conditions: Remove at least 1,000 t CO2 during finals with a credible path to gigatonne scale.
+    url: https://www.xprize.org/prizes/carbonremoval
+  events:
+  - date: 2021-04
+    kind: launched
+    who: XPRIZE, Musk Foundation
+    url: https://www.xprize.org/prizes/carbonremoval
+    note: Launched on Earth Day 2021.
+  - date: '2025-04-23'
+    kind: award
+    who: Mati Carbon
+    url: https://www.xprize.org/prizes/carbonremoval
+    note: $50M grand prize for enhanced rock weathering; runners-up NetZero, Vaulted Deep and UNDO Carbon.
+  ai_involvement: none
+  links:
+  - label: XPRIZE Carbon Removal
+    url: https://www.xprize.org/prizes/carbonremoval
+  - label: TechCrunch on the award (2025)
+    url: https://techcrunch.com/2025/04/23/xprize-carbon-awarded-to-a-dirt-simple-carbon-removal-technology
+  - label: Yale news on the grand prize
+    url: https://news.yale.edu/2025/04/23/yale-related-nonprofit-wins-global-carbon-removal-prize
+  in_catalogs:
+  - xprize
+  - wikipedia-challenge-awards
+  tags:
+  - xprize
+  - carbon-removal
+  - rock-weathering
+  last_verified: '2026-11-26'
+  confidence: XPRIZE prize page, TechCrunch and Yale News read 2026-11-26. XPRIZE gives 23 April 2025 for the grand
+    prize announcement (Yale News says 22 April). Runner-up amounts are not on the pages read, so the $15M figure
+    for NetZero was removed.
+- id: xprize-rainforest
+  title: XPRIZE Rainforest
+  domain: earth-climate-energy
+  subdomain: biodiversity monitoring
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation
+  summary: A five-year, $10 million competition to survey rainforest biodiversity rapidly and autonomously over
+    100 hectares. Limelight Rainforest, led from Colorado Mesa University, won the $5 million grand prize in November
+    2024 using canopy rafts, drones and DNA sampling; Map of Life Rapid Assessments took $2 million and the Brazilian
+    Team $500,000.
+  why_it_matters: Fast biodiversity surveys are needed to value and protect standing forests.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: Alana Foundation via XPRIZE
+    active: false
+    deadline: null
+    url: https://www.xprize.org/rainforest
+  events:
+  - date: '2024-11-15'
+    kind: award
+    who: Limelight Rainforest
+    url: https://www.xprize.org/news/xprize-rainforest-names-limelight-rainforest-winner-of-biodiversity-tech-competition
+    note: $5M grand prize announced at the G20 Social Summit, Rio de Janeiro; second place Map of Life Rapid Assessments
+      ($2M), third Brazilian Team ($500,000), bonus prize ETH BiodivX ($250,000).
+  ai_involvement: none
+  links:
+  - label: XPRIZE Rainforest
+    url: https://www.xprize.org/rainforest
+  - label: XPRIZE release naming the winners (18 November 2024)
+    url: https://www.xprize.org/news/xprize-rainforest-names-limelight-rainforest-winner-of-biodiversity-tech-competition
+  - label: Mongabay on the winners
+    url: https://news.mongabay.com/2024/11/five-year-rainforest-tech-competition-culminates-with-four-winners/
+  - label: Colorado Mesa University on the win
+    url: https://www.coloradomesa.edu/now/2024/11/cmu-leads-team-limelight-rainforest-to-win-10-million-xprize-competition-for-biodiversity-conservation.html
+  in_catalogs:
+  - xprize
+  tags:
+  - xprize
+  - biodiversity
+  - edna
+  last_verified: '2026-11-26'
+  year_posed: 2019
+  confidence: XPRIZE prize page and 18 November 2024 release, Mongabay and Colorado Mesa University read 2026-11-26.
+    The XPRIZE release says only that winners were announced at the G20 Social Summit the weekend before; 15 November
+    is from Colorado Mesa University. The entry's earlier date of 5 November was not supported.
+- id: xprize-water-scarcity
+  title: XPRIZE Water Scarcity
+  domain: earth-climate-energy
+  subdomain: desalination
+  kind: challenge
+  status: open
+  posed_by: XPRIZE Foundation, Mohamed bin Zayed Water Initiative
+  summary: A five-year, $119 million competition for low-cost, low-emission seawater desalination, with one track
+    for system-level innovation and one for novel materials and methods. Thirty-seven semifinalists were named in
+    May 2026, with semifinal testing during 2026. Finalists are due in 2027 and winners in 2028.
+  why_it_matters: Cheaper, cleaner desalination would ease freshwater shortages for billions of people.
+  prize:
+    amount: 119000000
+    currency: USD
+    usd_approx: 119000000
+    sponsor: Mohamed bin Zayed Water Initiative
+    active: true
+    deadline: '2028'
+    conditions: Staged testing of desalination systems (Track A) and of novel materials and methods (Track B); $40M
+      for the top Track A team and $8M for the top Track B team, the rest in milestone awards.
+    url: https://www.xprize.org/news/semifinalists-announced-xprize-water-scarcity
+  events:
+  - date: 2024-03
+    kind: launched
+    who: XPRIZE, Mohamed bin Zayed Water Initiative
+    url: https://www.xprize.org/news/semifinalists-announced-xprize-water-scarcity
+    note: Competition launched with the Mohamed bin Zayed Water Initiative as title sponsor.
+  - date: '2025-09-22'
+    kind: update
+    who: XPRIZE
+    url: https://www.wateronline.com/doc/xprize-water-scarcity-awards-qualified-teams-in-competition-to-drive-global-access-to-clean-water-0001
+    note: 143 qualified teams announced (93 in Track A, 50 in Track B); Track A teams shared $3M.
+  - date: '2026-05-12'
+    kind: update
+    who: XPRIZE, Mohamed bin Zayed Water Initiative
+    url: https://www.xprize.org/news/semifinalists-announced-xprize-water-scarcity
+    note: '37 semifinalist teams named: 20 in Track A sharing $5M and 17 in Track B sharing up to $300,000.'
+  ai_involvement: none
+  links:
+  - label: XPRIZE semifinalist announcement
+    url: https://www.xprize.org/news/semifinalists-announced-xprize-water-scarcity
+  - label: Abu Dhabi Media Office announcement (2026)
+    url: https://www.mediaoffice.abudhabi/en/environment/mohamed-bin-zayed-water-initiative-and-xprize-foundation-name-37-semi-finalist-teams-for-xprize-water-scarcity-competition/
+  in_catalogs:
+  - xprize
+  tags:
+  - xprize
+  - desalination
+  - water
+  confidence: XPRIZE semifinalist release (12 May 2026), Abu Dhabi Media Office (13 May) and Water Online read 2026-11-26;
+    one search found no finalist announcement yet, so the prize is still open. The earlier text gave $250,000 per
+    team and a retrofit track; the sponsor pages give per-track totals and different track names.
+  last_verified: '2026-11-26'
+  year_posed: 2024
+- id: xprize-wildfire
+  title: XPRIZE Wildfire
+  domain: earth-climate-energy
+  subdomain: wildfire detection and suppression
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation
+  summary: 'An $11 million competition with two tracks: space-based wildfire detection, and autonomous detection
+    and suppression of a fire within 10 minutes over a large area. Track B finals ran in Alaska in June 2026, and
+    XPRIZE named awardees on 23 September 2026, with listed awards adding up to $4.55 million. Anduril Industries
+    placed first in Track B and SIRIUS Wildfire Alliance first in Track A; the program has moved to an impact phase.'
+  why_it_matters: Fast detection and suppression could stop small ignitions becoming destructive wildfires.
+  prize:
+    amount: 11000000
+    amount_paid: 4550000
+    currency: USD
+    usd_approx: 11000000
+    sponsor: XPRIZE Foundation and partners (Lockheed Martin bonus prize; PG&E impact phase)
+    active: false
+    deadline: null
+    url: https://www.xprize.org/prizes/wildfire
+    conditions: Purse of $7M in grand prizes, $3M in milestone awards and a $1M bonus prize.
+  events:
+  - date: '2026-09-23'
+    kind: award
+    who: SIRIUS Wildfire Alliance (Track A), Anduril Industries (Track B)
+    url: https://www.xprize.org/news/xprize-wildfire-awardees
+    note: 'Track A: SIRIUS Wildfire Alliance first ($500,000), Team Snuffed second ($250,000), three $100,000 recognitions.
+      Track B: Anduril Industries first ($1.2M) plus the $1M Lockheed Martin bonus, Dryad Networks second ($800,000),
+      AURA Foresight third ($500,000).'
+  ai_involvement: none
+  links:
+  - label: XPRIZE Wildfire
+    url: https://www.xprize.org/prizes/wildfire
+  - label: XPRIZE, awardees named (September 2026)
+    url: https://www.xprize.org/news/xprize-wildfire-awardees
+  - label: PG&E newsroom, XPRIZE Wildfire awards (2026)
+    url: https://www.pge.com/en/newsroom/currents/future-of-energy/xprize-wildfire-awards-4m-to-innovators-advancing-wildfire-detection-and-response.html
+  - label: University of Sheffield, 3rd place in XPRIZE Wildfire (AURA Foresight)
+    url: https://sheffield.ac.uk/eee/news/university-sheffield-team-achieves-3rd-place-and-500000-xprize-wildfire-competition
+  in_catalogs:
+  - xprize
+  tags:
+  - xprize
+  - wildfire
+  - drones
+  - remote-sensing
+  confidence: XPRIZE prize page and awardee release, PG&E and Sheffield pages read 2026-11-26. The prize page planned
+    $3.5M for first place in each track; the awards listed are smaller and sum to $4.55M of the $11M purse. No page
+    read says whether the remainder will be paid, and a Lockheed Martin quote in the PG&E article says 'the final
+    prize remains on the horizon'.
+  last_verified: '2026-11-26'
+  year_posed: 2023

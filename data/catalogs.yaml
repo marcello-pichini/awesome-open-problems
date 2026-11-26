@@ -1,0 +1,470 @@
+# External catalogs of open problems and prizes. Linked, not imported.
+# Fields: id, name, url, scope, fields, size, machine_readable, maintainer, kind, notes, last_checked
+- id: clay-millennium
+  name: Clay Millennium Prize Problems
+  url: https://www.claymath.org/millennium-problems/
+  scope: Seven problems named in 2000, each with a US$1M prize; Poincaré resolved (prize declined 2010).
+  fields: [mathematics, computer-science, physics]
+  size: 7 problems
+  machine_readable: no
+  maintainer: Clay Mathematics Institute
+  kind: prizes
+  last_checked: 2026-11-25
+- id: hilbert-problems
+  name: Hilbert's problems
+  url: https://en.wikipedia.org/wiki/Hilbert%27s_problems
+  scope: The 23 problems David Hilbert listed in 1900; a handful remain open or too vague to settle.
+  fields: [mathematics]
+  size: 23 problems
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: smale-problems
+  name: Smale's problems
+  url: https://en.wikipedia.org/wiki/Smale%27s_problems
+  scope: Eighteen problems Steve Smale proposed in 1998 for the 21st century.
+  fields: [mathematics, computer-science]
+  size: 18 problems
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: landau-problems
+  name: Landau's problems
+  url: https://en.wikipedia.org/wiki/Landau%27s_problems
+  scope: Four problems about primes listed by Edmund Landau in 1912, all still open.
+  fields: [mathematics]
+  size: 4 problems
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: simon-problems
+  name: Simon problems
+  url: https://en.wikipedia.org/wiki/Simon_problems
+  scope: Fifteen problems in mathematical physics posed by Barry Simon (1984, updated 2000).
+  fields: [mathematics, physics]
+  size: 15 problems
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: erdos-problems
+  name: Erdős Problems database
+  url: https://www.erdosproblems.com/
+  scope: Problems posed by Paul Erdős, many with cash prizes, with status, references and forum threads. The main venue for AI-assisted solutions in 2025-2026.
+  fields: [mathematics]
+  size: ~1,200 problems (555 marked solved, July 2026)
+  machine_readable: partial (GitHub data repo)
+  maintainer: Thomas Bloom, with Terence Tao and contributors
+  kind: problems
+  notes: A companion GitHub wiki tracks AI contributions problem by problem.
+  last_checked: 2026-11-25
+- id: formal-conjectures
+  name: Formal Conjectures (Google DeepMind)
+  url: https://github.com/google-deepmind/formal-conjectures
+  scope: Open conjectures stated formally in Lean 4, drawn from Wikipedia, Erdős problems, OEIS, Green's list and papers.
+  fields: [mathematics, computer-science]
+  size: ~2,600 statements, ~1,000 open (May 2026)
+  machine_readable: yes (Lean sources; conjectures.json)
+  maintainer: Google DeepMind and contributors
+  kind: formal
+  notes: Statements are machine-checkable, so a proof can be verified by Lean.
+  last_checked: 2026-11-25
+- id: openfrontiers
+  name: OpenFrontiers
+  url: https://arxiv.org/abs/2610.37739
+  scope: Corpus of open research problems pooled from 62 source collections in 10 fields, plus a 200-problem rediscovery benchmark with Lean statements.
+  fields: [mathematics, computer-science, physics, biology-medicine]
+  size: 12,151 problem records
+  machine_readable: yes (Hugging Face collection FlippyDora/openfrontiers)
+  maintainer: Yao, Wang and Zhang
+  kind: dataset
+  notes: Status labels repeat each source's claim and are not independently checked.
+  last_checked: 2026-11-25
+- id: osqar
+  name: OSQAR
+  url: https://huggingface.co/datasets/Psynthetic/OSQAR
+  scope: Large automatically mined set of open scientific questions across disciplines.
+  fields: [mathematics, physics, chemistry-materials, biology-medicine, earth-climate-energy]
+  size: 903,426 questions (self-reported)
+  machine_readable: yes (Hugging Face dataset)
+  maintainer: Psynthetic
+  kind: dataset
+  notes: The "verified unsolved" label is the dataset's own description; we have not checked it.
+  last_checked: 2026-11-25
+- id: open-problem-garden
+  name: Open Problem Garden
+  url: http://www.openproblemgarden.org/
+  scope: Wiki of open problems in mathematics, strongest in graph theory and combinatorics.
+  fields: [mathematics, computer-science]
+  size: several hundred problems
+  machine_readable: no
+  maintainer: Community wiki
+  kind: problems
+  notes: Activity has been low for years; statuses may lag.
+  last_checked: 2026-11-25
+- id: aim-problem-lists
+  name: AIM Problem Lists
+  url: https://aimpl.org/
+  scope: Problem lists produced at American Institute of Mathematics workshops.
+  fields: [mathematics]
+  size: thousands of problems across many lists
+  machine_readable: no
+  maintainer: American Institute of Mathematics
+  kind: problems
+  last_checked: 2026-11-25
+- id: kourovka-notebook
+  name: Kourovka Notebook
+  url: https://arxiv.org/abs/1401.0300
+  scope: Unsolved problems in group theory, collected since 1965 and reissued regularly.
+  fields: [mathematics]
+  size: ~1,000 open problems per edition
+  machine_readable: no
+  maintainer: Sobolev Institute of Mathematics
+  kind: problems
+  last_checked: 2026-11-25
+- id: scientific-challenge-atlas
+  name: Scientific Challenge Atlas
+  url: https://micde.umich.edu/?p=50520
+  scope: Registry of open scientific questions whose decisive evidence may already exist, organised by field.
+  fields: [physics, chemistry-materials, biology-medicine]
+  size: early stage; several sections empty
+  machine_readable: unknown
+  maintainer: University of Michigan MICDE
+  kind: problems
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-math
+  name: Wikipedia, List of unsolved problems in mathematics
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics
+  scope: Broad list by subfield, plus problems solved since 1995.
+  fields: [mathematics]
+  size: hundreds
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-cs
+  name: Wikipedia, List of unsolved problems in computer science
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science
+  scope: Complexity theory, algorithms, cryptography and more.
+  fields: [computer-science]
+  size: ~100
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-physics
+  name: Wikipedia, List of unsolved problems in physics
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics
+  scope: Open questions across physics and cosmology.
+  fields: [physics, astronomy-space]
+  size: ~100
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-astronomy
+  name: Wikipedia, List of unsolved problems in astronomy
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy
+  scope: Open questions in astronomy and astrophysics.
+  fields: [astronomy-space]
+  size: ~60
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-chemistry
+  name: Wikipedia, List of unsolved problems in chemistry
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry
+  scope: Open questions in chemistry.
+  fields: [chemistry-materials]
+  size: ~40
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-biology
+  name: Wikipedia, List of unsolved problems in biology
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology
+  scope: Open questions in biology, from biochemistry to ecology.
+  fields: [biology-medicine]
+  size: ~80
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-medicine
+  name: Wikipedia, List of unsolved problems in medicine
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_medicine
+  scope: Open questions in medicine.
+  fields: [biology-medicine]
+  size: ~40
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-neuroscience
+  name: Wikipedia, List of unsolved problems in neuroscience
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience
+  scope: Open questions about brains and minds.
+  fields: [biology-medicine]
+  size: ~30
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-economics
+  name: Wikipedia, List of unsolved problems in economics
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_economics
+  scope: Puzzles and open questions in economics.
+  fields: [economics-social]
+  size: ~30
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-philosophy
+  name: Wikipedia, List of unsolved problems in philosophy
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_philosophy
+  scope: Long-standing open questions in philosophy.
+  fields: [philosophy]
+  size: ~40
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-undeciphered-writing
+  name: Wikipedia, Undeciphered writing systems
+  url: https://en.wikipedia.org/wiki/Undeciphered_writing_systems
+  scope: Scripts that no one can yet read, with the state of decipherment.
+  fields: [humanities-decipherment]
+  size: ~40
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-cryptograms
+  name: Wikipedia, List of ciphertexts
+  url: https://en.wikipedia.org/wiki/List_of_ciphertexts
+  scope: Famous ciphertexts and whether each has been solved.
+  fields: [humanities-decipherment]
+  size: ~50
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: wikipedia-challenge-awards
+  name: Wikipedia, List of challenge awards
+  url: https://en.wikipedia.org/wiki/List_of_challenge_awards
+  scope: Inducement prizes and challenge competitions across fields, open and closed.
+  fields: [engineering-technology, mathematics, biology-medicine, earth-climate-energy, ai-ml]
+  size: ~150
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: prizes
+  last_checked: 2026-11-25
+- id: ai-impacts-inducement-prizes
+  name: AI Impacts, Outcomes of inducement prizes
+  url: https://aiimpacts.org/outcomes-of-inducement-prizes/
+  scope: Dataset of historical inducement prizes and whether and when they were won.
+  fields: [engineering-technology, mathematics, ai-ml]
+  size: dozens of prizes
+  machine_readable: yes (spreadsheet)
+  maintainer: AI Impacts
+  kind: prizes
+  notes: Snapshot from August 2022.
+  last_checked: 2026-11-25
+- id: herox
+  name: HeroX
+  url: https://www.herox.com/crowdsourcing-projects
+  scope: Platform hosting open challenges for NASA, US agencies, XPRIZE and companies.
+  fields: [engineering-technology, earth-climate-energy, biology-medicine, ai-ml]
+  size: hundreds of challenges (open and closed)
+  machine_readable: no
+  maintainer: HeroX
+  kind: prizes
+  last_checked: 2026-11-25
+- id: challenge-gov
+  name: Challenge.gov
+  url: https://www.challenge.gov/
+  scope: US federal clearinghouse for prize competitions run by government agencies.
+  fields: [engineering-technology, biology-medicine, earth-climate-energy, ai-ml]
+  size: hundreds of competitions
+  machine_readable: no
+  maintainer: US General Services Administration
+  kind: prizes
+  last_checked: 2026-11-25
+- id: xprize
+  name: XPRIZE
+  url: https://www.xprize.org/prizes
+  scope: Multi-year, multi-million-dollar competitions with defined technical goals.
+  fields: [engineering-technology, earth-climate-energy, biology-medicine]
+  size: dozens of prizes since 1996
+  machine_readable: no
+  maintainer: XPRIZE Foundation
+  kind: prizes
+  last_checked: 2026-11-25
+- id: kaggle
+  name: Kaggle Competitions
+  url: https://www.kaggle.com/competitions
+  scope: Machine-learning competitions, some with large prizes (e.g. AIMO, ARC Prize, Konwinski Prize).
+  fields: [ai-ml, biology-medicine, mathematics]
+  size: thousands of competitions
+  machine_readable: yes (Kaggle API)
+  maintainer: Google / Kaggle
+  kind: prizes
+  last_checked: 2026-11-25
+- id: epoch-hutter
+  name: Epoch AI, Hutter Prize data
+  url: https://epoch.ai/data/hutter-prize
+  scope: Record history for the Hutter Prize enwik9 compression contest.
+  fields: [ai-ml]
+  size: all records since 2006
+  machine_readable: yes (downloadable data)
+  maintainer: Epoch AI
+  kind: dataset
+  last_checked: 2026-11-25
+- id: nasa-centennial-challenges
+  name: NASA Centennial Challenges
+  url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/centennial-challenges/
+  scope: NASA's prize competitions for space technology, split into active and past challenges.
+  fields: [engineering-technology, astronomy-space]
+  size: dozens of challenges since 2005
+  machine_readable: no
+  maintainer: NASA
+  kind: prizes
+  last_checked: 2026-11-25
+- id: darpa-challenges
+  name: DARPA Challenges
+  url: https://www.darpa.mil/research/challenges
+  scope: DARPA prize competitions (Grand Challenge, Subterranean, Triage, AI Cyber Challenge…).
+  fields: [engineering-technology, ai-ml]
+  size: ~20 challenges
+  machine_readable: no
+  maintainer: DARPA
+  kind: prizes
+  last_checked: 2026-11-25
+- id: wikipedia-unsolved-geoscience
+  name: Wikipedia, List of unsolved problems in geoscience
+  url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience
+  scope: Open questions in geology, geophysics, oceanography and climate.
+  fields: [earth-climate-energy]
+  size: ~30
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: list
+  last_checked: 2026-11-25
+- id: philpapers-survey-2020
+  name: PhilPapers Survey 2020
+  url: https://survey2020.philpeople.org/survey/results/all
+  scope: What professional philosophers believe about 100 central questions; shows which remain contested.
+  fields: [philosophy]
+  size: 100 questions, ~1,800 respondents
+  machine_readable: yes (downloadable results)
+  maintainer: Bourget and Chalmers
+  kind: dataset
+  last_checked: 2026-11-25
+- id: wikipedia-paranormal-prizes
+  name: Wikipedia, List of prizes for evidence of the paranormal
+  url: https://en.wikipedia.org/wiki/List_of_prizes_for_evidence_of_the_paranormal
+  scope: Cash offers for demonstrating paranormal abilities under test conditions; none ever paid.
+  fields: [philosophy]
+  size: ~20 prizes
+  machine_readable: no
+  maintainer: Wikipedia
+  kind: prizes
+  last_checked: 2026-11-25
+- id: vesuvius-challenge
+  name: Vesuvius Challenge prizes
+  url: https://scrollprize.org/prizes
+  scope: Open and awarded prizes for reading the carbonised Herculaneum scrolls.
+  fields: [humanities-decipherment, ai-ml]
+  size: dozens of progress prizes plus grand prizes
+  machine_readable: partial (llms.txt)
+  maintainer: Vesuvius Challenge
+  kind: prizes
+  last_checked: 2026-11-25
+- id: longitude-prize
+  name: Longitude Prize series (Challenge Works)
+  url: https://longitudeprize.org
+  scope: Modern Longitude Prizes on antimicrobial resistance, dementia and ALS.
+  fields: [biology-medicine]
+  size: 3 prizes
+  machine_readable: no
+  maintainer: Challenge Works (Nesta)
+  kind: prizes
+  last_checked: 2026-11-25
+- id: nih-challenges
+  name: NIH Challenges
+  url: https://www.nih.gov/challenges
+  scope: NIH prize competitions with purses and dates, wider than the Challenge.gov listing.
+  fields: [biology-medicine]
+  size: ~30 challenges per fiscal year
+  machine_readable: no
+  maintainer: US National Institutes of Health
+  kind: prizes
+  notes: Blocks scripted fetches (403).
+  last_checked: 2026-11-25
+- id: openai-math
+  name: OpenAI math manuscripts (openai/math)
+  url: https://github.com/openai/math
+  scope: Model-generated research manuscripts claiming results on open problems, many with Lean formalisations, plus a dated history of releases and withdrawals.
+  fields: [mathematics, computer-science]
+  size: ~730 manuscripts (Nov 2026)
+  machine_readable: yes (CONTENTS.md, history.md, lean/docs)
+  maintainer: OpenAI
+  kind: formal
+  notes: Claims, not accepted results; check history.md for withdrawals.
+  last_checked: 2026-11-25
+- id: anthropic-formal-math
+  name: Anthropic formal-math
+  url: https://github.com/anthropics/formal-math
+  scope: Machine-checked Lean 4 formalisations of results (ETH refutation, 3SUM/APSP, zeta-zero bounds) submitted to the Palomar registry.
+  fields: [mathematics, computer-science]
+  size: a handful of projects
+  machine_readable: yes (Lean projects, README table)
+  maintainer: Anthropic
+  kind: formal
+  last_checked: 2026-11-25
+- id: palomar-registry
+  name: Palomar registry
+  url: https://palomar-registry.org/
+  scope: Registry of Lean proof submissions checked against fixed challenge statements with independent kernels.
+  fields: [mathematics, computer-science]
+  size: growing
+  machine_readable: yes
+  maintainer: Palomar Registry
+  kind: formal
+  last_checked: 2026-11-25
+- id: bbchallenge
+  name: Busy Beaver Challenge
+  url: https://wiki.bbchallenge.org/wiki/BB(6)
+  scope: Collaborative project that proved BB(5) in 2024 and tracks the open cryptid machines blocking BB(6).
+  fields: [computer-science, mathematics]
+  size: BB(5) settled; BB(6) open
+  machine_readable: yes (machine databases)
+  maintainer: bbchallenge community
+  kind: problems
+  last_checked: 2026-11-25
+- id: ltcb
+  name: Large Text Compression Benchmark
+  url: https://mattmahoney.net/dc/text.html
+  scope: enwik8/enwik9 compression results without the Hutter Prize resource limits; lists pending Hutter Prize claims.
+  fields: [ai-ml]
+  size: hundreds of compressors
+  machine_readable: no
+  maintainer: Matt Mahoney
+  kind: dataset
+  last_checked: 2026-11-25
+- id: arc-prize-results
+  name: ARC Prize results
+  url: https://arcprize.org/results
+  scope: Leaderboards and prize results for ARC-AGI-1, -2 and -3.
+  fields: [ai-ml]
+  size: per-benchmark leaderboards
+  machine_readable: no
+  maintainer: ARC Prize Foundation
+  kind: dataset
+  last_checked: 2026-11-25

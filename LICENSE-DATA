@@ -1,0 +1,19 @@
+Data licence
+
+Copyright (c) 2026 Harlan Barker
+
+The catalog data in this repository is licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+This covers the project's own work: data/ (entry summaries, statuses, event
+notes, confidence notes and the list of linked catalogs), README.md, and the
+generated files under site/ (data.json, catalog.csv, feed.xml).
+
+It does not cover text written by others that the catalog records, such as
+problem names, prize names and rules, paper titles and the pages it links to.
+Those remain their authors' and are reproduced only to identify and link to
+the original. The code is licensed separately under the MIT licence (LICENSE).
+
+Attribution: "awesome-open-problems by Harlan Barker, CC BY 4.0", with a link
+to the repository.

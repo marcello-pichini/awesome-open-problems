@@ -1,0 +1,26 @@
+name: Validate catalog
+
+# Schema, duplicate ids and catalog references, on every push and pull request.
+# Offline: no network, no keys.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Validate and build
+        run: python3 scripts/build.py
+      - name: Generated files are committed up to date
+        run: git diff --exit-code --stat -- README.md site/catalog.csv site/feed.xml

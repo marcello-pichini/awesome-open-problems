@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Awesome Open Problems: a catalog of unsolved problems, inducement prizes and claimed solutions"
+message: "If you use this catalog, please cite it as below."
+type: dataset
+authors:
+  - family-names: Barker
+    given-names: Harlan
+    orcid: "https://orcid.org/0000-0003-4125-2522"
+repository-code: "https://github.com/thirtysix/awesome-open-problems"
+url: "https://thirtysix.github.io/awesome-open-problems/"
+abstract: >-
+  A hand-curated catalog of unsolved problems, open conjectures, inducement
+  prizes and grand challenges across twelve fields. Every entry carries a
+  current status, dated events (claims, preprints, formal verifications,
+  records, awards, refutations) with source links, whether AI systems
+  contributed to a claim, and the date the entry was last verified. A claimed
+  solution stays "claimed" until the field or the prize body accepts it.
+keywords:
+  - open problems
+  - unsolved problems
+  - conjectures
+  - inducement prizes
+  - grand challenges
+  - AI-assisted mathematics
+  - formal verification
+license: CC-BY-4.0

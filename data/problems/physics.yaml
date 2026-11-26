@@ -1,0 +1,1330 @@
+- id: absolute-neutrino-mass-scale
+  title: Absolute neutrino mass scale
+  domain: physics
+  subdomain: neutrino physics
+  kind: problem
+  status: open
+  summary: Oscillations prove neutrinos have mass but give only mass differences. KATRIN's direct tritium-decay
+    measurement set an upper limit of 0.45 eV in 2025, roughly halving its 2022 bound. KATRIN finished taking data
+    in October 2025 after 1,000 measurement days, and the full analysis had not been published by November 2026.
+    Cosmological bounds are tighter but model dependent.
+  why_it_matters: The mass scale tests how neutrinos get mass and feeds into cosmology, where DESI-era bounds are
+    pressing against oscillation minimums.
+  events:
+  - date: 2025-04
+    kind: record
+    who: KATRIN collaboration
+    url: https://www.kit.edu/kit/english/pi_2025_029_astroparticle-physics-neutrinos-weigh-less-than-0-45-electronvolts.php
+    note: m_nu < 0.45 eV (90% CL) from 259 days of data, Science 388, 180-185; KIT release of 11 April 2025.
+  - date: 2025-10
+    kind: update
+    who: KATRIN collaboration
+    url: https://www.mpg.de/25991214/mpi-hd_jb_20251?c=153905
+    note: Data taking for the neutrino mass completed after 1,000 measurement days; the Max Planck report expects
+      a further 1.5-fold gain in sensitivity from the full analysis.
+  ai_involvement: none
+  links:
+  - label: KATRIN 2025 press release (KIT)
+    url: https://www.kit.edu/kit/english/pi_2025_029_astroparticle-physics-neutrinos-weigh-less-than-0-45-electronvolts.php
+  - label: PubMed record of the Science paper
+    url: https://pubmed.ncbi.nlm.nih.gov/40208982/
+  - label: Max Planck Institute for Nuclear Physics research report 2025
+    url: https://www.mpg.de/25991214/mpi-hd_jb_20251?c=153905
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - neutrino
+  - katrin
+  - tritium
+  last_verified: '2026-11-26'
+  confidence: KIT release, Wikipedia KATRIN article and the Max Planck report read 2026-11-26. One search found
+    no 2026 limit from the full 1,000-day dataset; search results describe the analysis as ongoing and the TRISTAN
+    detector as being commissioned in 2026.
+- id: arrow-of-time
+  title: Arrow of time
+  aliases:
+  - Why time has a direction
+  - Past hypothesis
+  domain: physics
+  subdomain: foundations / thermodynamics
+  kind: problem
+  status: open
+  posed_by: Arthur Eddington (term)
+  year_posed: 1927
+  summary: The fundamental laws are nearly time-symmetric, yet entropy rises, we remember the past and not the future,
+    and causes precede effects. The usual answer traces this to a very low-entropy early universe, which itself
+    lacks an explanation.
+  why_it_matters: It connects thermodynamics, cosmology and quantum measurement and bears on why the Big Bang had
+    the initial conditions it did.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Arrow_of_time
+  - label: Entropy as an arrow of time (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Entropy_(arrow_of_time)
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - time
+  - entropy
+  - thermodynamics
+  confidence: Conceptual problem. One web search on 2026-11-26 found new proposals from 2025-2026, mostly unrefereed
+    preprints, and no accepted resolution.
+  last_verified: '2026-11-26'
+- id: ball-lightning
+  title: Ball lightning
+  domain: physics
+  subdomain: atmospheric / plasma physics
+  kind: problem
+  status: open
+  summary: Witnesses report glowing spheres lasting seconds during thunderstorms, but the phenomenon is rare, unpredictable
+    and poorly recorded. Proposed explanations range from vaporised silicon from soil to microwave cavities and
+    plasma structures, and none is confirmed.
+  why_it_matters: It is a reported natural phenomenon with no accepted physical explanation and few reliable measurements.
+  events:
+  - date: '2026-05-15'
+    kind: update
+    who: Shanghai Institute of Optics and Fine Mechanics (CAS)
+    url: https://english.cas.cn/close-to-science/202605/t20260515_1159449.shtml
+    note: The Chinese Academy of Sciences reported that a team at its Shanghai Institute of Optics and Fine Mechanics
+      created and briefly trapped a tiny plasma ball in the laboratory, lasting a fraction of a second; the CAS
+      page says the mystery 'isn't fully solved'. The date is that of the CAS article.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Ball_lightning
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - lightning
+  - plasma
+  - atmospheric
+  confidence: One web search on 2026-11-26; CAS page read. It names no journal, and a secondary report says Nature
+    Photonics, which I did not confirm. No accepted explanation found.
+  last_verified: '2026-11-26'
+- id: cosmological-constant-problem
+  title: Cosmological constant problem
+  aliases:
+  - Vacuum catastrophe
+  domain: physics
+  subdomain: quantum field theory / cosmology
+  kind: problem
+  status: open
+  summary: Quantum field theory estimates of vacuum energy exceed the observed dark energy density by up to about
+    120 orders of magnitude. Nobody has found a mechanism that cancels the vacuum energy so precisely without fine-tuning.
+  why_it_matters: It is the largest known mismatch between theory and observation in physics.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Cosmological_constant_problem
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - vacuum-energy
+  - fine-tuning
+  - cosmology
+  confidence: One web search on 2026-11-26 found DESI hints of evolving dark energy below the 5-sigma level and
+    several proposed mechanisms in preprints, and no accepted solution.
+  last_verified: '2026-11-26'
+- id: dark-energy-nature
+  title: Nature of dark energy
+  aliases:
+  - Evolving dark energy
+  - DESI dark energy result
+  domain: physics
+  subdomain: cosmology
+  kind: problem
+  status: open
+  posed_by: Supernova Cosmology Project and High-Z Supernova Search Team (discovery of accelerating expansion)
+  year_posed: 1998
+  summary: The expansion of the universe is accelerating, and the standard model attributes this to a cosmological
+    constant. DESI's March 2025 second data release, combined with CMB and supernova data, prefers a dark energy
+    that weakens over time at 2.8 to 4.2 sigma depending on the supernova sample. A cosmological constant is not
+    yet ruled out.
+  why_it_matters: If dark energy evolves, Lambda-CDM is wrong at its foundation and the long-term fate of the universe
+    changes.
+  events:
+  - date: 2025-03
+    kind: update
+    who: DESI collaboration
+    url: https://www.osti.gov/pages/biblio/3011041
+    note: DR2 BAO plus CMB prefer w0 > -1, wa < 0 at 3.1 sigma; adding supernovae gives 2.8-4.2 sigma depending
+      on the sample (published in Phys. Rev. D 112, October 2025).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Dark_energy
+  - label: DESI DR2 BAO paper (DOE PAGES record)
+    url: https://www.osti.gov/pages/biblio/3011041
+  - label: CERN Courier
+    url: https://cerncourier.com/a/desi-hints-at-evolving-dark-energy/
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - dark-energy
+  - desi
+  - cosmology
+  - lambda-cdm
+  confidence: DESI DR2 paper record (abstract), CERN Courier and Wikipedia read 2026-11-26; the sigma values are
+    from the paper abstract. Two searches found no official DESI DR2 full-shape or DR3 dark-energy result and no
+    Euclid cosmology result; they returned 2026 interim and outside reanalyses, which I did not open.
+  last_verified: '2026-11-26'
+- id: dark-matter-identity
+  title: Identity of dark matter
+  aliases:
+  - Dark matter problem
+  - WIMP search
+  domain: physics
+  subdomain: particle astrophysics
+  kind: problem
+  status: open
+  summary: Galaxy rotation, lensing and the cosmic microwave background all point to roughly five times more unseen
+    matter than ordinary matter, but no non-gravitational detection is established. In December 2025 LZ reported
+    no WIMP signal at 3-9 GeV/c2 and saw solar neutrinos, the start of the "neutrino fog" that will limit future
+    direct searches. On 1 September 2026 LZ reported one unexplained event in 220 live days at 2.6 sigma, which
+    its spokesperson declined to call a detection.
+  why_it_matters: Most of the matter in the universe is of unknown kind, and the answer would almost certainly mean
+    physics beyond the Standard Model.
+  events:
+  - date: 2025-11
+    kind: update
+    who: ADMX collaboration
+    url: https://arxiv.org/abs/2504.07279
+    note: Axion haloscope search over 1.10-1.31 GHz reached extended KSVZ sensitivity with no detection (Phys. Rev.
+      Lett. 135, 191001).
+  - date: '2025-11-12'
+    kind: update
+    who: LIGO-Virgo-KAGRA
+    url: https://gcn.nasa.gov/circulars/42650
+    note: 'Public alert S251112cm: candidate merger with a sub-solar-mass component (false alarm rate about one
+      per 6 years, later revised to one per 4 years). Not confirmed; a confirmed sub-solar-mass black hole would
+      favour primordial black holes.'
+  - date: '2025-12-08'
+    kind: update
+    who: LZ collaboration
+    url: https://arxiv.org/abs/2512.08065
+    note: 5.7 tonne-year exposure (417 live days); no light WIMPs between 3 and 9 GeV/c2; boron-8 solar neutrino
+      signal at 4.5 sigma (Phys. Rev. Lett. 137, 091806).
+  - date: '2026-09-01'
+    kind: update
+    who: LZ collaboration
+    url: https://www.bnl.gov/newsroom/news.php?a=123133
+    note: 'One event in 220 live days (March 2023 to April 2024) that known backgrounds do not readily explain,
+      2.6 sigma; if dark matter, a WIMP of at least 200 GeV/c2. Presented at TeVPA 2026; paper to be submitted to
+      Physical Review Letters. Spokesperson Rick Gaitskell: "With only one event, we don''t want to get ahead of
+      ourselves."'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Dark_matter
+  - label: LZ December 2025 result (Berkeley Lab)
+    url: https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/
+  - label: LZ preprint arXiv 2512.08065
+    url: https://arxiv.org/abs/2512.08065
+  - label: LZ September 2026 single-event result (Brookhaven)
+    url: https://www.bnl.gov/newsroom/news.php?a=123133
+  - label: LVK alert S251112cm (GCN 42650)
+    url: https://gcn.nasa.gov/circulars/42650
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - dark-matter
+  - wimp
+  - axion
+  - direct-detection
+  confidence: Brookhaven and Edinburgh releases on the September 2026 LZ event, the LZ and ADMX arXiv pages and
+    GCN circular 42650 read 2026-11-26. The LZ single-event paper itself was not seen, and no independent assessment
+    or XENONnT/PandaX response was found by search. The Berkeley Lab page refuses automated fetches; the 417 live
+    days figure is from a search snippet of it. Status of S251112cm after November 2025 not found.
+  last_verified: '2026-11-26'
+- id: fault-tolerant-quantum-error-correction
+  title: Scalable fault-tolerant quantum error correction
+  aliases:
+  - Quantum threshold theorem in practice
+  - Below-threshold logical qubits
+  domain: physics
+  subdomain: quantum information
+  kind: problem
+  status: partially_resolved
+  summary: The threshold theorem says quantum computation can be made arbitrarily reliable if physical error rates
+    are low enough. Google's Willow chip (Nature, December 2024) showed logical error falling by about half at each
+    step as the surface code grew from distance 3 to 7, the first clear below-threshold operation. In 2026 Microsoft
+    reported circuits on up to 12 logical qubits on Quantinuum hardware and Quantinuum reported 99.9995% logical
+    fidelity on Helios. Running deep fault-tolerant algorithms with thousands of logical qubits remains undemonstrated.
+  why_it_matters: Without scalable error correction, quantum computers cannot run the algorithms that motivate them.
+  events:
+  - date: '2024-12-09'
+    kind: partial
+    who: Google Quantum AI
+    url: https://research.google/blog/making-quantum-error-correction-work/
+    note: Surface code below threshold on 105-qubit Willow (error suppression factor about 2.14 per code-distance
+      step); distance-7 logical qubit outlives the best physical qubit by more than 2x.
+  - date: '2026-06-12'
+    kind: partial
+    who: Microsoft; Quantinuum
+    url: https://www.hpcwire.com/off-the-wire/microsofts-application-of-error-correction-to-trapped-ion-qubits-published-in-nature/
+    note: 'Nature paper ''Improved quantum processor logical error rates via correction and detection'': circuits
+      on up to 12 logical qubits on Quantinuum trapped-ion hardware, with logical error rates 11x to 800x below
+      physical baselines.'
+  - date: '2026-10-19'
+    kind: partial
+    who: Quantinuum
+    url: https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios/
+    note: Company report of 99.9995% logical fidelity with a colour code on the Helios trapped-ion computer; peer-review
+      status not stated.
+  ai_involvement: none
+  links:
+  - label: Google Research blog
+    url: https://research.google/blog/making-quantum-error-correction-work/
+  - label: Threshold theorem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Threshold_theorem
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - quantum-computing
+  - error-correction
+  - surface-code
+  confidence: Google blog post and the two 2026 trade-press reports read 2026-11-26; the 2026 items are company
+    announcements read through news coverage, not the papers. One search was run; it returned nothing for Google
+    or IBM in 2026, and neutral-atom results were not checked.
+  last_verified: '2026-11-26'
+- id: fine-tuned-universe
+  title: Fine-tuning of physical constants
+  aliases:
+  - Fine-tuned universe
+  domain: physics
+  subdomain: cosmology / foundations
+  kind: problem
+  status: open
+  summary: Many constants and initial conditions appear to lie in narrow ranges compatible with stars, chemistry
+    and life. Responses include the anthropic principle with a multiverse, a deeper theory that fixes the values,
+    or the view that the question is ill-posed; none is testable yet.
+  why_it_matters: It shapes debates about naturalness, the multiverse and how physicists choose between theories.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Fine-tuned_universe
+  - label: Dimensionless physical constant (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dimensionless_physical_constant
+  in_catalogs: []
+  tags:
+  - anthropic
+  - multiverse
+  - constants
+  confidence: Long-standing conceptual question; both Wikipedia links load (2026-11-26). No search run, since no
+    experiment or claim is attached. Partly philosophical; may also suit the philosophy domain.
+  last_verified: '2026-11-26'
+- id: hierarchy-problem
+  title: Hierarchy problem
+  aliases:
+  - Naturalness problem
+  - Higgs mass fine-tuning
+  domain: physics
+  subdomain: particle physics
+  kind: problem
+  status: open
+  summary: Quantum corrections should push the Higgs mass far above its measured 125 GeV unless something cancels
+    them, and gravity is about 1e24 times weaker than the weak force. Supersymmetry and other proposed solutions
+    predicted new particles near the TeV scale that the LHC has not found.
+  why_it_matters: It was the main argument for expecting new physics at the LHC, and its failure to appear has unsettled
+    how physicists use naturalness as a guide.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hierarchy_problem
+  - label: Supersymmetry (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Supersymmetry
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - higgs
+  - naturalness
+  - supersymmetry
+  - lhc
+  confidence: One web search on 2026-11-26 found continuing LHC Run 3 supersymmetry searches (ATLAS, March 2026)
+    and no reported discovery of superpartners; I did not read the exclusion limits.
+  last_verified: '2026-11-26'
+- id: high-temperature-superconductivity-mechanism
+  title: Mechanism of high-temperature superconductivity
+  aliases:
+  - Cuprate pairing mechanism
+  domain: physics
+  subdomain: condensed matter
+  kind: problem
+  status: open
+  posed_by: Discovered by Bednorz and Mueller (cuprates)
+  year_posed: 1986
+  summary: Cuprates superconduct up to about 133 K at ambient pressure, far above what phonon-mediated BCS theory
+    explains, and there is no consensus pairing mechanism. Nickelates joined the family at ambient pressure in 2025,
+    when strained (La,Pr)3Ni2O7 films superconducted above 40 K; the same group later reported an onset near 63
+    K. These films give theorists a second system to test.
+  why_it_matters: A predictive theory would guide the search for superconductors at higher temperatures.
+  events:
+  - date: '2025-02-18'
+    kind: update
+    who: Qi-Kun Xue, Zhuoyu Chen and colleagues (SUSTech)
+    url: https://newshub.sustech.edu.cn/en/?p=45204
+    note: Ambient-pressure superconductivity with onset above 40 K in (La,Pr)3Ni2O7 films on SrLaAlO4 (Nature);
+      the release notes a US team reporting similar signatures.
+  - date: '2025-12-04'
+    kind: preprint
+    who: Guangdi Zhou, Zhuoyu Chen and colleagues (SUSTech)
+    url: https://arxiv.org/abs/2512.04708
+    note: Onset near 63 K and zero resistance near 37 K in compressively strained (La,Pr)3Ni2O7 films; published
+      in National Science Review in 2026 (release of 22 April 2026).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/High-temperature_superconductivity
+  - label: Pseudogap (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pseudogap
+  - label: SUSTech release on ambient-pressure nickelate films
+    url: https://newshub.sustech.edu.cn/en/?p=45204
+  - label: Nickelate film preprint (arXiv 2512.04708)
+    url: https://arxiv.org/abs/2512.04708
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - superconductivity
+  - cuprates
+  - nickelates
+  confidence: SUSTech release, arXiv page and the EurekAlert release of 22 April 2026 read 2026-11-26. The earlier
+    attribution to a Stanford group was not supported by the release and was removed. One search found no higher
+    ambient-pressure nickelate Tc in 2026; no search was run on pairing-mechanism theory.
+  last_verified: '2026-11-26'
+- id: koide-formula
+  title: Koide formula
+  domain: physics
+  subdomain: particle physics
+  kind: problem
+  status: open
+  posed_by: Yoshio Koide
+  year_posed: 1981
+  summary: The masses of the electron, muon and tau satisfy a simple ratio equal to 2/3 within experimental error.
+    No accepted theory explains why, and it is unclear whether the relation is meaningful or a coincidence.
+  why_it_matters: If not a coincidence, it would hint at structure behind the fermion masses, which the Standard
+    Model takes as free parameters.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Koide_formula
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - lepton-masses
+  - numerology
+  - flavour
+  confidence: One web search on 2026-11-26 found no 2025-2026 tau-mass measurement or accepted explanation; the
+    latest result found was Belle II's 2023 tau mass.
+  last_verified: '2026-11-26'
+- id: lk-99-superconductivity-claim
+  title: LK-99 room-temperature superconductor claim
+  aliases:
+  - Cu-doped lead apatite
+  domain: physics
+  subdomain: condensed matter
+  kind: problem
+  status: refuted
+  posed_by: Lee Sukbae, Kim Ji-Hoon and colleagues
+  year_posed: 2023
+  summary: On 22 July 2023 a Korean team posted preprints claiming copper-doped lead apatite superconducts up to
+    400 K at ambient pressure. Replication efforts worldwide found no superconductivity; by mid-August 2023 labs
+    had traced the partial levitation and resistance drops to copper sulfide impurities and ferromagnetism. The
+    preprints have not been retracted.
+  why_it_matters: The episode showed how fast open replication can test an extraordinary claim, and it is the reference
+    case for future ambient superconductor claims.
+  events:
+  - date: '2023-07-22'
+    kind: claim
+    who: Sukbae Lee, Ji-Hoon Kim, Young-Wan Kwon et al.
+    url: https://arxiv.org/abs/2307.12008
+    note: Two arXiv preprints claim Tc up to 400 K; the first is 'The First Room-Temperature Ambient-Pressure Superconductor'.
+  - date: 2023-08
+    kind: refuted
+    url: https://en.wikipedia.org/wiki/LK-99
+    note: More than 15 labs report no superconductivity; effects attributed to Cu2S impurities and ferromagnetism.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/LK-99
+  - label: First LK-99 preprint (arXiv 2307.12008)
+    url: https://arxiv.org/abs/2307.12008
+  - label: Tom's Hardware on LK-99 versus Dias retraction
+    url: https://www.tomshardware.com/tech-industry/superconductors/nature-retracts-controversial-room-temperature-superconductor-paper-but-not-lk-99
+  in_catalogs: []
+  tags:
+  - superconductivity
+  - replication
+  - refuted
+  confidence: arXiv listing and Wikipedia article read 2026-11-26; the preprint date is 22 July 2023 (the entry
+    had 23 July). "Refuted" rests on the replication consensus summarised on Wikipedia, not on a retraction. One
+    search found no 2026 revival of the claim. The Tom's Hardware page loaded without readable article text.
+  last_verified: '2026-11-26'
+- id: magnetic-monopole-existence
+  title: Do magnetic monopoles exist?
+  domain: physics
+  subdomain: particle physics
+  kind: problem
+  status: open
+  posed_by: Paul Dirac (quantisation argument)
+  year_posed: 1931
+  summary: Dirac showed that a single magnetic monopole would explain why electric charge is quantised, and grand
+    unified theories predict them. Searches in cosmic rays, colliders and matter have found none.
+  why_it_matters: A detection would confirm charge quantisation's origin and support grand unification.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Magnetic_monopole
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - monopole
+  - gut
+  - charge-quantisation
+  confidence: One web search on 2026-11-26 found collider limits from MoEDAL and ATLAS and no reported detection;
+    the search surfaced no dated 2025-2026 result.
+  last_verified: '2026-11-26'
+- id: matter-antimatter-asymmetry
+  title: Matter-antimatter asymmetry
+  aliases:
+  - Baryon asymmetry
+  - Baryogenesis
+  domain: physics
+  subdomain: particle physics / cosmology
+  kind: problem
+  status: open
+  posed_by: Andrei Sakharov (conditions for baryogenesis)
+  year_posed: 1967
+  summary: The observable universe contains almost no antimatter, yet the Standard Model's CP violation is many
+    orders of magnitude too small to produce the observed excess. In 2025 LHCb reported the first observation of
+    CP violation in baryon decays (Lambda-b, 5.2 sigma), which narrows but does not close the gap.
+  why_it_matters: Without a mechanism for the asymmetry, the existence of matter-dominated galaxies, stars and people
+    is unexplained.
+  events:
+  - date: '2025-03-25'
+    kind: record
+    who: LHCb collaboration
+    url: https://home.cern/news/news/physics/new-piece-matter-antimatter-puzzle
+    note: First observation of CP violation in baryon decays (Lambda-b to p K pi pi, 5.2 sigma), announced at Moriond;
+      preprint arXiv 2503.16954, published in Nature on 16 July 2025.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Baryon_asymmetry
+  - label: CERN news on LHCb baryon CP violation
+    url: https://home.cern/news/news/physics/new-piece-matter-antimatter-puzzle
+  - label: LHCb preprint (arXiv 2503.16954)
+    url: https://arxiv.org/abs/2503.16954
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - cp-violation
+  - baryogenesis
+  - lhcb
+  last_verified: '2026-11-26'
+  confidence: CERN release read 2026-11-26. One search found 2026 LHCb follow-up measurements (evidence, not observation,
+    in other Lambda-b decays), which I did not open, and nothing that changes the status.
+- id: measurement-problem
+  title: Quantum measurement problem
+  aliases:
+  - Interpretation of quantum mechanics
+  domain: physics
+  subdomain: foundations of quantum mechanics
+  kind: problem
+  status: open
+  summary: The Schrodinger equation evolves superpositions smoothly, yet every measurement gives one definite outcome.
+    Physicists still disagree on what, if anything, collapses and why. A Nature survey of more than 1,100 researchers,
+    published in July 2025, found Copenhagen the most popular view at 36%, with only 24% confident their preferred
+    interpretation is correct.
+  why_it_matters: It is the central disagreement about what quantum theory says about reality, and it shapes work
+    on quantum gravity and quantum information.
+  events:
+  - date: '2025-07-30'
+    kind: update
+    who: Nature
+    url: https://scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality
+    note: Survey for the quantum centenary; 36% Copenhagen, 15% many-worlds, 45/45 split on whether a quantum-classical
+      boundary exists.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Measurement_problem
+  - label: CERN Courier on the Nature survey
+    url: https://cerncourier.com/a/the-measurement-problem-measured/
+  - label: Scientific American
+    url: https://scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - quantum-foundations
+  - interpretation
+  confidence: Scientific American and CERN Courier reports of the survey read 2026-11-26; the Nature article itself
+    is behind a login. No search run for 2026 experimental tests of collapse models.
+  last_verified: '2026-11-26'
+- id: muon-g-2-anomaly
+  title: Muon g-2 anomaly
+  aliases:
+  - Muon anomalous magnetic moment discrepancy
+  domain: physics
+  subdomain: particle physics
+  kind: problem
+  status: partially_resolved
+  summary: For two decades the measured muon magnetic anomaly sat several sigma above the Standard Model prediction.
+    In June 2025 Fermilab published its final value at 127 ppb, and the Theory Initiative's 2025 update, which takes
+    the hadronic vacuum polarization from lattice QCD, finds no tension with it. The data-driven (e+e-) evaluations
+    disagree with each other and with the lattice value, and members of the Theory Initiative say that conflict
+    still has to be resolved.
+  why_it_matters: It was the most-cited hint of new physics in particle physics; with the discrepancy gone in the
+    lattice-based prediction, attention has moved to the conflicting e+e- hadron data.
+  events:
+  - date: '2025-05-27'
+    kind: update
+    who: Muon g-2 Theory Initiative
+    url: https://arxiv.org/abs/2505.21476
+    note: 'WP25, ''The anomalous magnetic moment of the muon in the Standard Model: an update'' (Phys. Rept. 1143,
+      1-158), uses lattice HVP and finds "no tension between the SM and experiment at the current level of precision";
+      it also says tensions among dispersive evaluations have grown.'
+  - date: '2025-06-03'
+    kind: record
+    who: Fermilab Muon g-2 collaboration
+    url: https://www.bnl.gov/newsroom/news.php?a=122457
+    note: Final measurement at 127 ppb precision, better than the 140 ppb design goal.
+  ai_involvement: none
+  links:
+  - label: Wikipedia (Muon g-2)
+    url: https://en.wikipedia.org/wiki/Muon_g-2
+  - label: CERN Courier
+    url: https://cerncourier.com/a/fermilabs-final-word-on-muon-g-2/
+  - label: Brookhaven press release
+    url: https://www.bnl.gov/newsroom/news.php?a=122457
+  - label: Theory Initiative 2025 white paper (arXiv 2505.21476)
+    url: https://arxiv.org/abs/2505.21476
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - muon
+  - g-2
+  - lattice-qcd
+  - anomaly
+  confidence: 'White paper abstract, Brookhaven release and CERN Courier report read 2026-11-26. Status changed
+    from resolved to partially_resolved: CERN Courier describes the anomaly as "severely undermined, but not yet
+    definitively resolved", and Theory Initiative chair Aida El-Khadra says "There still are puzzles to resolve".
+    One search found continuing 2026 work on the lattice and e+e- inputs and no new consensus value.'
+  last_verified: '2026-11-26'
+- id: neutrino-majorana-nature
+  title: Are neutrinos Majorana particles?
+  aliases:
+  - Neutrinoless double beta decay
+  - Dirac or Majorana neutrino
+  domain: physics
+  subdomain: neutrino physics
+  kind: problem
+  status: open
+  summary: If the neutrino is its own antiparticle, some nuclei should undergo neutrinoless double beta decay. No
+    experiment has seen it. KamLAND-Zen's full dataset sets a 136Xe half-life limit above 3.8e26 years (PRL, December
+    2025), and LEGEND-200's first 76Ge results give a combined germanium limit above 1.9e26 years (PRL, January
+    2026).
+  why_it_matters: A detection would show lepton number is violated, a key ingredient in leptogenesis explanations
+    of the matter-antimatter asymmetry.
+  events:
+  - date: '2025-05-15'
+    kind: preprint
+    who: LEGEND collaboration
+    url: https://arxiv.org/abs/2505.10440
+    note: LEGEND-200 first results from 61 kg yr (arXiv 2505.10440); combined with GERDA and the Majorana Demonstrator,
+      T1/2 > 1.9e26 yr and effective Majorana mass below 75-200 meV. Published as Phys. Rev. Lett. 136, 022701 (2026).
+  - date: 2025-12
+    kind: update
+    who: KamLAND-Zen collaboration
+    url: https://journals.aps.org/prl/pdf/10.1103/jkf6-48j8
+    note: 'Complete dataset: T1/2 > 3.8e26 yr; effective Majorana mass below 28-122 meV (Phys. Rev. Lett. 135, 262501).'
+  ai_involvement: none
+  links:
+  - label: Wikipedia (neutrino mass)
+    url: https://en.wikipedia.org/wiki/Neutrino_mass
+  - label: KamLAND-Zen PRL
+    url: https://journals.aps.org/prl/pdf/10.1103/jkf6-48j8
+  - label: LEGEND-200 first results (arXiv 2505.10440)
+    url: https://arxiv.org/abs/2505.10440
+  - label: KamLAND-Zen complete dataset (arXiv 2406.11438)
+    url: https://arxiv.org/abs/2406.11438
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - neutrino
+  - majorana
+  - double-beta-decay
+  - lepton-number
+  confidence: KamLAND-Zen and LEGEND-200 arXiv pages and a repository record of the LEGEND PRL paper read 2026-11-26.
+    One search found no newer limits in 2026; CUPID and nEXO were not searched separately. The December 2025 month
+    for the KamLAND-Zen PRL is from a search summary.
+  last_verified: '2026-11-26'
+- id: neutrino-mass-ordering
+  title: Neutrino mass ordering
+  aliases:
+  - Neutrino mass hierarchy
+  domain: physics
+  subdomain: neutrino physics
+  kind: problem
+  status: open
+  summary: Oscillation experiments measure the differences between neutrino masses squared but not yet whether the
+    third mass state is heaviest (normal ordering) or lightest (inverted). JUNO in China began taking data in August
+    2025 and published its first oscillation measurements in Nature in June 2026, without yet reporting on the ordering.
+  why_it_matters: The ordering sets the target sensitivity for neutrinoless double beta decay searches and constrains
+    models of neutrino mass.
+  events:
+  - date: '2025-11-19'
+    kind: update
+    who: JUNO collaboration
+    url: https://www.gsi.de/en/start/news/details/2025/11/19/juno-experiment-first-data
+    note: First results from 59 days of data (26 August to 2 November 2025) improve theta12 and delta-m2-21 precision
+      by a factor of 1.6 over all earlier experiments combined.
+  - date: '2026-06-10'
+    kind: update
+    who: JUNO collaboration
+    url: https://english.cas.cn/newsroom/headlines/202606/t20260611_1161560.shtml
+    note: '''Measurement of reactor neutrino oscillation with the first JUNO data'' published in Nature; no mass-ordering
+      determination yet.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Neutrino_mass_hierarchy
+  - label: JUNO first results (GSI)
+    url: https://www.gsi.de/en/start/news/details/2025/11/19/juno-experiment-first-data
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - neutrino
+  - juno
+  - oscillations
+  last_verified: '2026-11-26'
+  confidence: GSI and Chinese Academy of Sciences releases read 2026-11-26. One search found no mass-ordering result
+    from the JUNO collaboration; it returned outside analyses reporting a preference of about 2 sigma for normal
+    ordering, which I did not open.
+- id: neutron-lifetime-puzzle
+  title: Neutron lifetime puzzle
+  aliases:
+  - Beam-bottle discrepancy
+  domain: physics
+  subdomain: nuclear / particle physics
+  kind: problem
+  status: open
+  summary: Neutron lifetimes measured by counting decay protons in a beam average about 888 s, while trapping ultracold
+    neutrons in bottles gives about 878 s, a gap near 5 sigma. A September 2025 workshop at PSI brought all operating
+    experiments together; most participants favour unaccounted systematics, though exotic explanations are still
+    proposed.
+  why_it_matters: The lifetime feeds Big Bang nucleosynthesis and tests of CKM unitarity.
+  events:
+  - date: '2025-09-13'
+    kind: update
+    who: PSI workshop
+    url: https://cerncourier.com/a/the-beam-bottle-debate-at-psi/
+    note: Representatives of all current lifetime experiments discussed the tension; no resolution.
+  ai_involvement: none
+  links:
+  - label: Wikipedia (free neutron decay)
+    url: https://en.wikipedia.org/wiki/Free_neutron_decay#Neutron_lifetime_puzzle
+  - label: CERN Courier
+    url: https://cerncourier.com/a/the-beam-bottle-debate-at-psi/
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - neutron
+  - lifetime
+  - precision-measurement
+  last_verified: '2026-11-26'
+  confidence: 'CERN Courier report (published 14 January 2026) read 2026-11-26: workshop on 13 September 2025 with
+    about 40 participants, beam average 888.1 +/- 2.0 s, bottle average 877.8 +/- 0.3 s. The "most participants
+    favour systematics" wording is the entry''s reading of that report. One search found no new 2026 lifetime measurement.'
+- id: proton-decay
+  title: Proton decay
+  domain: physics
+  subdomain: particle physics
+  kind: problem
+  status: open
+  summary: Grand unified theories predict that protons decay, with lifetimes beyond 1e34 years. Super-Kamiokande
+    and earlier experiments have seen no decay, ruling out the simplest models; Hyper-Kamiokande and DUNE aim to
+    push the limits further.
+  why_it_matters: Observing it would be direct evidence for grand unification and for baryon number violation.
+  events:
+  - date: '2026-04-13'
+    kind: update
+    who: Super-Kamiokande Collaboration
+    url: https://arxiv.org/abs/2604.10975
+    note: 'arXiv:2604.10975: first Super-Kamiokande search for decays to a charged antilepton and two neutral pions
+      in 0.401 megaton-years of data found no signal and set lifetime limits of 7.2e33 years (e+ mode) and 4.5e33
+      years (μ+ mode) at 90% confidence.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Proton_decay
+  - label: Grand Unified Theory (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Grand_Unified_Theory
+  - label: Super-Kamiokande 2026 search (arXiv:2604.10975)
+    url: https://arxiv.org/abs/2604.10975
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - gut
+  - baryon-number
+  - super-kamiokande
+  confidence: One web search on 2026-11-26 and the arXiv abstract read. Super-Kamiokande published new null results
+    in 2026; no decay has been observed.
+  last_verified: '2026-11-26'
+- id: proton-radius-puzzle
+  title: Proton radius puzzle
+  domain: physics
+  subdomain: atomic and nuclear physics
+  kind: problem
+  status: resolved
+  posed_by: CREMA collaboration (muonic hydrogen measurement)
+  year_posed: 2010
+  summary: In 2010 muonic hydrogen gave a proton radius about 4% smaller than electron scattering and hydrogen spectroscopy,
+    a gap of several sigma. Later scattering and hydrogen measurements moved to the small value, and the Particle
+    Data Group wrote in 2022 that the puzzle appears to be resolved. A February 2026 Nature paper from the Max Planck
+    Institute of Quantum Optics on the hydrogen 2s-6p transition gave 0.8406(15) fm, in agreement with muonic hydrogen.
+  why_it_matters: The puzzle had raised the possibility that muons and electrons interact differently with protons.
+  events:
+  - date: '2019'
+    kind: partial
+    who: Bezginov et al.; Xiong et al. (PRad)
+    url: https://en.wikipedia.org/wiki/Proton_radius_puzzle
+    note: Lamb shift (0.833 fm) and low-Q2 scattering results agree with the small radius.
+  - date: '2022'
+    kind: accepted
+    who: Particle Data Group
+    url: https://en.wikipedia.org/wiki/Proton_radius_puzzle
+    note: Particle Data Group consensus value 0.8409(4) fm, with the statement that the puzzle appears to be resolved
+      (as cited on Wikipedia).
+  - date: '2026-02-11'
+    kind: update
+    who: Maisenbacher et al. (MPQ)
+    url: https://prisma.uni-mainz.de/en/2026/03/11/standard-model-of-particle-physics-tested-to-a-trillionth-of-a-percent-accuracy/
+    note: '''Sub-part-per-trillion test of the Standard Model with atomic hydrogen'' (Nature): hydrogen spectroscopy
+      gives 0.8406(15) fm; the Mainz release says a discrepancy between electronic and muonic hydrogen can now be
+      ruled out.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Proton_radius_puzzle
+  - label: PRISMA+ press release (2026)
+    url: https://prisma.uni-mainz.de/en/2026/03/11/standard-model-of-particle-physics-tested-to-a-trillionth-of-a-percent-accuracy/
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - proton
+  - muonic-hydrogen
+  - spectroscopy
+  - resolved-2026
+  confidence: Wikipedia article and the Mainz PRISMA+ release read 2026-11-26. The "final nail in the coffin" quotation
+    in the earlier entry does not appear in the release and was removed. "Resolved" rests on the PDG 2022 statement
+    as quoted on Wikipedia. Why older hydrogen spectroscopy gave larger values is not fully explained. No search
+    was run for 2026 dissent or new scattering results (MUSE, PRad-II).
+  last_verified: '2026-11-26'
+- id: proton-spin-crisis
+  title: Proton spin crisis
+  aliases:
+  - Proton spin puzzle
+  domain: physics
+  subdomain: nuclear physics / QCD
+  kind: problem
+  status: open
+  posed_by: European Muon Collaboration
+  year_posed: 1987
+  summary: Quark spins account for only about a third of the proton's spin. The remainder must come from gluon spin
+    and the orbital motion of quarks and gluons, but how it divides is not yet measured; the Electron-Ion Collider
+    is designed in part to answer this.
+  why_it_matters: It is a basic test of whether QCD's description of the proton's internal structure is complete.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Proton_spin_crisis
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - proton
+  - qcd
+  - spin
+  confidence: One web search on 2026-11-26 found no 2025-2026 result that settles the decomposition; the most recent
+    item was a 2024 analysis favouring positive gluon spin. Electron-Ion Collider schedule not checked.
+  last_verified: '2026-11-26'
+- id: quantum-gravity
+  title: Quantum gravity
+  aliases:
+  - Theory of quantum gravity
+  - Unification of general relativity and quantum mechanics
+  domain: physics
+  subdomain: theoretical physics
+  kind: problem
+  status: open
+  summary: General relativity and quantum field theory each work in their own regime, but no accepted theory combines
+    them. Candidates such as string theory and loop quantum gravity exist, yet none has made a tested prediction
+    that the other theories do not.
+  why_it_matters: A working theory is needed to describe black hole interiors, the Big Bang and any regime where
+    both gravity and quantum effects are strong.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Quantum_gravity
+  - label: Problem of time (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Problem_of_time
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - quantum-gravity
+  - general-relativity
+  - string-theory
+  confidence: Long-standing open problem; Wikipedia links load (2026-11-26). One search for 2026 laboratory tests
+    found no reported detection of gravity-induced entanglement, only proposals and preparatory experiments, which
+    I did not open.
+  last_verified: '2026-11-26'
+- id: room-temperature-superconductivity
+  title: Room-temperature superconductor at ambient pressure
+  domain: physics
+  subdomain: condensed matter
+  kind: problem
+  status: open
+  summary: No material is known to superconduct at room temperature and ordinary pressure. Hydrides superconduct
+    near room temperature only at megabar pressures, and the high-profile ambient-condition claims of 2020-2023
+    (Dias's hydrides, LK-99) were retracted or refuted.
+  why_it_matters: Such a material would transform power transmission, magnets and electronics.
+  events:
+  - date: 2023-11
+    kind: retracted
+    who: Ranga Dias et al.
+    url: https://phys.org/news/2023-11-room-temperature-superconductor-retracted-nature.html
+    note: Nature retracted the lutetium hydride paper; a 2020 Dias Nature paper had been retracted in 2022.
+  - date: '2026-03-09'
+    kind: update
+    who: Prasankumar et al.
+    url: https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    note: 'PNAS perspective ''The path to room-temperature superconductivity: A programmatic approach'' proposes
+      a search strategy; no verified material.'
+  - date: '2026-03-10'
+    kind: record
+    who: Liangzi Deng, Paul C. W. Chu and colleagues (University of Houston)
+    url: https://www.uh.edu/news-events/stories/2026/march/03102026-ambient-pressure-superconductivity-record.php
+    note: Ambient-pressure Tc record of 151 K by pressure quenching, up from 133 K; paper published in PNAS on 9
+      March 2026.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Room-temperature_superconductor
+  - label: University of Houston release
+    url: https://www.uh.edu/news-events/stories/2026/march/03102026-ambient-pressure-superconductivity-record.php
+  - label: Physics World on the LK-99 claim
+    url: https://physicsworld.com/a/have-scientists-in-korea-discovered-the-first-room-temperature-ambient-pressure-superconductor/
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - superconductivity
+  - materials
+  - retractions
+  - materials-discovery
+  last_verified: '2026-11-26'
+  confidence: University of Houston release and Wikipedia article read 2026-11-26; the release confirms Paul Chu
+    as senior author and Liangzi Deng as lead author. Wikipedia names the 151 K material as Hg-1223; the release
+    text I read did not name it. The phys.org and Physics World links refuse automated fetches, and the exact date
+    of the 2023 retraction was not re-checked. One search found no 2026 room-temperature ambient-pressure claim.
+- id: short-baseline-neutrino-anomalies
+  title: Short-baseline neutrino anomalies and sterile neutrinos
+  aliases:
+  - LSND anomaly
+  - MiniBooNE excess
+  - Gallium anomaly
+  domain: physics
+  subdomain: neutrino physics
+  kind: problem
+  status: open
+  summary: LSND, MiniBooNE and gallium source experiments saw excesses that a fourth, sterile neutrino could explain.
+    In December 2025 MicroBooNE, using two beams, excluded the simplest single sterile neutrino at 95% confidence,
+    and in 2026 ICARUS reported no muon-neutrino disappearance in its first oscillation search. The original excesses
+    still lack an explanation.
+  why_it_matters: A sterile neutrino would be the first particle beyond the Standard Model found in the lab.
+  events:
+  - date: '2025-12-03'
+    kind: update
+    who: MicroBooNE collaboration
+    url: https://news.fnal.gov/2025/12/microboone-finds-no-evidence-for-a-sterile-neutrino/
+    note: Nature 648, 64-69; simplest 3+1 sterile neutrino excluded at 95% CL using about 60% of the data from two
+      beams.
+  - date: '2026-04-15'
+    kind: update
+    who: ICARUS collaboration
+    url: https://news.fnal.gov/2026/04/icarus-experiment-marks-major-milestone-in-first-neutrino-science-results/
+    note: First oscillation search (2022-2023 data, arXiv 2603.22557) finds no muon-neutrino disappearance and sets
+      90% CL limits on the 3+1 model.
+  ai_involvement: none
+  links:
+  - label: Fermilab press release
+    url: https://news.fnal.gov/2025/12/microboone-finds-no-evidence-for-a-sterile-neutrino/
+  - label: Gallium anomaly (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Soviet%E2%80%93American_Gallium_Experiment#Gallium_anomaly
+  - label: Fermilab release on ICARUS first results (April 2026)
+    url: https://news.fnal.gov/2026/04/icarus-experiment-marks-major-milestone-in-first-neutrino-science-results/
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - neutrino
+  - sterile-neutrino
+  - microboone
+  last_verified: '2026-11-26'
+  confidence: Both Fermilab releases read 2026-11-26. One search found no 2026 result on the gallium anomaly and
+    no published SBND oscillation result.
+- id: sonoluminescence-mechanism
+  title: Mechanism of sonoluminescence
+  domain: physics
+  subdomain: fluid dynamics / atomic physics
+  kind: problem
+  status: open
+  summary: Collapsing bubbles driven by sound in a liquid emit brief flashes of light. The collapse heats the gas
+    to thousands of kelvin, but the exact emission mechanism (thermal bremsstrahlung, plasma or other) and peak
+    temperatures are still debated.
+  why_it_matters: It is an extreme, table-top energy-focusing process whose physics is not settled.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Sonoluminescence
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - bubbles
+  - light-emission
+  - acoustics
+  confidence: One web search on 2026-11-26 found no 2025-2026 study that settles the emission mechanism.
+  last_verified: '2026-11-26'
+- id: strong-cp-problem
+  title: Strong CP problem
+  aliases:
+  - Theta problem
+  - Axion problem
+  domain: physics
+  subdomain: particle physics
+  kind: problem
+  status: open
+  summary: QCD allows a CP-violating parameter theta, but neutron electric dipole moment limits require it to be
+    below about 1e-10. The leading explanation is a Peccei-Quinn symmetry that predicts the axion, which haloscopes
+    such as ADMX are scanning for; none has been found.
+  why_it_matters: The axion solution would also supply a dark matter candidate, linking two open problems.
+  events:
+  - date: 2025-03
+    kind: update
+    who: ADMX collaboration
+    url: https://eprints.whiterose.ac.uk/id/eprint/225108/1/PhysRevLett.134.111002.pdf
+    note: Phys. Rev. Lett. 134, 111002 excludes DFSZ axion dark matter between 3.27 and 3.34 micro-eV at 90% CL.
+  - date: 2025-11
+    kind: update
+    who: ADMX collaboration
+    url: https://arxiv.org/abs/2504.07279
+    note: 'Phys. Rev. Lett. 135, 191001: search over 1.10-1.31 GHz (about 4.5-5.4 micro-eV) with extended KSVZ sensitivity;
+      no axion found.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Strong_CP_problem
+  - label: Axion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Axion
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - qcd
+  - axion
+  - cp-violation
+  last_verified: '2026-11-26'
+  confidence: Both ADMX arXiv pages read 2026-11-26; the second run reached KSVZ, not DFSZ, sensitivity. The November
+    2025 month of the second paper is inferred from its PRL volume and was not confirmed. One search found no 2026
+    ADMX result; neutron EDM experiments were not searched separately.
+- id: topological-qubit-majorana-zero-modes
+  title: Topological qubit from Majorana zero modes
+  aliases:
+  - Microsoft Majorana 1
+  domain: physics
+  subdomain: quantum information / condensed matter
+  kind: problem
+  status: claimed
+  summary: Majorana zero modes in superconductor-semiconductor nanowires could store qubits protected from local
+    noise. In February 2025 Microsoft announced a 'topological qubit' chip, Majorana 1; Nature's editors noted that
+    the accompanying paper does not show evidence of Majorana zero modes, and critics dispute the company's topological
+    gap protocol. In June 2026 Microsoft announced Majorana 2 in a preprint, and Nature published a critique by
+    Henry Legg alongside Microsoft's reply. Microsoft says it stands by its results.
+  why_it_matters: A working topological qubit would cut error-correction overhead and is Microsoft's whole route
+    to quantum computing.
+  events:
+  - date: '2025-02-19'
+    kind: claim
+    who: Microsoft
+    url: https://physicsworld.com/a/experts-weigh-in-on-microsofts-topological-qubit-claim/
+    note: Majorana 1 announcement. The accompanying Nature paper reports a parity measurement in InAs-Al devices;
+      its authors write that the measurements do not by themselves determine whether the detected states are topological.
+  - date: '2025-03-18'
+    kind: update
+    who: Chetan Nayak (Microsoft)
+    url: https://www.sciencenews.org/article/microsoft-topological-quantum-majorana
+    note: Chetan Nayak presented further data at the APS Global Physics Summit in Anaheim; Science News reported
+      that most physicists it interviewed were unconvinced, while Sankar Das Sarma said he was persuaded by the
+      earlier data.
+  - date: '2026-06-02'
+    kind: claim
+    who: Microsoft
+    url: https://www.scientificamerican.com/article/microsofts-upgraded-majorana-quantum-computing-chip-fizzles-with-physicists/
+    note: Majorana 2 announced in a preprint that had not been peer reviewed, with lead in place of aluminium as
+      the superconductor and a 2029 target for practical quantum computing; Henry Legg and Sergey Frolov told Scientific
+      American they were not persuaded.
+  - date: '2026-06-24'
+    kind: update
+    who: Henry Legg (University of St Andrews); Microsoft
+    url: https://www.scientificamerican.com/article/top-quantum-computer-expert-claims-microsofts-topological-qubit-doesnt-hold-up/
+    note: 'Nature published Legg''s Matters Arising comment ''On the robustness of topological gap detection via
+      transport'', arguing that the topological gap protocol is flawed, together with Microsoft''s reply. Chetan
+      Nayak: ''We stand by our results and our roadmap.'''
+  ai_involvement: none
+  links:
+  - label: Science News (March 2025)
+    url: https://www.sciencenews.org/article/microsoft-topological-quantum-majorana
+  - label: APS Physics commentary
+    url: https://physics.aps.org/articles/pdf/10.1103/Physics.18.68
+  - label: Scientific American on the Nature critique (June 2026)
+    url: https://www.scientificamerican.com/article/top-quantum-computer-expert-claims-microsofts-topological-qubit-doesnt-hold-up/
+  - label: Majorana 1 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Majorana_1
+  - label: Topological quantum computer (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Topological_quantum_computer
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - majorana
+  - topological-quantum-computing
+  - microsoft
+  confidence: 'Read on 2026-11-26: Science News, two Scientific American articles, Computerworld, The Register and
+    the Wikipedia Majorana 1 article; one web search. The announcement date (19 February 2025) is from the Microsoft
+    and Reuters citations on Wikipedia. Sources did not agree on which Microsoft paper the Nature comment formally
+    addresses, so the entry does not say. The remark about Nature''s editors is from the paper''s published peer-review
+    file as I recall it, not re-read today.'
+  last_verified: '2026-11-26'
+- id: turbulence-physical-theory
+  title: Physical theory of turbulence
+  aliases:
+  - Turbulence problem
+  domain: physics
+  subdomain: fluid dynamics
+  kind: problem
+  status: open
+  summary: There is no first-principles theory that predicts turbulent statistics such as intermittency and anomalous
+    scaling from the fluid equations. Engineers rely on empirical closures and simulations; the mathematical side
+    (Navier-Stokes regularity) is a separate Millennium problem.
+  why_it_matters: Turbulence governs drag, mixing, weather, combustion and plasma confinement.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Turbulence
+  - label: Magnetohydrodynamic turbulence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Magnetohydrodynamic_turbulence
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - fluids
+  - turbulence
+  - statistical-physics
+  confidence: One web search on 2026-11-26 found 2026 work on anomalous scaling in simplified shell models and no
+    first-principles derivation for the Navier-Stokes equations.
+  last_verified: '2026-11-26'
+- id: w-boson-mass-anomaly
+  title: W boson mass anomaly
+  aliases:
+  - CDF W mass discrepancy
+  domain: physics
+  subdomain: particle physics
+  kind: problem
+  status: refuted
+  posed_by: CDF collaboration
+  year_posed: 2022
+  summary: In 2022 CDF reported a W mass of 80,433.5 +/- 9.4 MeV, about 7 sigma above the Standard Model. CMS reported
+    80,360.2 +/- 9.9 MeV in September 2024 (published in Nature in April 2026), matching the Standard Model and
+    other LHC values. The Particle Data Group's May 2026 review leaves the CDF value out of its world average of
+    80,362.5 +/- 7.7 MeV. CDF has not withdrawn its result, and why it differs is not explained.
+  why_it_matters: A confirmed shift would have signalled new particles in electroweak loops.
+  events:
+  - date: 2022-04
+    kind: claim
+    who: CDF collaboration
+    url: https://cerncourier.com/a/w-mass-snaps-back/
+    note: 80,433.5 +/- 9.4 MeV from the full Run II dataset.
+  - date: '2024-09-17'
+    kind: refuted
+    who: CMS collaboration
+    url: https://news.fnal.gov/2024/09/new-results-from-the-cms-experiment-put-w-boson-mass-mystery-to-rest/
+    note: 80,360.2 +/- 9.9 MeV, consistent with the Standard Model.
+  - date: '2026-04-08'
+    kind: update
+    who: CMS collaboration
+    url: https://news.mit.edu/index%2Ephp/2026/physicists-report-mass-fundamental-w-boson-particle-0408
+    note: CMS measurement published in Nature ('High-precision measurement of the W boson mass with the CMS experiment');
+      CMS physicists quoted as saying more data and analysis are still needed.
+  - date: 2026-05
+    kind: update
+    who: LHC-TeV W-mass Working Group; Particle Data Group
+    url: https://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-w-mass.pdf
+    note: 'Updated LHC-TeV working group combination: all measurements together are compatible at only 0.06%; without
+      CDF Run II compatibility is 96.9%, giving 80,362.5 +/- 7.7 MeV, which the PDG quotes as the world average.'
+  ai_involvement: none
+  links:
+  - label: CERN Courier
+    url: https://cerncourier.com/a/w-mass-snaps-back/
+  - label: Fermilab news
+    url: https://news.fnal.gov/2024/09/new-results-from-the-cms-experiment-put-w-boson-mass-mystery-to-rest/
+  - label: 'PDG 2026 review: Mass and Width of the W Boson'
+    url: https://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-w-mass.pdf
+  - label: MIT News on the CMS Nature paper (April 2026)
+    url: https://news.mit.edu/index%2Ephp/2026/physicists-report-mass-fundamental-w-boson-particle-0408
+  in_catalogs: []
+  tags:
+  - w-boson
+  - electroweak
+  - anomaly
+  confidence: PDG 2026 review (PDF text), MIT News, Fermilab and CERN Courier reports read 2026-11-26. "Refuted"
+    here means the PDG world average excludes the CDF value as incompatible with the other measurements; it is not
+    a retraction, and CERN Courier quotes a theorist saying "I would not call this 'case closed'". No new CDF statement
+    was found.
+  last_verified: '2026-11-26'
+- id: x17-anomaly
+  title: X17 anomaly
+  aliases:
+  - ATOMKI anomaly
+  domain: physics
+  subdomain: nuclear / particle physics
+  kind: problem
+  status: open
+  posed_by: ATOMKI group (Krasznahorkay et al.)
+  year_posed: 2016
+  summary: The ATOMKI group reported an excess in electron-positron pairs from excited beryllium, helium and carbon
+    nuclei, which they interpreted as a new 17 MeV boson. In 2025 MEG II repeated the beryllium measurement and
+    found no signal, which disfavours but does not exclude the claim. PADME at Frascati scanned the resonance region
+    with positrons and reported an excess near 16.90 MeV of about 2 sigma globally, not significant, and set coupling
+    limits.
+  why_it_matters: A new light boson would point to a fifth force or a dark sector.
+  events:
+  - date: 2025-07
+    kind: update
+    who: MEG II collaboration
+    url: https://cerncourier.com/a/mixed-signals-from-x17/
+    note: No X17 signal in the lithium-to-beryllium transition; branching-ratio limit 1.2e-5 at 90% CL (Eur. Phys.
+      J. C 85, 763). Disfavours but does not rule out the ATOMKI result.
+  - date: 2025-11
+    kind: update
+    who: PADME collaboration
+    url: https://arxiv.org/abs/2505.24797
+    note: 'Run III result (JHEP 11 (2025) 007; preprint 30 May 2025): largest deviation at 16.90 MeV with a global
+      significance of about 2 sigma (2.5 sigma local).'
+  ai_involvement: none
+  links:
+  - label: PADME Run III paper (arXiv 2505.24797)
+    url: https://arxiv.org/abs/2505.24797
+  - label: Outside combined analysis (arXiv 2504.11439)
+    url: https://arxiv.org/pdf/2504.11439
+  - label: 'CERN Courier: Mixed signals from X17'
+    url: https://cerncourier.com/a/mixed-signals-from-x17/
+  in_catalogs: []
+  tags:
+  - x17
+  - fifth-force
+  - dark-sector
+  confidence: PADME arXiv page and CERN Courier report (9 September 2025) read 2026-11-26; arXiv 2505.24797 is confirmed
+    as the PADME paper. One search found no 2026 results from PADME, MEG II or ATOMKI.
+  last_verified: '2026-11-26'
+- id: yang-mills-mass-gap
+  title: Yang-Mills existence and mass gap
+  domain: physics
+  subdomain: mathematical physics / quantum field theory
+  kind: problem
+  status: under_review
+  posed_by: Clay Mathematics Institute (Millennium Prize Problems)
+  year_posed: 2000
+  summary: Prove that quantum Yang-Mills theory exists rigorously on four-dimensional space for any compact simple
+    gauge group and has a positive mass gap. On 26 October 2026 OpenAI announced an AI-generated, Lean-formalised
+    proof of existence only. A shepherding committee chaired by David Gross wrote on 9 November that its validation
+    shows the submission 'proves the existence of pure Yang-Mills theory according to the problem statements which
+    are standard in physics and mathematics'. The committee also states that the submission proves neither a mass
+    gap nor uniqueness of the infinite-volume limit, so the prize problem is open. No statement on the claim from
+    the Clay Mathematics Institute was found.
+  why_it_matters: It would put the theory behind the strong and weak forces on a rigorous footing and explain why
+    gluons form massive bound states.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Clay Mathematics Institute
+    active: true
+    deadline: null
+    conditions: Requires both existence and the mass gap; publication, two years of acceptance, then CMI review.
+  events:
+  - date: '2026-10-26'
+    kind: claim
+    who: OpenAI
+    ai_involved: true
+    url: https://openai.com/index/building-scientific-understanding-with-academic-communities/
+    note: Announced a model-generated existence proof for four-dimensional gauge theories including pure Yang-Mills,
+      to be shepherded by a group led by David Gross. OpenAI dates the natural-language Yang-Mills proof to 9 September
+      2026 and its Lean formalization to 16 October. The mass gap is not claimed.
+  - date: '2026-10-27'
+    kind: formalized
+    who: OpenAI
+    ai_involved: true
+    url: https://github.com/yang-mills-group/OpenAI-YM-20261028
+    note: The committee received OpenAI's Lean formalization of pure Yang-Mills existence. The committee's third
+      statement and the archive name give 28 October; its later submission-dates page records receipt on 27 October.
+  - date: '2026-11-09'
+    kind: update
+    who: Michael R. Douglas, David J. Gross (chair), Arthur Jaffe, Igor R. Klebanov, Nikita Nekrasov
+    url: https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf
+    note: Third committee statement, announcing publication the next day of the Lean code and of a validation document
+      'which summarizes the results and our checks of this submission, specifically that it proves the existence
+      of pure Yang-Mills theory according to the problem statements which are standard in physics and mathematics'.
+  - date: '2026-11-10'
+    kind: update
+    who: Yang-Mills group (shepherding committee)
+    url: https://github.com/yang-mills-group/YM
+    note: 'Assessment 1 published. The repository summary reads: ''In our opinion, this submission proves that a
+      relativistic quantum field theory satisfying the Wightman axioms can be constructed as a scaling limit of
+      four-dimensional Wilson lattice gauge theory for any simple compact gauge group. It does not prove that the
+      infinite-volume limit is unique or that there is a mass gap.'''
+  - date: '2026-11-25'
+    kind: update
+    who: Yang-Mills group (shepherding committee)
+    url: https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf
+    note: November assessment of OpenAI's 4 November submission, which adds matching to a perturbative reference
+      at every finite order. The group writes that agreement of that reference with conventional Yang-Mills perturbation
+      theory 'remains under review; human review so far is limited', and that neither release establishes a mass
+      gap. The repository also lists a submission by Alpöge and Sussman dated 15 November as work in progress.
+  ai_involvement: primary
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap
+  - label: OpenAI announcement (26 October 2026)
+    url: https://openai.com/index/building-scientific-understanding-with-academic-communities/
+  - label: Shepherding committee 3rd statement (KITP)
+    url: https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf
+  - label: Committee results repository
+    url: https://github.com/yang-mills-group/YM
+  - label: Committee validation document
+    url: https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf
+  - label: Clay problem page
+    url: https://www.claymath.org/millennium/yang-mills-the-maths-gap/
+  in_catalogs:
+  - clay-millennium
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-math
+  tags:
+  - millennium
+  - quantum-field-theory
+  - lean
+  - ai-proof
+  - gauge-theory
+  confidence: 'Read on 2026-11-26: OpenAI''s announcement (dated 26 October 2026), the committee''s third statement
+    (one page, dated 9 November 2026, wording quoted exactly), the committee''s repository README, submission-dates
+    page and November assessment, and the README of the submitted Lean archive. I did not read assessment-1.pdf
+    itself or check any Lean. The committee''s opinion is not a journal acceptance or a Clay ruling; one web search
+    found no Clay statement on this claim.'
+  last_verified: '2026-11-26'

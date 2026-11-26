@@ -1,0 +1,1380 @@
+- id: ansari-x-prize
+  title: Ansari X Prize
+  domain: astronomy-space
+  subdomain: private spaceflight
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation
+  year_posed: 1996
+  summary: A $10M prize for the first non-government team to fly a reusable crewed vehicle to 100 km twice within
+    two weeks. The X Prize was created in 1996 and renamed in May 2004 after a donation from Anousheh and Amir Ansari.
+    Mojave Aerospace Ventures, the Burt Rutan and Paul Allen team, won it on 4 October 2004 with SpaceShipOne.
+  why_it_matters: It is the standard example used to argue that inducement prizes can start an industry.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: XPRIZE Foundation, funded by Anousheh and Amir Ansari
+    active: false
+    url: https://www.xprize.org/prizes/ansari
+  events:
+  - date: 1996-05
+    kind: launched
+    who: X Prize Foundation
+    url: https://en.wikipedia.org/wiki/Ansari_X_Prize
+    note: X Prize created; renamed the Ansari X Prize on 6 May 2004.
+  - date: '2004-10-04'
+    kind: award
+    who: Mojave Aerospace Ventures (Scaled Composites)
+    url: https://www.xprize.org/prizes/ansari
+    note: SpaceShipOne's second qualifying flight (112 km) won the prize; the first flew on 29 September 2004.
+  - date: '2004-11-06'
+    kind: award
+    who: Mojave Aerospace Ventures
+    url: https://en.wikipedia.org/wiki/Ansari_X_Prize
+    note: Prize formally presented.
+  ai_involvement: none
+  links:
+  - label: XPRIZE prize page
+    url: https://www.xprize.org/prizes/ansari
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Ansari_X_Prize
+  - label: AI Impacts, outcomes of inducement prizes
+    url: https://aiimpacts.org/outcomes-of-inducement-prizes/
+  in_catalogs:
+  - wikipedia-challenge-awards
+  - ai-impacts-inducement-prizes
+  - xprize
+  tags:
+  - spaceflight
+  - historical
+  - xprize
+  - suborbital
+  - prize
+  last_verified: '2026-11-26'
+  confidence: 'XPRIZE page and Wikipedia read 2026-11-26: $10M purse, 1996 launch, 4 October 2004 win and 6 November
+    2004 presentation confirmed. The earlier figure for Paul Allen''s spending was on neither page and was removed.'
+- id: base-11-space-challenge
+  title: Base 11 Space Challenge
+  domain: astronomy-space
+  subdomain: student rocketry
+  kind: challenge
+  status: prize_closed
+  posed_by: Base 11 (National Rocketry League)
+  year_posed: 2018
+  summary: A prize of more than $1M (total purse $1.15M), hosted on HeroX, for the first student-led university
+    team to design, build and launch a liquid-fuelled single-stage rocket to 100 km by 30 December 2021. No team
+    launched by the deadline and no grand prize was awarded. A November 2022 HeroX update says the challenge has
+    officially concluded but that the money remains available to a university team that reaches the Karman line.
+  why_it_matters: It set students a target that only well-funded companies had reached.
+  prize:
+    amount: 1000000
+    amount_paid: 0
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Base 11
+    active: false
+    deadline: '2021-12-30'
+    url: https://herox.com/spacechallenge
+    conditions: Grand prize of $1M+ within a total purse of $1.15M. HeroX lists the challenge as closed; a November
+      2022 update says the money is still on offer outside the original format.
+  ai_involvement: none
+  links:
+  - label: Base 11 Space Challenge site
+    url: https://base11spacechallenge.org/
+  - label: HeroX page
+    url: https://herox.com/spacechallenge
+  - label: SpaceQ on how the challenge ended (2022)
+    url: https://spaceq.ca/base-11-space-challenge-succumbs-to-pandemic-questions-linger/
+  in_catalogs:
+  - herox
+  tags:
+  - rocketry
+  - students
+  - karman-line
+  confidence: HeroX page, Base 11 site and SpaceQ article read 2026-11-26; one search found no report of any team
+    winning. Whether the post-2022 standing offer is still honoured was not confirmed, so the status stays prize_closed
+    on the strength of the HeroX page.
+  last_verified: '2026-11-26'
+  events:
+  - date: 2021-04
+    kind: award
+    who: Base 11
+    url: https://herox.com/spacechallenge
+    note: 'Phase 2 results announced, with no cash prizes: Space Concordia first, MASA (University of Michigan)
+      second, UBC Rocket third.'
+  - date: '2022-01-17'
+    kind: update
+    who: Craig Bamford (SpaceQ)
+    url: https://spaceq.ca/base-11-space-challenge-succumbs-to-pandemic-questions-linger/
+    note: SpaceQ reports that no team met the December 2021 deadline and that Base 11 made no public statement on
+      the outcome.
+  - date: 2022-11
+    kind: closed
+    who: Base 11
+    url: https://herox.com/spacechallenge
+    note: 'HeroX update: the challenge "has officially concluded", with the prize money still offered to the first
+      university team to reach the Karman line.'
+- id: black-hole-information-paradox
+  title: Black hole information paradox
+  domain: astronomy-space
+  subdomain: quantum gravity / black hole physics
+  kind: problem
+  status: open
+  posed_by: Stephen Hawking
+  year_posed: 1976
+  summary: Hawking radiation appears thermal, so a black hole that evaporates completely would seem to destroy information,
+    which quantum mechanics forbids. Since 2019 calculations using entanglement islands and replica wormholes reproduce
+    the Page curve expected if information escapes, but critics question whether these models apply to real black
+    holes, and how information gets out is not understood.
+  why_it_matters: It is the sharpest test case for any theory of quantum gravity.
+  events:
+  - date: 2019-11
+    kind: partial
+    who: Almheiri, Hartman, Maldacena, Shaghoulian, Tajdini; Penington, Shenker, Stanford, Yang
+    url: https://arxiv.org/pdf/1911.12333
+    note: Replica wormholes reproduce the Page curve in simplified gravity models.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Black_hole_information_paradox
+  - label: Firewall (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Firewall_(physics)
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - black-holes
+  - hawking-radiation
+  - quantum-gravity
+  - holography
+  confidence: One search on 2026-11-26 found no accepted resolution in 2025-2026; press items announcing a solution
+    that year rest on single papers and are not listed. The 2019 event URL is the Almheiri et al. replica-wormhole
+    paper. Theoretical, not observational; could equally sit in physics.
+  last_verified: '2026-11-26'
+- id: breakthrough-listen
+  title: Breakthrough Listen
+  domain: astronomy-space
+  subdomain: SETI
+  kind: challenge
+  status: open
+  posed_by: Breakthrough Initiatives
+  summary: Breakthrough Listen is a privately funded search for radio and optical technosignatures using Green Bank,
+    Parkes, MeerKAT and other telescopes. Yuri Milner and the Breakthrough Prize Foundation announced it in July
+    2015 with a commitment of $100M over 10 years. It is a research programme, not a prize. In December 2025 the
+    team observed interstellar object 3I/ATLAS and reported no candidate signals down to about 100 mW; no technosignature
+    has been confirmed in any of its searches.
+  why_it_matters: It is the largest systematic technosignature search and sets the best published limits on transmitting
+    civilisations.
+  events:
+  - date: '2015-07-20'
+    kind: launched
+    who: Yuri Milner and the Breakthrough Prize Foundation
+    url: https://www.astronomy.com/science/internet-investor-yuri-milner-joins-with-berkeley-in-100-million-search-for-extraterrestrial-intelligence/
+    note: 'Announced at the Royal Society in London: $100M over 10 years.'
+  - date: '2025-12-18'
+    kind: update
+    who: Ben Jacobson-Bell, Steve Croft, Andrew Siemion et al.
+    url: https://arxiv.org/abs/2512.19763
+    note: Green Bank Telescope 1-12 GHz observations of 3I/ATLAS; nondetection of candidate signals down to the
+      100 mW level (preprint submitted 20 December 2025).
+  ai_involvement: none
+  links:
+  - label: Breakthrough Initiatives programme page
+    url: https://breakthroughinitiatives.org/initiative/1
+  - label: Breakthrough Listen 3I/ATLAS page
+    url: https://seti.berkeley.edu/atlas
+  - label: 3I/ATLAS search paper (arXiv 2512.19763)
+    url: https://arxiv.org/abs/2512.19763
+  in_catalogs: []
+  tags:
+  - seti
+  - technosignatures
+  - radio
+  confidence: Programme page, 2015 launch report and arXiv 2512.19763 read 2026-11-26. One search found no official
+    statement on funding after the original 10-year commitment, so nothing is said about it.
+  last_verified: '2026-11-26'
+  year_posed: 2015
+- id: coronal-heating-problem
+  title: Coronal heating problem
+  domain: astronomy-space
+  subdomain: solar physics
+  kind: problem
+  status: open
+  summary: The Sun's corona is over a million kelvin while the surface below is about 5,800 K. Wave heating and
+    nanoflare reconnection are the main candidates, and Parker Solar Probe, Solar Orbiter and the Inouye Solar Telescope
+    are measuring the region directly. A 2024 Parker analysis found magnetic switchbacks absent inside the corona,
+    and in 2025 a team reported the first direct detection of small-scale torsional Alfven waves there, with enough
+    estimated energy to heat the quiet corona.
+  why_it_matters: Coronal heating drives the solar wind and space weather that affect satellites and power grids.
+  events:
+  - date: '2024-07-30'
+    kind: update
+    who: Mojtaba Akhavan-Tafti et al. (University of Michigan)
+    url: https://www.eurekalert.org/news-releases/1053089
+    note: 'Parker data from 14 orbits (ApJ Letters): switchbacks are absent inside the corona, so the authors say
+      they cannot heat it directly, though they may contribute indirectly.'
+  - date: 2025-10
+    kind: update
+    who: Richard Morton et al. (Northumbria University)
+    url: https://www.yahoo.com/news/articles/scientists-finally-explain-why-suns-140700590.html
+    note: Nature Astronomy paper reports torsional Alfven waves in the quiet corona seen with the Inouye Solar Telescope,
+      carrying an estimated 100-400 W per square metre.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Coronal_heating_problem
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - sun
+  - corona
+  - parker-solar-probe
+  confidence: Both press reports read 2026-11-26; one search found no result accepted as settling the problem. The
+    2025 date is that of the news report (26 October 2025), not checked against the journal. posed_by left out because
+    the history was not verified.
+  last_verified: '2026-11-26'
+- id: cosmological-lithium-problem
+  title: Cosmological lithium problem
+  aliases:
+  - Primordial lithium problem
+  domain: astronomy-space
+  subdomain: nuclear astrophysics / cosmology
+  kind: problem
+  status: open
+  summary: Big Bang nucleosynthesis predicts about three times more lithium-7 than is seen in old halo stars, while
+    it matches hydrogen, helium and deuterium. Nuclear measurements at CERN n_TOF, LUNA and elsewhere have not closed
+    the gap; most proposals now involve stellar depletion or new physics.
+  why_it_matters: It is the one light element where the otherwise successful Big Bang model disagrees with observation.
+  events:
+  - date: 2025-09
+    kind: update
+    url: https://www.aanda.org/articles/aa/abs/2025/09/aa54482-25/aa54482-25.html
+    note: A&A paper models Galactic lithium using Population II and III chemical enrichment; problem not resolved.
+  - date: '2026-04-01'
+    kind: preprint
+    who: Sougata Ganguly, Tae Hyun Jung, Tae-Sun Park, Chang Sub Shin
+    url: https://arxiv.org/abs/2604.01324
+    note: Proposes a two-particle late-decay model that lowers lithium while keeping deuterium within limits; the
+      authors call it a model-dependent proof of concept.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Cosmological_lithium_problem
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - bbn
+  - lithium
+  - nucleosynthesis
+  confidence: arXiv 2604.01324 read 2026-11-26; one search found no accepted resolution and no decisive new nuclear
+    measurement. The A&A page for the 2025 event returns 403 to automated fetches, so that event was not re-read.
+  last_verified: '2026-11-26'
+- id: cuspy-halo-problem
+  title: Cusp-core problem
+  aliases:
+  - Cuspy halo problem
+  domain: astronomy-space
+  subdomain: galaxy dynamics / dark matter
+  kind: problem
+  status: open
+  summary: Cold dark matter simulations predict steep density cusps at the centres of dwarf galaxies, but many observed
+    rotation curves show flat cores. Supernova feedback that churns the central potential can make cores in simulations,
+    and self-interacting or fuzzy dark matter can too; observations are mixed.
+  why_it_matters: It is one of the main small-scale tests that could distinguish cold dark matter from alternatives.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Cuspy_halo_problem
+  in_catalogs: []
+  tags:
+  - dark-matter
+  - dwarf-galaxies
+  - simulations
+  confidence: One search run 2026-11-26 and arXiv 2611.15528 read. The search also returned 2025-2026 papers arguing
+    that cored light profiles are weak evidence against cusps; those were not read. No consensus found.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-11-11'
+    kind: preprint
+    who: Qinwei Yuan, Yong Shi et al.
+    url: https://arxiv.org/abs/2611.15528
+    note: Reports a dark matter core of about 7.6 kpc in the gas-rich dwarf UGCA 320, about four times the stellar
+      half-light radius; not yet peer reviewed.
+- id: fast-radio-burst-origin
+  title: Origin of fast radio bursts
+  domain: astronomy-space
+  subdomain: radio astronomy / transients
+  kind: problem
+  status: open
+  posed_by: Duncan Lorimer et al. (first FRB)
+  year_posed: 2007
+  summary: Fast radio bursts are millisecond radio flashes from other galaxies. A 2020 burst from a Milky Way magnetar
+    made magnetars the leading source, but in January 2025 astronomers traced a repeater to the outskirts of an
+    11.3-billion-year-old elliptical galaxy, where young magnetars should be rare. CHIME's outrigger telescopes
+    now localise bursts to tens of light-years, as with the brightest burst yet (FRB 20250316A).
+  why_it_matters: Astronomers use FRBs to weigh the intergalactic gas, and that use depends on knowing the sources;
+    the bursts also probe extreme neutron star physics.
+  events:
+  - date: '2025-01-21'
+    kind: update
+    who: Tarraneh Eftekhari, Vishwangi Shah, Wen-fai Fong et al. (CHIME/FRB)
+    url: https://news.northwestern.edu/stories/2025/01/first-fast-radio-burst-traced-to-old-dead-elliptical-galaxy/
+    note: Repeater FRB 20240209A localised to the outskirts of an old elliptical galaxy (two ApJ Letters papers);
+      a globular-cluster origin is suggested but unconfirmed.
+  - date: '2025-08-21'
+    kind: record
+    who: CHIME/FRB collaboration
+    url: https://news.mit.edu/2025/astronomers-detect-all-time-brightest-fast-radio-burst-0821
+    note: FRB 20250316A ("RBFLOAT"), detected 16 March 2025 and the brightest yet, localised to 13 parsecs (42 light-years)
+      in the spiral galaxy NGC 4141 (ApJ Letters).
+  - date: 2026-06
+    kind: retracted
+    who: CHIME/FRB collaboration
+    url: https://en.wikipedia.org/wiki/Fast_radio_burst
+    note: Nature retracted the 2022 FRB 20191221A paper; the team had said in July 2025 that the periodic signal
+      was the known pulsar PSR J0248+6021, mislocated by a calibration error.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Fast_radio_burst
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - frb
+  - magnetar
+  - chime
+  - transients
+  confidence: Northwestern and MIT releases read 2026-11-26; one search found no 2026 result that settles the source
+    question. The June 2026 retraction is taken from Wikipedia, not from the Nature notice.
+  last_verified: '2026-11-26'
+- id: fermi-paradox
+  title: Fermi paradox
+  aliases:
+  - Where is everybody?
+  - Great Silence
+  domain: astronomy-space
+  subdomain: astrobiology / SETI
+  kind: problem
+  status: open
+  posed_by: Enrico Fermi
+  year_posed: 1950
+  summary: Given the age and size of the galaxy, technological civilisations seem likely to have arisen and spread,
+    yet there is no evidence of any. Proposed answers range from life being rare to civilisations being short lived
+    or hard to detect; searches so far, including Breakthrough Listen, have found no technosignature.
+  why_it_matters: The answer bears on how common life is and on humanity's long-term prospects.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Fermi_paradox
+  - label: SETI (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - seti
+  - astrobiology
+  - technosignatures
+  last_verified: '2026-11-26'
+  confidence: Long-standing question with no status to change. Links checked (HTTP 200) on 2026-11-26; the pages
+    were not re-read and no search was spent on this entry.
+- id: final-parsec-problem
+  title: Final parsec problem
+  domain: astronomy-space
+  subdomain: galaxy dynamics / gravitational waves
+  kind: problem
+  status: open
+  summary: Simple models of merging galaxies stall supermassive black hole binaries near a parsec, where stellar
+    encounters run out and gravitational waves are still too weak to finish the merger. The nanohertz gravitational-wave
+    background seen by pulsar timing arrays implies many binaries do merge, and 2025-2026 papers test triaxial galaxies,
+    gas and self-interacting dark matter as the missing friction.
+  why_it_matters: The answer sets the rate of supermassive black hole mergers that pulsar timing arrays and LISA
+    will detect.
+  events:
+  - date: '2025-06-22'
+    kind: preprint
+    who: Shreyas Tiruvaskar and Chris Gordon
+    url: https://arxiv.org/abs/2506.18153
+    note: Self-interacting dark matter spikes fitted to NANOGrav 15-year data as a source of the missing friction;
+      published as Phys. Rev. D 113, 043501 (2026).
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Final_parsec_problem
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - black-holes
+  - pta
+  - gravitational-waves
+  - nanograv
+  confidence: arXiv 2506.18153 read 2026-11-26. One search found proposals and reviews but no result accepted as
+    closing the problem. posed_by left out because the history was not verified.
+  last_verified: '2026-11-26'
+- id: galactic-center-gev-excess
+  title: Galactic Center GeV excess
+  domain: astronomy-space
+  subdomain: gamma-ray astronomy
+  kind: problem
+  status: open
+  summary: Fermi-LAT sees more GeV gamma rays from the inner Milky Way than models predict. The excess could come
+    from annihilating dark matter or from an unresolved population of millisecond pulsars. A November 2025 analysis
+    found the signal's shape star-like and in tension with weak-scale dark matter, while a June 2026 Physical Review
+    Letters paper argues it is too early to rule dark matter out.
+  why_it_matters: It has been the most-discussed possible indirect dark matter signal for over a decade.
+  events:
+  - date: '2025-11-05'
+    kind: preprint
+    who: Silvia Manconi, Christopher Eckner, Francesca Calore, Fiorenza Donato
+    url: https://arxiv.org/abs/2511.03350
+    note: '"Stellar-like Galactic center excess challenges particle dark matter"; the July 2026 revision matches
+      the version accepted in Phys. Rev. D.'
+  - date: '2026-06-17'
+    kind: update
+    who: Florian List, Yujin Park, Nicholas Rodd, Eve Schoen, Florian Wolf
+    url: https://www.univie.ac.at/en/news/detail/dark-matter-in-the-center-of-the-milky-way-not-ruled-out
+    note: 'Physical Review Letters paper: with energy information added, the inferred point sources are fainter
+      and the authors say dark matter cannot yet be excluded.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Galactic_Center_GeV_excess
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - dark-matter
+  - gamma-rays
+  - fermi-lat
+  - pulsars
+  last_verified: '2026-11-26'
+  confidence: arXiv 2511.03350 and the University of Vienna release read 2026-11-26; one search showed 2026 papers
+    on both sides and no consensus.
+- id: google-lunar-xprize
+  title: Google Lunar XPRIZE
+  domain: astronomy-space
+  subdomain: lunar exploration
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation and Google
+  year_posed: 2007
+  summary: A $30M competition, with a $20M grand prize, for the first privately funded team to land a robot on the
+    Moon, travel 500 m and send back high-definition video. No team could launch by the 31 March 2018 deadline and
+    Google did not extend it. Finalist SpaceIL's Beresheet reached the Moon and crashed in April 2019, earning a
+    $1M "Moonshot Award".
+  why_it_matters: It is the best-known case of a large prize expiring unclaimed while still seeding the industry
+    it targeted.
+  prize:
+    amount: 30000000
+    amount_paid: 6250000
+    currency: USD
+    usd_approx: 30000000
+    sponsor: Google
+    active: false
+    deadline: '2018-03-31'
+    url: https://www.xprize.org/prizes/google-lunar
+    conditions: $20M grand prize and $5M second prize plus bonus prizes, for a privately funded lander that travels
+      500 m and returns high-definition video.
+  events:
+  - date: '2007-09-13'
+    kind: launched
+    who: X Prize Foundation and Google
+    url: https://en.wikipedia.org/wiki/Google_Lunar_X_Prize
+    note: Announced at Wired Nextfest.
+  - date: '2015-01-26'
+    kind: award
+    who: X Prize Foundation
+    url: https://en.wikipedia.org/wiki/Google_Lunar_X_Prize
+    note: Milestone prizes totalling $5.25M shared by Astrobotic, Moon Express, TeamIndus, Part-Time Scientists
+      and Hakuto.
+  - date: '2018-01-23'
+    kind: closed
+    who: X Prize Foundation
+    url: https://www.space.com/39467-google-lunar-xprize-moon-race-ends.html
+    note: Organisers announced that no finalist could launch by the 31 March 2018 deadline and that the grand prize
+      would go unclaimed.
+  - date: '2019-04-11'
+    kind: award
+    who: SpaceIL
+    url: https://www.xprize.org/prizes/google-lunar
+    note: $1M Moonshot Award after Beresheet reached the lunar surface in a crash landing.
+  ai_involvement: none
+  links:
+  - label: XPRIZE prize page
+    url: https://www.xprize.org/prizes/google-lunar
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Google_Lunar_X_Prize
+  - label: Space.com
+    url: https://www.space.com/39467-google-lunar-xprize-moon-race-ends.html
+  - label: Physics Today
+    url: https://physicstoday.aip.org/news/the-demise-of-the-google-lunar-x-prize
+  in_catalogs:
+  - wikipedia-challenge-awards
+  - xprize
+  tags:
+  - moon
+  - private-spaceflight
+  - unawarded
+  - xprize
+  - commercial-space
+  - prize
+  last_verified: '2026-11-26'
+  confidence: 'XPRIZE page and Wikipedia read 2026-11-26: $30M purse, 2007 launch, no grand prize awarded, $1M Moonshot
+    Award on 11 April 2019 confirmed. Milestone prize amounts and the 23 January 2018 date are from Wikipedia.'
+- id: hubble-tension
+  title: Hubble tension
+  aliases:
+  - H0 tension
+  domain: astronomy-space
+  subdomain: cosmology
+  kind: problem
+  status: open
+  summary: Distance-ladder measurements of the local expansion rate give about 73 km/s/Mpc, while the CMB with Lambda-CDM
+    gives about 67.4. In April 2026 the H0 Distance Network consensus report gave 73.50 +/- 0.81, the most precise
+    local value so far, while the CCHP team's 2025 JWST red-giant value of 70.39 +/- 1.94 sits between the two camps.
+    The TDCOSMO lensing team's October 2026 preprint gives 71.1 and still finds a tension with Planck.
+  why_it_matters: If the tension is not a measurement error, the standard cosmological model is missing physics.
+  events:
+  - date: '2025-05-27'
+    kind: update
+    who: Wendy Freedman et al. (CCHP)
+    url: https://en.wikipedia.org/wiki/Hubble_tension
+    note: JWST+HST tip of the red giant branch gives 70.39 +/- 1.94 km/s/Mpc.
+  - date: '2026-04-10'
+    kind: record
+    who: H0DN Collaboration
+    url: https://www.sciencedaily.com/releases/2026/04/260411022025.htm
+    note: 'Local Distance Network consensus report in A&A 708, A166: 73.50 +/- 0.81 km/s/Mpc. The authors say a
+      single overlooked error in local distances is unlikely to explain the gap.'
+  - date: '2026-10-10'
+    kind: preprint
+    who: TDCOSMO Collaboration
+    url: https://arxiv.org/abs/2610.14881
+    note: 'TDCOSMO 2026 strong-lensing time delays: 71.1 +2.4/-2.3 km/s/Mpc; a 2.7 sigma tension with Planck remains
+      with the local distance ladder excluded.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Hubble_tension
+  - label: H0DN result, AURA release via ScienceDaily (2026)
+    url: https://www.sciencedaily.com/releases/2026/04/260411022025.htm
+  - label: CORDIS on the H0DN result (2026)
+    url: https://cordis.europa.eu/article/id/465177-the-local-universe-might-be-expanding-faster-than-ever-but-it-does-not-make-sense
+  - label: Physics World (2025)
+    url: https://physicsworld.com/a/cosmic-conflict-continues-new-data-fuel-the-hubble-tension-debate/
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - cosmology
+  - h0
+  - distance-ladder
+  - jwst
+  last_verified: '2026-11-26'
+  confidence: AURA release, CORDIS article, Wikipedia table and arXiv 2610.14881 read 2026-11-26. The release dates
+    the A&A paper 10 April 2026; Wikipedia's table lists 1 April. The sigma figure formerly in the summary was in
+    none of the pages read and was removed.
+- id: intermediate-mass-black-holes
+  title: Intermediate-mass black holes
+  domain: astronomy-space
+  subdomain: black hole astrophysics
+  kind: problem
+  status: open
+  summary: Black holes of roughly 100 to 100,000 solar masses should exist as a link between stellar and supermassive
+    black holes, but secure detections are few. In 2024 Maximilian Häberle and colleagues inferred at least 8,200
+    solar masses at the centre of Omega Centauri from fast-moving stars; the mass, and whether it is one object,
+    is still debated. In 2025 the LIGO-Virgo-KAGRA collaboration reported GW231123, a merger with a total mass of
+    190-265 solar masses.
+  why_it_matters: Their numbers would show how supermassive black holes grew.
+  events:
+  - date: 2024-07
+    kind: partial
+    who: Maximilian Häberle and colleagues
+    url: https://www.mpg.de/22157737/black-hole-in-omega-centauri
+    note: Hubble proper motions of fast-moving stars in Omega Centauri imply a central mass of at least 8,200 solar
+      masses (Nature).
+  - date: '2025-07-10'
+    kind: partial
+    who: LIGO-Virgo-KAGRA collaboration
+    url: https://arxiv.org/abs/2507.08219
+    note: 'GW231123: binary black hole merger with total mass 190-265 solar masses; the remnant falls in the intermediate-mass
+      range.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Intermediate-mass_black_hole
+  - label: GW231123 preprint (arXiv)
+    url: https://arxiv.org/abs/2507.08219
+  - label: Max Planck release on Omega Centauri
+    url: https://www.mpg.de/22157737/black-hole-in-omega-centauri
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - black-holes
+  - globular-clusters
+  confidence: Two searches on 2026-11-26. The GW231123 arXiv listing was read (submitted 2025-07-10; mass range
+    from the title). The Omega Centauri item is from search summaries of the Max Planck and NASA/ESA releases, which
+    were not opened; a 2025 analysis using pulsar accelerations is reported to give a lower mass limit than the
+    2024 paper, and I did not verify it. No 2026 result settling either case was found.
+  last_verified: '2026-11-26'
+- id: interstellar-objects-origin
+  title: Origin and nature of interstellar objects
+  aliases:
+  - Oumuamua
+  - 2I/Borisov
+  - 3I/ATLAS
+  domain: astronomy-space
+  subdomain: planetary science
+  kind: problem
+  status: open
+  summary: Three interstellar objects are known, 1I/'Oumuamua (2017), 2I/Borisov (2019) and 3I/ATLAS (discovered
+    1 July 2025). 'Oumuamua's non-gravitational acceleration without a visible coma is still debated. 3I/ATLAS,
+    an active comet on a record orbit with eccentricity about 6.1, passed perihelion in October 2025, and JWST found
+    it unusually rich in carbon dioxide. Rubin Observatory should find many more.
+  why_it_matters: They are the only material from other planetary systems that can be studied up close.
+  events:
+  - date: '2025-07-01'
+    kind: update
+    who: ATLAS survey
+    url: https://arxiv.org/abs/2507.02757
+    note: Discovery of 3I/ATLAS, the third interstellar object, by the ATLAS telescope in Chile.
+  - date: '2025-10-29'
+    kind: update
+    url: https://en.wikipedia.org/wiki/3I/ATLAS
+    note: 3I/ATLAS perihelion at about 1.36 AU.
+  - date: '2025-12-19'
+    kind: update
+    url: https://en.wikipedia.org/wiki/3I/ATLAS
+    note: 3I/ATLAS closest approach to Earth, about 1.80 AU.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Interstellar_object
+  - label: Discovery paper (Seligman et al.)
+    url: https://arxiv.org/abs/2507.02757
+  - label: 3I/ATLAS (Wikipedia)
+    url: https://en.wikipedia.org/wiki/3I/ATLAS
+  in_catalogs: []
+  tags:
+  - interstellar-object
+  - comets
+  - 3i-atlas
+  - oumuamua
+  confidence: Wikipedia's 3I/ATLAS article read 2026-11-26 (first 100,000 characters; the section on artificial-origin
+    speculation was not reached). One search found no confirmed fourth interstellar object; an unverified candidate
+    posted on the Rubin community forum was left out.
+  last_verified: '2026-11-26'
+- id: k2-18b-biosignature-claim
+  title: K2-18b dimethyl sulfide biosignature claim
+  domain: astronomy-space
+  subdomain: exoplanets / astrobiology
+  kind: problem
+  status: claimed
+  posed_by: Nikku Madhusudhan and colleagues (Cambridge)
+  year_posed: 2025
+  summary: In April 2025 Nikku Madhusudhan and five co-authors reported JWST mid-infrared evidence, at 3 sigma,
+    for dimethyl sulfide and/or dimethyl disulfide in the atmosphere of the sub-Neptune K2-18b, molecules produced
+    on Earth mainly by life; they said more observations were needed. Renyu Hu and colleagues found only marginal
+    DMS signals in new near-infrared data in July 2025, and reanalyses by other groups in 2025 and 2026 did not
+    recover a significant signal. No biosignature claim for this planet has been widely accepted.
+  why_it_matters: A confirmed biosignature on an exoplanet would be a historic result; this case also tests how
+    the field handles marginal spectra.
+  events:
+  - date: '2023'
+    kind: claim
+    who: Madhusudhan et al.
+    url: https://science.nasa.gov/universe/exoplanets/webb-discovers-methane-carbon-dioxide-in-atmosphere-of-k2-18-b/
+    note: 'First JWST spectrum: methane and carbon dioxide detected, with a possible, less robust sign of DMS that
+      NASA said needed validation.'
+  - date: '2025-04-16'
+    kind: claim
+    who: Nikku Madhusudhan, Savvas Constantinou, Måns Holmberg, Subhajit Sarkar, Anjali Piette, Julianne Moses
+    url: https://arxiv.org/abs/2504.12267
+    note: 'MIRI spectrum (arXiv 2504.12267, accepted by ApJ Letters): "new independent evidence for DMS and/or DMDS"
+      at 3 sigma, with at least 10 ppmv of one of the two.'
+  - date: '2025-07-16'
+    kind: preprint
+    who: Renyu Hu, Aaron Bello-Arufe and colleagues
+    url: https://arxiv.org/abs/2507.12622
+    note: 'New NIRSpec observations (arXiv 2507.12622): methane and CO2 confirmed; only marginal signals of DMS,
+      none above 3 sigma; photochemical models make DMS without life.'
+  - date: '2026-07-01'
+    kind: update
+    who: Fernández-Rodríguez et al.
+    url: https://www.aanda.org/10.1051/0004-6361/202557718
+    note: 'Independent reanalysis of the NIRISS and NIRSpec data in Astronomy & Astrophysics: the tentative DMS
+      detection disappears in the authors'' most comprehensive analysis.'
+  ai_involvement: none
+  links:
+  - label: Cambridge press release
+    url: https://www.cam.ac.uk/stories/strongest-hints-of-biological-activity
+  - label: Madhusudhan et al. 2025 (arXiv)
+    url: https://arxiv.org/abs/2504.12267
+  - label: Hu et al. 2025 (arXiv)
+    url: https://arxiv.org/abs/2507.12622
+  - label: Schmidt et al. reanalysis of the 2023 data (arXiv)
+    url: https://arxiv.org/abs/2501.18477
+  - label: Astronomy.com
+    url: https://www.astronomy.com/science/k2-18-b-could-have-dimethyl-sulfide-in-its-air-but-is-it-a-sign-of-life/
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/K2-18b
+  in_catalogs: []
+  tags:
+  - exoplanets
+  - jwst
+  - biosignature
+  - dms
+  confidence: Status stays claimed. Both 2025 arXiv listings were read on 2026-11-26 (authors, dates, abstract wording).
+    The 2026 Astronomy & Astrophysics reanalysis and the Schmidt et al. paper are described from search-result summaries;
+    the A&A page refused the fetch and its first author's full name was not confirmed. The statement that no claim
+    has been widely accepted follows the Wikipedia article, which cites Vickers et al. 2026. Three searches found
+    no new DMS detection and no withdrawal by the Cambridge group. The 2023 event has no month because the release
+    date was not re-read.
+  last_verified: '2026-11-26'
+- id: km3net-220-pev-neutrino-origin
+  title: Source of the KM3NeT 220 PeV neutrino
+  aliases:
+  - KM3-230213A
+  domain: astronomy-space
+  subdomain: neutrino astronomy
+  kind: problem
+  status: open
+  summary: On 13 February 2023 the KM3NeT/ARCA detector in the Mediterranean recorded a muon of about 120 PeV, implying
+    a neutrino of roughly 220 PeV, the most energetic ever seen; the collaboration published it in Nature in February
+    2025. The collaboration considers an extragalactic origin highly likely but has found no significant match with
+    any source, and the absence of similar events in IceCube and Auger data makes the rate hard to explain.
+  why_it_matters: It may be the first cosmogenic neutrino from ultra-high-energy cosmic rays, or a sign of an unknown
+    source class.
+  events:
+  - date: 2025-02
+    kind: record
+    who: KM3NeT collaboration
+    url: https://www.km3net.org/km-3230213a-full-page/
+    note: Nature paper reports the 220 PeV event.
+  - date: '2026-03-13'
+    kind: preprint
+    who: A. R. Alhebsi, Arjen van Vliet, Domenik Ehlert, Satyendra Thoudam
+    url: https://arxiv.org/abs/2603.13476
+    note: A cosmogenic origin would need strongly evolving proton sources, which the null results of Auger and IceCube
+      disfavour (accepted by ApJ).
+  ai_involvement: none
+  links:
+  - label: KM3NeT event page
+    url: https://www.km3net.org/km-3230213a-full-page/
+  - label: APS Physics coverage
+    url: https://physics.aps.org/articles/pdf/10.1103/Physics.18.35
+  in_catalogs: []
+  tags:
+  - neutrino
+  - km3net
+  - icecube
+  last_verified: '2026-11-26'
+  confidence: KM3NeT event page and arXiv 2603.13476 read 2026-11-26. One search returned 2026 papers testing blazar,
+    cosmogenic, Galactic and transient origins with no agreed source. The Nature publication month is not stated
+    on the KM3NeT page.
+- id: life-on-mars-biosignatures
+  title: Past life on Mars
+  aliases:
+  - Cheyava Falls
+  - Sapphire Canyon sample
+  domain: astronomy-space
+  subdomain: astrobiology
+  kind: problem
+  status: open
+  summary: 'Whether Mars ever hosted life is unanswered. In September 2025 the Perseverance team reported in Nature
+    that the Sapphire Canyon core from the Cheyava Falls rock contains a potential biosignature: "leopard spot"
+    reaction fronts with vivianite and greigite next to organic carbon. The team says abiotic processes cannot be
+    ruled out without returning the sample to Earth, and in January 2026 the U.S. House passed a spending package
+    that effectively cancels the Mars Sample Return programme.'
+  why_it_matters: Evidence of life on a second world would show that life is not unique to Earth.
+  events:
+  - date: '2025-09-10'
+    kind: claim
+    who: Joel Hurowitz et al. (Perseverance team)
+    url: https://www.jpl.nasa.gov/news/nasa-says-mars-rover-discovered-potential-biosignature-last-year/
+    note: Nature paper describes a potential biosignature; non-biological origin not excluded.
+  - date: '2026-01-08'
+    kind: update
+    who: U.S. House of Representatives
+    url: https://www.scientificamerican.com/article/nasas-mars-sample-return-mission-in-jeopardy-as-u-s-considers-abandoning/
+    note: House passes a spending package that, per Scientific American, "effectively cancels the Mars Sample Return
+      program"; the sample stays sealed aboard Perseverance.
+  ai_involvement: none
+  links:
+  - label: NASA JPL release
+    url: https://www.jpl.nasa.gov/news/nasa-says-mars-rover-discovered-potential-biosignature-last-year/
+  - label: Life on Mars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Life_on_Mars
+  - label: Planetary Society analysis
+    url: https://www.planetary.org/articles/a-biosignature-on-mars-unpacking-perseverances-cheyava-falls-find
+  - label: Scientific American on Mars Sample Return (2025, updated 2026)
+    url: https://www.scientificamerican.com/article/nasas-mars-sample-return-mission-in-jeopardy-as-u-s-considers-abandoning/
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - mars
+  - astrobiology
+  - perseverance
+  - biosignature
+  last_verified: '2026-11-26'
+  confidence: JPL release and Scientific American article read 2026-11-26. One search found no study that confirms
+    or rules out a biological origin. Later 2026 statements by NASA about alternative return options appeared in
+    search results but were not read.
+- id: little-red-dots-nature
+  title: Nature of JWST's little red dots
+  aliases:
+  - Little red dots
+  - LRDs
+  - Black hole stars
+  domain: astronomy-space
+  subdomain: high-redshift galaxies
+  kind: problem
+  status: open
+  posed_by: JWST survey teams
+  year_posed: 2023
+  summary: JWST found hundreds of compact, red objects in the first 1.5 billion years that show broad hydrogen lines
+    but little X-ray emission or variability. Proposals include dust-reddened active nuclei, supermassive stars,
+    and "black hole stars" in which a growing black hole is wrapped in dense gas. Authors of several 2026 Nature
+    papers argue for gas-enshrouded black holes, while other astronomers say standard black hole models suffice;
+    the debate is not settled.
+  why_it_matters: If they are young black holes, they are the best evidence yet on how supermassive black holes
+    started.
+  events:
+  - date: '2025-09-12'
+    kind: update
+    who: Anna de Graaff, Hans-Walter Rix, Rohan Naidu et al.
+    url: https://www.mpia.de/news/science/2025-06-black-hole-stars
+    note: 'MPIA release on an A&A paper about "The Cliff" (z = 3.55): the authors propose a "black hole star", a
+      black hole wrapped in dense gas, to explain its Balmer break.'
+  - date: '2026-01-14'
+    kind: update
+    who: Rusakov et al.
+    url: https://en.wikipedia.org/wiki/Little_Red_Dots
+    note: Nature paper models LRDs as young supermassive black holes in dense ionised cocoons.
+  - date: '2026-08-12'
+    kind: update
+    who: Rohan Naidu et al.
+    url: https://news.mit.edu/2026/astronomers-discover-brand-new-type-astrophysical-object-black-hole-star-0812
+    note: MoM-BH*-1 described as a gas-enshrouded black hole, a proposed new class of object (Nature 656).
+  - date: '2026-09-14'
+    kind: update
+    who: Charlie Wood (Quanta Magazine)
+    url: https://www.quantamagazine.org/black-holes-or-black-hole-stars-astronomers-spar-over-webb-telescopes-little-red-dots-20260914/
+    note: 'Quanta reports a polarised field: de Graaff and Naidu argue for black hole stars, Roberto Maiolino and
+      Piero Madau for standard black hole models.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Little_Red_Dots
+  - label: Quanta Magazine (2026)
+    url: https://www.quantamagazine.org/black-holes-or-black-hole-stars-astronomers-spar-over-webb-telescopes-little-red-dots-20260914/
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - jwst
+  - black-holes
+  - agn
+  - high-redshift
+  last_verified: '2026-11-26'
+  confidence: MPIA release, MIT News, Quanta and Wikipedia read 2026-11-26. The MPIA release is dated 12 September
+    2025; the 2025-06 in its URL is a release number. The January 2026 Rusakov paper is cited from Wikipedia's reference
+    list.
+- id: nasa-lunarecycle-challenge
+  title: NASA LunaRecycle Challenge
+  domain: astronomy-space
+  subdomain: space technology / in-situ resource use
+  kind: challenge
+  status: prize_closed
+  posed_by: NASA Centennial Challenges
+  summary: NASA's LunaRecycle Centennial Challenge, a $3M two-phase competition, asked teams to design systems that
+    recycle trash such as packaging, textiles and foam on the Moon, with prototype and digital-twin tracks. The
+    Phase 2 finale ran at the University of Alabama in Tuscaloosa on 24-28 August 2026, and MIT's CERBERUZ team
+    took first place in both tracks.
+  why_it_matters: Long lunar stays need closed-loop handling of waste, and the challenge pulled in teams outside
+    the usual aerospace contractors.
+  prize:
+    amount: 3000000
+    currency: USD
+    usd_approx: 3000000
+    sponsor: NASA Space Technology Mission Directorate
+    active: false
+    conditions: NASA describes a $3 million, two-track, two-phase competition; the Phase 2 Federal Register notice
+      set a Phase 2 purse of up to $2,000,000. Phase 2 was open to U.S. citizens only.
+    url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/centennial-challenges/lunarecycle/
+  events:
+  - date: '2025-06-10'
+    kind: award
+    who: NASA
+    url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/centennial-challenges/lunarecycle/
+    note: Phase 1 winners announced by livestream.
+  - date: '2025-08-11'
+    kind: launched
+    who: NASA
+    url: https://www.federalregister.gov/documents/2025/08/11/2025-15165/phase-2-of-the-lunarecycle-challenge
+    note: Phase 2 announced in the Federal Register.
+  - date: '2026-08-28'
+    kind: award
+    who: CERBERUZ (MIT)
+    url: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/nasa-awards-first-prize-in-phase-2-of-agencys-lunarecycle-challenge/
+    note: 'First prize in both Phase 2 tracks, $775,000 in awards. Second places: Terasynth (prototype, $225,000)
+      and Moon Made (digital twin, $125,000).'
+  ai_involvement: none
+  links:
+  - label: NASA challenge page
+    url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/centennial-challenges/lunarecycle/
+  - label: University of Alabama challenge site
+    url: https://lunarecyclechallenge.ua.edu/
+  - label: MIT News (2026)
+    url: https://news.mit.edu/2026/mit-student-team-cerberuz-wins-nasa-lunarecycle-centennial-challenge-1020
+  - label: NASA, first prize in Phase 2 of LunaRecycle
+    url: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/nasa-awards-first-prize-in-phase-2-of-agencys-lunarecycle-challenge/
+  - label: NASA Centennial Challenges
+    url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/centennial-challenges/
+  in_catalogs: []
+  tags:
+  - nasa
+  - centennial-challenges
+  - moon
+  - recycling
+  - prize
+  confidence: NASA challenge page and NASA winners article (published 2026-08-28) read 2026-11-26. NASA gives CERBERUZ
+    $775,000; MIT News (2026-10-20) gives $925,000 in total prize money, which may include earlier rounds. The Federal
+    Register page blocks automated fetches, so the Phase 2 purse was not re-read. The earlier Phase 1 registration
+    count was not re-verified and was removed.
+  last_verified: '2026-11-26'
+- id: nasa-mars-to-table-challenge
+  title: 'NASA Deep Space Food Challenge: Mars to Table'
+  domain: astronomy-space
+  subdomain: space technology / life support
+  kind: challenge
+  status: prize_closed
+  posed_by: NASA
+  year_posed: 2026
+  summary: NASA's January 2026 design challenge asked for food-system concepts able to feed a Mars crew. It was
+    open to the global public with a $750,000 purse, though only U.S. teams could receive cash. Registration closed
+    31 July 2026. On 24 September 2026 NASA named five U.S. winners sharing $650,000, with the top $300,000 going
+    to Chinyere Ukeje, and an international winner without a cash award.
+  why_it_matters: Food supply is one of the hardest life-support problems for multi-year crewed missions.
+  prize:
+    amount: 750000
+    amount_paid: 650000
+    currency: USD
+    usd_approx: 750000
+    sponsor: NASA
+    active: false
+    deadline: '2026-07-31'
+    conditions: Design concepts for Mars food systems; registration open 12 January to 31 July 2026. Up to $300,000,
+      $200,000 and $100,000 for the top three U.S. teams plus up to three $50,000 category awards; international
+      teams not eligible for prize money.
+    url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/marstotable/
+  events:
+  - date: '2026-01-13'
+    kind: launched
+    who: NASA
+    url: https://www.govinfo.gov/content/pkg/FR-2026-01-13/html/2026-00450.htm
+    note: Federal Register notice of the challenge, total purse $750,000.
+  - date: '2026-09-24'
+    kind: award
+    who: NASA
+    url: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/nasa-unveils-winning-designs-for-mars-space-food-systems-challenge/
+    note: '$650,000 awarded to five U.S. teams: Chinyere Ukeje first ($300,000, Adaptive Nourishment Infrastructure),
+      Cislune second ($200,000), and three $50,000 category awards. Astrofood (Belgium) named international winner.'
+  ai_involvement: none
+  links:
+  - label: NASA challenge page
+    url: https://www.nasa.gov/prizes-challenges-and-crowdsourcing/marstotable/
+  - label: NASA winners announcement
+    url: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/nasa-unveils-winning-designs-for-mars-space-food-systems-challenge/
+  - label: Federal Register notice (January 2026)
+    url: https://www.govinfo.gov/content/pkg/FR-2026-01-13/html/2026-00450.htm
+  in_catalogs: []
+  tags:
+  - nasa
+  - centennial-challenges
+  - mars
+  - food
+  - prize
+  - food-systems
+  confidence: NASA challenge page, NASA winners article (dated 2026-09-24) and the Federal Register notice read
+    2026-11-26. The purse was $750,000 and $650,000 was awarded; the pages do not explain the difference, which
+    equals the third-place amount in the notice.
+  last_verified: '2026-11-26'
+- id: pair-instability-mass-gap
+  title: Black holes in the pair-instability mass gap
+  aliases:
+  - GW231123
+  domain: astronomy-space
+  subdomain: gravitational-wave astronomy
+  kind: problem
+  status: open
+  summary: Stellar theory predicts few or no black holes from single stars between roughly 60 and 130 solar masses,
+    because pair-instability supernovae disrupt such stars. LIGO-Virgo-KAGRA's GW231123, observed in November 2023
+    and reported in July 2025, merged black holes of about 137 and 103 solar masses, with the lighter one probably
+    inside the gap. The collaboration suggests the pair may have formed from earlier mergers, and other authors
+    propose rotating stars or primordial black holes.
+  why_it_matters: It tests models of massive star death and of black holes growing through repeated mergers.
+  events:
+  - date: '2025-07-10'
+    kind: record
+    who: LIGO-Virgo-KAGRA
+    url: https://arxiv.org/abs/2507.08219
+    note: GW231123, total mass 190-265 solar masses, the most massive binary black hole reported so far (preprint;
+      latest revision November 2025).
+  - date: '2026-04-24'
+    kind: update
+    who: Sophie Bini, Krzysztof Krol, Katerina Chatziioannou, Maximiliano Isi
+    url: https://arxiv.org/abs/2601.09678
+    note: 'Phys. Rev. D 113, 083036: the high masses and spins inferred for GW231123 hold up against waveform systematics
+      and detector noise.'
+  ai_involvement: none
+  links:
+  - label: LIGO science summary
+    url: https://ligo.org/science-summaries/GW231123
+  - label: Wikipedia (GW231123)
+    url: https://en.wikipedia.org/wiki/GW231123
+  in_catalogs: []
+  tags:
+  - gravitational-waves
+  - black-holes
+  - ligo
+  - stellar-evolution
+  last_verified: '2026-11-26'
+  confidence: LIGO science summary, arXiv 2507.08219 and arXiv 2601.09678 read 2026-11-26. One search found competing
+    formation proposals and no agreed origin. The journal of the LVK paper was not shown on the arXiv page read,
+    so it is not named.
+- id: planet-nine
+  title: Planet Nine
+  aliases:
+  - Planet X hypothesis (modern)
+  domain: astronomy-space
+  subdomain: planetary science
+  kind: problem
+  status: open
+  posed_by: Konstantin Batygin and Michael Brown
+  year_posed: 2016
+  summary: Clustered orbits of distant trans-Neptunian objects suggested an unseen planet of a few Earth masses
+    hundreds of AU out. In 2025 Amir Siraj and colleagues refined it to about 4.4 Earth masses at about 290 AU.
+    The sednoid 2023 KQ14, reported the same year, is not aligned with the other sednoids, which either argues against
+    the planet or pushes it to a more distant orbit. Rubin Observatory's LSST should find the planet or the alternatives
+    within a few years.
+  why_it_matters: A ninth planet would change models of how the outer solar system formed.
+  events:
+  - date: '2025'
+    kind: update
+    who: Amir Siraj et al.
+    url: https://en.wikipedia.org/wiki/Planet_Nine
+    note: Refined mass and orbit estimate (4.4 +/- 1.1 Earth masses, semi-major axis 290 +/- 30 AU).
+  - date: '2025'
+    kind: update
+    url: https://en.wikipedia.org/wiki/Planet_Nine
+    note: Sednoid 2023 KQ14 ("Ammonite") reported; per Wikipedia it favours a more remote orbit (about 500 AU) if
+      a planet exists.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Planet_Nine
+  - label: Live Science on the search
+    url: https://www.livescience.com/space/planets/planet-nine-is-the-search-for-this-elusive-world-nearly-over
+  in_catalogs: []
+  tags:
+  - solar-system
+  - tno
+  - rubin
+  - lsst
+  last_verified: '2026-11-26'
+  confidence: Wikipedia read 2026-11-26; one search found no detection and no 2026 result that rules the planet
+    out. Wikipedia describes 2023 KQ14 both as a challenge to the hypothesis and as favouring a more distant planet,
+    and the summary reports both readings.
+- id: s8-tension
+  title: S8 tension
+  aliases:
+  - Sigma-8 tension
+  - Clustering amplitude tension
+  domain: astronomy-space
+  subdomain: cosmology
+  kind: problem
+  status: open
+  summary: Several weak-lensing surveys measured matter clustering (S8) a few percent below the value inferred from
+    Planck CMB data. The KiDS-Legacy cosmic shear analysis of March 2025 found S8 = 0.815, within 0.73 sigma of
+    Planck, while the Dark Energy Survey Year 6 analysis of January 2026 found S8 = 0.789 +/- 0.012, 2.6 sigma below
+    the CMB value. Whether the remaining offsets come from systematics, statistics or new physics is not agreed.
+  why_it_matters: A real S8 discrepancy would point to new dark matter or dark energy physics; its fading tests
+    how robust lensing systematics control is.
+  events:
+  - date: '2025-03-25'
+    kind: update
+    who: KiDS collaboration (Angus Wright et al.)
+    url: https://arxiv.org/abs/2503.19441
+    note: KiDS-Legacy S8 = 0.815 (+0.016/-0.021), consistent with Planck at 0.73 sigma (A&A 703, A158).
+  - date: '2026-01-21'
+    kind: preprint
+    who: DES Collaboration
+    url: https://arxiv.org/abs/2601.14559
+    note: 'DES Year 6 clustering and weak lensing: S8 = 0.789 +/- 0.012; a 1.8 sigma full-parameter difference from
+      Planck, ACT DR6 and SPT-3G, or 2.6 sigma in S8 alone.'
+  ai_involvement: none
+  links:
+  - label: KiDS-Legacy cosmic shear (arXiv 2503.19441)
+    url: https://arxiv.org/abs/2503.19441
+  - label: DES Year 6 3x2pt results (arXiv 2601.14559)
+    url: https://arxiv.org/abs/2601.14559
+  - label: Stolzner et al. 2025 (A&A)
+    url: https://www.aanda.org/articles/aa/full_html/2025/11/aa54908-25/aa54908-25.html
+  in_catalogs: []
+  tags:
+  - cosmology
+  - weak-lensing
+  - kids
+  confidence: 'arXiv 2503.19441 and 2601.14559 read 2026-11-26. Two searches found no Euclid DR1 cosmic-shear result
+    yet. Kept open: KiDS no longer shows a tension, DES Year 6 shows a mild one, and the cause of earlier offsets
+    is not agreed.'
+  last_verified: '2026-11-26'
+- id: solar-cycle-mechanism
+  title: Mechanism and prediction of the solar cycle
+  aliases:
+  - Solar dynamo
+  - Maunder Minimum
+  domain: astronomy-space
+  subdomain: solar physics
+  kind: problem
+  status: open
+  summary: 'The Sun''s magnetic field reverses roughly every 11 years, driven by a dynamo in its convection zone.
+    How the dynamo works in detail, why cycles vary in strength and what caused grand minima such as the Maunder
+    Minimum are not understood. Even where the dynamo sits is disputed: a 2024 Nature paper placed its origin near
+    the surface and a 2026 helioseismology paper placed it near the tachocline. Solar Cycle 25 peaked in October
+    2024, well above the 2019 panel forecast.'
+  why_it_matters: Solar activity drives space weather that affects satellites, power grids and climate.
+  events:
+  - date: 2024-05
+    kind: partial
+    who: Vasil et al.
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11111411/
+    note: Nature paper "The solar dynamo begins near the surface" proposes a near-surface magnetorotational instability
+      as the origin of the cycle.
+  - date: 2024-10
+    kind: update
+    who: SILSO, Royal Observatory of Belgium
+    url: https://sidc.be/article/solar-cycle-25-reached-its-maximum-october-2024
+    note: 'Solar Cycle 25 maximum: smoothed sunspot number 161, against a 2019 panel forecast of 105-125 peaking
+      between November 2024 and March 2026.'
+  - date: 2026-03
+    kind: partial
+    who: Krishnendu Mandal, Alexander Kosovichev (NJIT)
+    url: https://news.njit.edu/njit-physicists-trace-suns-magnetic-engine-200000-kilometers-below-surface
+    note: 'Scientific Reports paper: nearly three decades of helioseismic data show migrating rotation bands near
+      the tachocline, about 200,000 km down, that mirror the sunspot butterfly diagram. The authors say this does
+      not yet allow cycle prediction.'
+  ai_involvement: none
+  links:
+  - label: Solar cycle (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Solar_cycle
+  - label: Maunder Minimum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Maunder_Minimum
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - sun
+  - dynamo
+  - space-weather
+  confidence: Two searches on 2026-11-26. The SILSO article and the NJIT release (dated 2026-03-17) were read. The
+    2024 Nature paper is cited from its title in search results; its author list was not opened and the month is
+    from the search summary.
+  last_verified: '2026-11-26'
+- id: supermassive-black-hole-seeds
+  title: Origin of supermassive black hole seeds
+  aliases:
+  - Early supermassive black hole formation
+  - Heavy seeds versus light seeds
+  domain: astronomy-space
+  subdomain: galaxy formation
+  kind: problem
+  status: open
+  summary: JWST finds black holes of millions of solar masses within a few hundred million years of the Big Bang,
+    which is hard to reach by growing stellar-mass remnants at normal rates. Candidates include direct collapse
+    of gas clouds into heavy seeds, runaway mergers in dense clusters, super-Eddington growth and primordial black
+    holes. A May 2026 dynamical mass for the little red dot Abell 2744-QSO1 (about 5e7 solar masses) adds a hard
+    data point.
+  why_it_matters: Every large galaxy hosts a supermassive black hole, and how they began is unknown.
+  events:
+  - date: '2026-05-27'
+    kind: update
+    who: Juodzbalis et al.
+    url: https://en.wikipedia.org/wiki/Little_Red_Dots
+    note: Direct dynamical black hole mass of about 50 million solar masses for Abell 2744-QSO1 (Nature 653).
+  - date: '2026-11-01'
+    kind: update
+    who: Whalen et al.
+    url: https://en.wikipedia.org/wiki/Little_Red_Dots
+    note: ApJL paper argues little red dots are galaxies forming direct-collapse black holes.
+  ai_involvement: none
+  links:
+  - label: Supermassive black hole formation (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Supermassive_black_hole#Formation
+  - label: Astronomy.com explainer
+    url: https://www.astronomy.com/science/how-did-early-black-holes-form/
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - black-holes
+  - jwst
+  - direct-collapse
+  - high-redshift
+  last_verified: '2026-11-26'
+  confidence: Both events are taken from the reference list of Wikipedia's Little Red Dots article, read 2026-11-26
+    (Juodzbalis et al., Nature 653, 27 May 2026; Whalen et al., ApJ Letters 1011, L29, 1 November 2026); the papers
+    themselves were not read. No search was spent on this entry.
+- id: ultra-high-energy-cosmic-ray-origin
+  title: Origin of ultra-high-energy cosmic rays
+  aliases:
+  - Oh-My-God particle
+  - Amaterasu particle
+  domain: astronomy-space
+  subdomain: astroparticle physics
+  kind: problem
+  status: open
+  summary: Cosmic rays above 1e20 eV, such as the 1991 Oh-My-God particle and Telescope Array's 2021 Amaterasu event,
+    carry energies no known accelerator explains. Pierre Auger has shown that cosmic rays above 8 EeV come from
+    outside the Milky Way, but no individual source has been identified, and Amaterasu's arrival direction points
+    toward a near-empty cosmic void. In 2026 a team proposed that some of the most energetic events are nuclei heavier
+    than iron.
+  why_it_matters: Identifying the sources would reveal the most energetic particle accelerators in the universe.
+  events:
+  - date: '2025-12-30'
+    kind: update
+    who: Pierre Auger Collaboration
+    url: https://pos.sissa.it/501/1402
+    note: 'ICRC 2025 highlights paper published: Phase I data (2004-2022) show large-scale anisotropies and spectral
+      features; the origin question is left to the AugerPrime upgrade.'
+  - date: '2026-05-08'
+    kind: update
+    who: B. Theodore Zhang, Kohta Murase et al.
+    url: https://www.kyoto-u.ac.jp/en/research-news/2026-05-08
+    note: 'Physical Review Letters 136, 181002: nuclei heavier than iron lose energy more slowly and may make up
+      some of the highest-energy cosmic rays.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray
+  - label: Oh-My-God particle (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Oh-My-God_particle
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  - wikipedia-unsolved-astronomy
+  tags:
+  - cosmic-rays
+  - auger
+  - telescope-array
+  last_verified: '2026-11-26'
+  confidence: Auger proceedings abstract and Kyoto University release read 2026-11-26; one search found no identified
+    source. The 8 EeV extragalactic result and the Amaterasu details are from earlier sources and were not re-read.
+- id: venus-phosphine-claim
+  title: Phosphine in the atmosphere of Venus
+  domain: astronomy-space
+  subdomain: planetary science / astrobiology
+  kind: problem
+  status: claimed
+  posed_by: Jane Greaves and colleagues (detection claim)
+  year_posed: 2020
+  summary: In September 2020 Jane Greaves and colleagues reported about 20 parts per billion of phosphine in Venus's
+    clouds from JCMT and ALMA data and called it a possible sign of unknown chemistry or life. After ALMA data were
+    recalibrated the team lowered its estimate, and several independent groups found no significant signal or set
+    upper limits of 5 ppb or lower. Members of the original team have reported further JCMT detections at meetings
+    since 2024; these had not appeared in a peer-reviewed paper when checked, and the detection is still disputed.
+  why_it_matters: Phosphine has no known abiotic source in Venus-like conditions, so a confirmed detection would
+    point to unknown chemistry or life.
+  events:
+  - date: 2020-09
+    kind: claim
+    who: Jane Greaves et al.
+    url: https://en.wikipedia.org/wiki/Life_on_Venus
+    note: '"Phosphine gas in the cloud decks of Venus" (Nature Astronomy): about 20 ppb from JCMT and ALMA spectra.'
+  - date: 2020-10
+    kind: update
+    url: https://en.wikipedia.org/wiki/Life_on_Venus
+    note: Encrenaz et al. set an upper limit of 5 ppb from infrared spectra; Snellen et al., Thompson, and Villanueva
+      et al. found no statistically significant detection in the ALMA or JCMT data.
+  - date: '2020-11-16'
+    kind: update
+    who: Greaves et al.
+    url: https://en.wikipedia.org/wiki/Life_on_Venus
+    note: ALMA released recalibrated data; the original team's reanalysis gave a planet-averaged abundance about
+      7 times lower.
+  - date: '2022'
+    kind: update
+    who: Cordiner et al.
+    url: https://en.wikipedia.org/wiki/Life_on_Venus
+    note: 'SOFIA observations: no phosphine, upper limit 0.8 ppb at 75-110 km. In 2023 Greaves et al. reanalysed
+      the same data and reported about 1 ppb.'
+  - date: 2024-07
+    kind: update
+    who: Jane Greaves, David Clements and the JCMT-Venus team
+    url: https://www.space.com/venus-atmosphere-phosphine-ammonia-possibility-of-life
+    note: Preliminary JCMT phosphine detections and a Green Bank Telescope ammonia detection presented at the UK
+      National Astronomy Meeting; not peer reviewed at the time.
+  - date: 2026-09
+    kind: update
+    who: Wei Tang, David Clements, Jane Greaves, Anita Richards, Michael Peel
+    url: https://meetingorganizer.copernicus.org/EPSC2026/EPSC2026-1119.html
+    note: 'Europlanet Science Congress abstract: four JCMT-Venus observing campaigns completed; the talk covers
+      "the new PH3 detection and its robustness".'
+  ai_involvement: none
+  links:
+  - label: Life on Venus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Life_on_Venus
+  - label: JCMT-Venus abstract, EPSC 2026
+    url: https://meetingorganizer.copernicus.org/EPSC2026/EPSC2026-1119.html
+  - label: Space.com on the 2024 meeting results
+    url: https://www.space.com/venus-atmosphere-phosphine-ammonia-possibility-of-life
+  in_catalogs: []
+  tags:
+  - venus
+  - phosphine
+  - biosignature
+  confidence: Status stays claimed. Lead author, journal and the 2020-2023 sequence are from the Wikipedia article
+    read 2026-11-26, not from the papers. The 2024 item is from Space.com (2024-08-02) and the 2026 item from the
+    EPSC abstract page, both read. Three searches found no peer-reviewed JCMT-Venus phosphine paper and no new independent
+    detection or non-detection in 2025-2026; one may exist.
+  last_verified: '2026-11-26'
+- id: wow-signal
+  title: Origin of the Wow! signal
+  domain: astronomy-space
+  subdomain: radio astronomy / SETI
+  kind: problem
+  status: open
+  posed_by: Jerry Ehman (Big Ear radio telescope)
+  year_posed: 1977
+  summary: A strong narrowband radio signal near the hydrogen line was recorded once in 1977 and never seen again.
+    In an August 2025 preprint the Arecibo Wow! team reanalysed archival Ohio State data, revised the signal's frequency
+    and flux upward, and argued for an astrophysical origin, possibly a cold hydrogen cloud briefly brightened by
+    a magnetar flare. The work is not yet peer reviewed, and other researchers still favour terrestrial interference.
+  why_it_matters: It is the best-known SETI candidate, and an astrophysical explanation would reveal a new class
+    of transient radio emission.
+  events:
+  - date: '2025-08-14'
+    kind: preprint
+    who: Abel Mendez, Kevin Ortiz Ceballos, Jorge Zuluaga et al.
+    url: https://arxiv.org/abs/2508.10657
+    note: 'Arecibo Wow! II: revised properties from archival Ohio SETI data (peak flux above 250 Jy, 1420.726 MHz);
+      the authors say the results support an astrophysical origin.'
+  - date: '2026-06-30'
+    kind: update
+    who: National Geographic
+    url: https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery
+    note: National Geographic reports the team is reviewing about 45,000 unpublished Big Ear detections and plans
+      a journal article; Seth Shostak of the SETI Institute favours terrestrial interference.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Wow!_signal
+  - label: EarthSky
+    url: https://earthsky.org/space/the-wow-signal-seti-hydrogen-line-maser/
+  in_catalogs:
+  - wikipedia-unsolved-astronomy
+  tags:
+  - seti
+  - radio
+  - hydrogen-line
+  last_verified: '2026-11-26'
+  confidence: arXiv 2508.10657 and the National Geographic article read 2026-11-26; one search found no journal
+    publication of the 2025 preprint.

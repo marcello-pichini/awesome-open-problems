@@ -1,0 +1,1054 @@
+- id: antikythera-mechanism-questions
+  title: Open questions about the Antikythera mechanism
+  domain: humanities-decipherment
+  subdomain: history of science and technology
+  kind: problem
+  status: partially_resolved
+  summary: The Antikythera mechanism is a Greek geared astronomical calculator recovered from a shipwreck in 1901.
+    CT imaging has explained most of its gear trains and inscriptions, but its maker, exact date, full front display
+    and whether it worked reliably are still argued. In a 2025 preprint, Szigety and Arenas found that the manufacturing
+    errors measured by earlier researchers would have made it jam, unless those measurements overstate the original
+    errors.
+  why_it_matters: It is the only surviving evidence of Greek geared technology of this complexity.
+  events:
+  - date: '2025-04-01'
+    kind: preprint
+    who: Esteban Guillermo Szigety, Gustavo Francisco Arenas
+    url: https://arxiv.org/abs/2504.00327
+    note: Modelled triangular-toothed gears with the manufacturing errors measured by Mike Edmunds; the authors
+      conclude that either the mechanism never functioned or its real errors were smaller than reported.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Antikythera_mechanism
+  - label: Archaeology magazine on the 2025 study
+    url: https://archaeology.org/news/2025/04/15/new-study-suggests-antikythera-mechanism-had-design-flaws/
+  tags:
+  - ancient-technology
+  - astronomy
+  - greece
+  confidence: 'arXiv abstract (single version, no journal reference listed) and the Archaeology magazine summary
+    read 2026-11-26; Wikipedia article read as raw wikitext. One search run: 2026 coverage found was re-reporting
+    of this preprint and of earlier calendar-ring work. ''Partially resolved'' is a judgement about how much of
+    the device is understood.'
+  last_verified: '2026-11-26'
+- id: beale-ciphers
+  title: The Beale ciphers
+  domain: humanities-decipherment
+  subdomain: historical cryptograms
+  kind: problem
+  status: open
+  summary: The Beale ciphers are three numeric ciphertexts published in an 1885 pamphlet that claims they lead to
+    buried gold and silver in Virginia. The second was solved as a book cipher keyed to the Declaration of Independence;
+    the first and third are unsolved. Several analysts, including Viktor Wase in a 2020 digit-distribution study,
+    have argued that the two unsolved ciphers are fabricated.
+  why_it_matters: It is a classic case of using statistics to judge whether an unsolved cipher contains any message.
+  events:
+  - date: '2020'
+    kind: update
+    who: Viktor Wase
+    url: https://en.wikipedia.org/wiki/Beale_ciphers
+    note: 'HistoCrypt 2020 paper: the last digits of the numbers in the unsolved ciphers are distributed differently
+      from those in the solved one, which Wase presents as evidence of fabrication.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Beale_ciphers
+  tags:
+  - cipher
+  - treasure
+  - probable-hoax
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; one search run 2026-11-26 found no accepted solution
+    of ciphers 1 or 3, only unreviewed blog claims and re-tellings. Wase's paper is cited on Wikipedia and was not
+    opened.
+  last_verified: '2026-11-26'
+- id: byblos-syllabary
+  title: Decipherment of the Byblos syllabary
+  aliases:
+  - Pseudo-hieroglyphic script
+  domain: humanities-decipherment
+  subdomain: Near Eastern scripts
+  kind: problem
+  status: open
+  summary: The Byblos syllabary is known from about 15 inscriptions on bronze and stone from Byblos in Lebanon,
+    dated to the second millennium BCE. Proposed readings as a Semitic language, such as George Mendenhall's in
+    1985, have not won acceptance, mainly because the corpus is so small. Michael Mäder and the Bern decipherment
+    group have published statistical work on word boundaries and announced two sound-value proposals that were still
+    described as forthcoming when checked.
+  why_it_matters: It may document an early experiment with phonetic writing in the Levant before the alphabet.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Byblos_syllabary
+  - label: Mäder, detecting word boundaries in the Byblos syllabary (2022)
+    url: https://bop.unibe.ch/baf/article/view/7186
+  - label: Bern decipherment group note on sound-value proposals
+    url: https://center-for-decipherment.ch/news/2023-07-01-byblos-first-sound-value-proposal/
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - levant
+  - script
+  - bronze-age
+  confidence: One search on 2026-11-26 found no 2025-2026 decipherment claim. The Bern group's page on two sound-value
+    proposals was read; it gives no publication venue, and I could not confirm that the article has appeared. The
+    corpus count of 15 is from the abstract of Mäder's 2022 article as shown in search results.
+  last_verified: '2026-11-26'
+- id: cretan-hieroglyphs
+  title: Decipherment of Cretan hieroglyphs
+  domain: humanities-decipherment
+  subdomain: Aegean scripts
+  kind: problem
+  status: open
+  summary: Cretan hieroglyphs are a Bronze Age script from Crete, older than and partly overlapping with Linear
+    A, known mostly from seals and short administrative texts. The corpus is small and the language is presumably
+    the same unknown Minoan language as Linear A.
+  why_it_matters: It holds the earliest stage of writing in the Aegean.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Cretan_hieroglyphs
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - aegean
+  - minoan
+  - script
+  confidence: One search on 2026-11-26 found no decipherment claim from 2025-2026. A Cambridge University Press
+    edited volume on the script appeared in search results, but I did not confirm its publication date and it is
+    not linked here.
+  last_verified: '2026-11-26'
+- id: cypro-minoan-syllabary
+  title: Decipherment of the Cypro-Minoan syllabary
+  domain: humanities-decipherment
+  subdomain: Aegean scripts
+  kind: problem
+  status: open
+  summary: Cypro-Minoan is a Late Bronze Age syllabic script from Cyprus, apparently derived from Linear A. Some
+    signs can be given plausible values by comparison with Linear A and the later Cypriot syllabary, but the language
+    or languages written are unknown. In 2022 a University of Bologna group used an unsupervised neural network
+    on the sign shapes and argued that the corpus is one script, not the three subgroups of the traditional division.
+  why_it_matters: It links the Aegean scripts to the later Cypriot syllabary used for Greek.
+  events:
+  - date: '2022'
+    kind: partial
+    who: Corazza, Tamburini and colleagues (University of Bologna)
+    url: https://cris.unibo.it/retrieve/f98b8e75-724f-4539-a160-36028733220a/journal.pone.0269544.pdf
+    note: 'PLOS ONE paper: an unsupervised neural model of sign shapes favours a single Cypro-Minoan script over
+      the CM1/CM2/CM3 division. This concerns the sign inventory, not a reading of the texts.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Cypro-Minoan_syllabary
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - cyprus
+  - script
+  - bronze-age
+  confidence: 'One search on 2026-11-26 found no decipherment claim from 2025-2026. The 2022 PLOS ONE event is taken
+    from the search-result summary of the paper; the repository PDF was not opened, and the full author list was
+    not checked. ai_involvement is none: machine learning was used as an instrument here, which the catalog does
+    not count as AI involvement.'
+  last_verified: '2026-11-26'
+- id: dagapeyeff-cipher
+  title: The D'Agapeyeff cipher
+  domain: humanities-decipherment
+  subdomain: modern cryptograms
+  kind: problem
+  status: open
+  posed_by: Alexander D'Agapeyeff
+  year_posed: 1939
+  summary: Alexander D'Agapeyeff printed a challenge cipher in the first edition of his book Codes and Ciphers in
+    1939. It was dropped from later editions, and he reportedly said he had forgotten how he encrypted it. It remains
+    unsolved; one possibility is that it contains an encryption error.
+  why_it_matters: It is an unsolved cipher set deliberately as a public test by a cryptography author.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/D%27Agapeyeff_cipher
+  in_catalogs:
+  - wikipedia-unsolved-cryptograms
+  tags:
+  - cipher
+  - challenge-cipher
+  confidence: One search on 2026-11-26 found no accepted solution and no 2025-2026 claim; Wikipedia's article and
+    its list of ciphertexts still mark the cipher unsolved. Hobbyist proposals exist on cipher blogs and are not
+    listed here.
+  last_verified: '2026-11-26'
+- id: dorabella-cipher
+  title: The Dorabella cipher
+  domain: humanities-decipherment
+  subdomain: historical cryptograms
+  kind: problem
+  status: open
+  posed_by: Edward Elgar
+  year_posed: 1897
+  summary: The Dorabella cipher is a short note of curved symbols that the composer Edward Elgar sent to Dora Penny
+    in 1897. Many solutions have been proposed since 1970 and none is accepted. A 2023 statistical study by Viktor
+    Wase found it unlikely to be a simple substitution cipher in English or Latin.
+  why_it_matters: It is a short, well-documented cipher by a known author that has resisted solution for over a
+    century.
+  events:
+  - date: '2023-11-20'
+    kind: update
+    who: Viktor Wase
+    url: https://en.wikipedia.org/wiki/Dorabella_Cipher
+    note: 'Cryptologia paper: solving algorithms that crack ciphers as short as Dorabella fail on it, so it is unlikely
+      to be a monoalphabetic substitution cipher in English or Latin.'
+  - date: '2025-09-22'
+    kind: preprint
+    who: Bradley Hauer, Colin Choi, Abram Hindle, Scott Smallwood, Grzegorz Kondrak
+    url: https://arxiv.org/abs/2509.17950v1
+    note: arXiv posting of a 2021 workshop paper that treats the cipher as possible enciphered music and builds
+      a melody from it; the authors do not claim a solution.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Dorabella_Cipher
+  in_catalogs:
+  - wikipedia-unsolved-cryptograms
+  tags:
+  - cipher
+  - elgar
+  - short-cipher
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; arXiv abstract read 2026-11-26; one search run
+    found no accepted solution and no new 2025-26 claim. Wase's 2023 paper is cited on Wikipedia and was not opened.
+  last_verified: '2026-11-26'
+- id: etruscan-language
+  title: Understanding the Etruscan language
+  domain: humanities-decipherment
+  subdomain: ancient languages
+  kind: problem
+  status: partially_resolved
+  summary: Etruscan is written in a Greek-derived alphabet, so it can be pronounced, but it is not related to any
+    well-understood language family and its vocabulary and grammar are only partly known. Most of the roughly ten
+    thousand surviving inscriptions are short funerary texts of a few words. Longer finds, such as the Poggio Colla
+    stele reported in 2016, could add vocabulary.
+  why_it_matters: Etruscan was the language of the culture that shaped early Rome, and most of its literature is
+    lost.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Etruscan_language
+  - label: Poggio Colla stele (Smithsonian)
+    url: https://www.smithsonianmag.com/smart-news/monument-could-help-crack-mysterious-etruscan-language-180958610/
+  tags:
+  - etruscan
+  - italy
+  - language-isolate
+  confidence: A second search on 2026-11-26 found no new long inscription or other 2025-2026 development. The Smithsonian
+    link refuses automated requests (HTTP 403), so it was not re-read.
+  last_verified: '2026-11-26'
+- id: indus-script-decipherment
+  title: Decipherment of the Indus script
+  aliases:
+  - Harappan script
+  domain: humanities-decipherment
+  subdomain: South Asian scripts
+  kind: problem
+  status: open
+  summary: The Indus Valley civilisation left thousands of short sign sequences on seals, tablets and pottery from
+    roughly the third millennium BCE. There is no bilingual text, the inscriptions are very short, and the underlying
+    language family is unknown; some scholars have argued the signs are not a full writing system at all. In January
+    2025 the Tamil Nadu government offered US$1 million for a decipherment accepted by archaeological experts.
+  why_it_matters: The script is the main untapped textual source for one of the three earliest urban civilisations.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Government of Tamil Nadu
+    active: true
+    deadline: null
+    conditions: Announced by Chief Minister M.K. Stalin for individuals or organisations that decipher the script
+      "to the satisfaction of archaeological experts". No rules, judging panel or deadline have been published that
+      we could find.
+    url: https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script
+  events:
+  - date: '2025-01-05'
+    kind: launched
+    who: Government of Tamil Nadu (M.K. Stalin)
+    url: https://scroll.in/latest/1077596/tamil-nadu-announces-1-million-prize-for-deciphering-indus-valley-civilisation-script
+    note: US$1M prize announced at a centenary event for the discovery of the Indus civilisation, alongside a state
+      study by K. Rajan and R. Sivananthan comparing Tamil Nadu pottery graffiti with Indus signs.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Indus_script
+  - label: Smithsonian on the prize
+    url: https://www.smithsonianmag.com/smart-news/officials-are-offering-1-million-to-anyone-who-can-decode-this-ancient-script-180985922/
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - indus
+  - harappa
+  - script
+  - bronze-age
+  - prize
+  confidence: Scroll.in (2025-01-06) and Smithsonian (2025-01-30) read 2026-11-26; Wikipedia read as raw wikitext.
+    Amount, date and Stalin's wording are confirmed from those reports; no Tamil Nadu government page for the prize
+    was found, so the sponsor's own terms could not be checked. Two searches found no award and no claim accepted
+    by specialists as of 2026-11; several self-published 2026 decipherment claims exist and are not listed.
+  last_verified: '2026-11-26'
+- id: isthmian-script
+  title: Decipherment of the Isthmian (Epi-Olmec) script
+  aliases:
+  - Epi-Olmec script
+  domain: humanities-decipherment
+  subdomain: Mesoamerican scripts
+  kind: problem
+  status: open
+  summary: The Isthmian script was used on the Isthmus of Tehuantepec in the first centuries CE and survives on
+    a handful of objects, notably La Mojarra Stela 1. John Justeson and Terrence Kaufman proposed a partial decipherment
+    in Science in 1993, reading the language as Zoquean. Stephen Houston and Michael Coe reported in 2004 that the
+    proposed values did not yield a reading of a newly published mask text, and the proposal is not generally accepted.
+  why_it_matters: It is one of the few Mesoamerican writing systems besides Maya with substantial texts.
+  events:
+  - date: '1993-03-19'
+    kind: claim
+    who: John Justeson, Terrence Kaufman
+    url: https://en.wikipedia.org/wiki/Isthmian_script
+    note: '"A Decipherment of Epi-Olmec Hieroglyphic Writing", Science 259: a partial decipherment of the La Mojarra
+      text as a Zoquean language.'
+  - date: '2004'
+    kind: update
+    who: Stephen Houston, Michael Coe
+    url: https://en.wikipedia.org/wiki/Isthmian_script
+    note: '"Has Isthmian Writing Been Deciphered?" (Mexicon 25): the authors could not apply the Justeson-Kaufman
+      values to the text on a Teotihuacan-style mask.'
+  - date: '2020'
+    kind: update
+    who: Thomas Vonk
+    url: https://en.wikipedia.org/wiki/Isthmian_script
+    note: Unpublished manuscript argues that the corpus is too small for a unique decipherment and that comparable
+      readings can be produced from unrelated languages.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Isthmian_script
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - mesoamerica
+  - script
+  - mixe-zoque
+  confidence: One search on 2026-11-26 found no 2025-2026 study. Names, journals and years of the 1993, 2004 and
+    2020 items are from the Wikipedia article read the same day; the papers themselves were not opened.
+  last_verified: '2026-11-26'
+- id: khipu-decipherment
+  title: Reading non-numerical khipu
+  aliases:
+  - Quipu
+  - Inca knotted cords
+  domain: humanities-decipherment
+  subdomain: Andean recording systems
+  kind: problem
+  status: partially_resolved
+  summary: Khipu are knotted cords used in the Inca empire and earlier Andean societies to keep records. The decimal
+    numerical system of many khipu has been understood since the early twentieth century, but whether some khipu
+    encoded narrative or names, and how, is unresolved. Sabine Hyland has proposed phonetic readings of lineage
+    names on two eighteenth-century khipu from Collata, Peru, and Manuel Medrano and Gary Urton have matched six
+    khipu to a colonial census; there is no general reading.
+  why_it_matters: It would show whether the Inca had a writing-equivalent system that colonial records describe.
+  events:
+  - date: 2025-08
+    kind: update
+    who: Sabine Hyland and colleagues (University of St Andrews)
+    url: https://archaeology.org/news/2025/08/20/lock-of-hair-may-change-knowledge-about-inca-recordkeeping/
+    note: Science Advances paper on a khipu of about 1498 whose primary cord is human hair; isotopes point to a
+      commoner's diet, which the authors take to mean khipu-making was not limited to the elite. This bears on who
+      made khipu, not on how to read them.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Quipu
+  - label: How can data science contribute to understanding the khipu code? (Latin American Antiquity)
+    url: https://resolve.cambridge.org/core/journals/latin-american-antiquity/article/how-can-data-science-contribute-to-understanding-the-khipu-code/E2D0E68A0515F3F9582A23C63693F4CE
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - inca
+  - andes
+  - recording-system
+  confidence: One search on 2026-11-26 found no general decipherment and no independent confirmation of the narrative-khipu
+    proposals. The 2025 hair-khipu item was read in Archaeology magazine, which does not name the authors; the attribution
+    to Hyland's group is from the search summary. The Collata and Santa Valley claims are described from search
+    summaries, not from the papers.
+  last_verified: '2026-11-26'
+- id: kryptos-k4
+  title: Kryptos K4
+  domain: humanities-decipherment
+  subdomain: modern cryptograms
+  kind: problem
+  status: partially_resolved
+  posed_by: Jim Sanborn (sculptor), with Ed Scheidt
+  year_posed: 1990
+  summary: Kryptos is a sculpture at CIA headquarters carrying four encrypted passages; the first three were solved
+    by 1999. In September 2025 journalists Jarett Kobek and Richard Byrne found the K4 plaintext in Sanborn's papers
+    at the Smithsonian's Archives of American Art, and Sanborn confirmed it was authentic. The plaintext has not
+    been published and the encryption method is still not public; Sanborn and the current steward of the archive,
+    Paradigm, both describe K4 as unsolved.
+  why_it_matters: It is the most famous public cryptanalysis puzzle and now a case where the answer exists but the
+    method does not.
+  events:
+  - date: '2025-09-03'
+    kind: update
+    who: Jarett Kobek, Richard Byrne
+    url: https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/
+    note: Emailed Sanborn the K4 plaintext recovered from archive scraps, not by cryptanalysis; Sanborn confirmed
+      it and the Smithsonian sealed the files for 50 years at his request.
+  - date: '2025-11-20'
+    kind: update
+    who: RR Auction
+    url: https://www.wbur.org/news/2025/11/24/kryptos-sculpture-cia-headquarters-decipher-boston-auction
+    note: Sanborn's Kryptos archive, including the K4 solution, sold for $962,500 to an anonymous bidder.
+  - date: '2026-06-12'
+    kind: update
+    who: Paradigm
+    url: https://www.paradigm.xyz/writing/kryptos
+    note: Paradigm announced itself as the new steward of the Kryptos secret, said it had not kept the plaintext,
+      set up a hash-based check of proposed solutions ($1 per submission) and launched a ten-puzzle side challenge
+      with $1,000 per puzzle. It reported many AI-assisted attempts and no success.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Kryptos
+  - label: RR Auction, "Discovered, not solved"
+    url: https://content.rrauction.com/kryptos-k4-discovered-not-solved-heres-what-actually-happened/
+  - label: Paradigm Kryptos page
+    url: https://paradigm.xyz/kryptos/about
+  tags:
+  - cipher
+  - cia
+  - sculpture
+  confidence: 'Scientific American (2025-10-16), WBUR (2025-11-24), the RR Auction page and both Paradigm pages
+    read 2026-11-26; Wikipedia read as raw wikitext; one search run found no verified cryptanalytic solution. The
+    sale price is $962,500 on Wikipedia and ''nearly $1 million'' ($963,000) on WBUR. Paradigm''s own pages say
+    it became steward in November 2025; that it was the anonymous bidder is stated on Wikipedia. ''Partially resolved''
+    is a judgement: the plaintext is known to a few people, the method is unpublished. Sanborn has said a K5 exists.'
+  last_verified: '2026-11-26'
+- id: linear-a-decipherment
+  title: Decipherment of Linear A
+  aliases:
+  - Minoan language
+  domain: humanities-decipherment
+  subdomain: Aegean scripts
+  kind: problem
+  status: open
+  posed_by: Arthur Evans (identified the script, early 1900s)
+  summary: Linear A is the syllabic script of Minoan Crete, used in the second millennium BCE. Scholars can give
+    approximate sound values to many signs by borrowing them from the later Linear B, but the underlying Minoan
+    language is unknown, so the texts cannot be read. Claimed decipherments appear regularly and none has been accepted.
+  why_it_matters: Reading it would give us the language of the first literate civilisation in Europe.
+  events:
+  - date: '2025'
+    kind: update
+    who: Brent Davis
+    url: https://greekreporter.com/2026/11/18/new-clues-grammar-lost-minoan-language-ancient-crete/
+    note: 'Chapter in the volume "The Wor(l)ds of Linear A" (ed. Salgarella and Petrakis): repeated formulas on
+      offering tables suggest prefixes and suffixes and a verb-first word order; the language stays unread.'
+  - date: '2026-01-15'
+    kind: update
+    who: Ararat Petrosyan
+    url: https://greekreporter.com/2026/01/15/reconstruct-linear-a-crack-language/
+    note: Guest article describing the author's method for classifying the administrative content of tablets from
+      numerals, logograms and context without reading the language. Not a peer-reviewed publication.
+  - date: 2026-06
+    kind: claim
+    who: Tom Di Mino
+    ai_involved: true
+    url: https://greekreporter.com/2026/07/30/ai-engineer-claim-decipher-linear-a/
+    note: An AI engineer with no formal linguistics training claimed a decipherment built on a Semitic reading of
+      a libation formula; he wrote Python scripts with the Claude Code tool to test readings against the GORILA
+      and SigLA corpora. Greek Reporter said scholars at Rutgers and Cambridge were examining the work; no peer
+      review or specialist endorsement found.
+  - date: 2026-08
+    kind: preprint
+    who: Tom Di Mino
+    ai_involved: true
+    url: https://greekreporter.com/2026/08/13/ai-engineer-claim-linear-a-minoans-semitic-language/
+    note: 'Sole-author 41-page study, "Ya Diktu: Grammar of the Minoan Peak Sanctuary Libation Formula", arguing
+      Minoan was a Semitic language; not peer reviewed.'
+  ai_involvement: assisted
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Linear_A
+  - label: Greek Reporter, Nov 2026 (still undeciphered)
+    url: https://greekreporter.com/2026/11/18/new-clues-grammar-lost-minoan-language-ancient-crete/
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - aegean
+  - minoan
+  - script
+  - bronze-age
+  confidence: All four Greek Reporter articles read 2026-11-26 (direct download; the fetch tool got 403); Wikipedia
+    read as raw wikitext, where the script is still listed as undeciphered and the 2026 claim does not appear. One
+    search found no published specialist response to Di Mino. Kept as open, not claimed, because the claim is unreviewed
+    and such claims are frequent for this script; that is a judgement. His study itself was not located, only news
+    coverage. AI involvement is limited to an AI coding tool used to write test scripts.
+  last_verified: '2026-11-26'
+- id: linear-elamite-decipherment
+  title: Decipherment of Linear Elamite
+  domain: humanities-decipherment
+  subdomain: Near Eastern scripts
+  kind: problem
+  status: claimed
+  posed_by: François Desset and colleagues (decipherment claim)
+  summary: Linear Elamite is a script used in Iran around the late third and early second millennium BCE. François
+    Desset and four co-authors published a decipherment in Zeitschrift für Assyriologie in 2022, assigning sound
+    values to 72 signs and reading the texts as an early form of Elamite. Manfred Krebernik, Matthew Stolper and
+    Piotr Steinkeller are reported to have received it positively; Michael Mäder argues that only about 70 percent
+    of the signs are phonographic and wants full translations first, and Jacob Dahl disputes the claimed descent
+    from Proto-Elamite.
+  why_it_matters: If accepted, it would be one of the few successful decipherments of the last century.
+  events:
+  - date: 2020-11
+    kind: claim
+    who: François Desset
+    url: https://www.smithsonianmag.com/history/have-scholars-finally-deciphered-a-mysterious-ancient-script-180980497/
+    note: Desset announced the decipherment publicly.
+  - date: 2022-07
+    kind: preprint
+    who: François Desset, Kambiz Tabibzadeh, Matthieu Kervran, Gian Pietro Basello, Gianni Marchesi
+    url: https://cris.unibo.it/retrieve/93978f47-9621-4419-9290-627d2ea07e3c/Marchesi%20et%20al%202022_Linear%20Elamite.pdf
+    note: Peer-reviewed paper "The Decipherment of Linear Elamite Writing" in Zeitschrift für Assyriologie 112(1).
+  - date: '2023'
+    kind: update
+    who: Jacob Dahl
+    url: https://en.wikipedia.org/wiki/Linear_Elamite
+    note: Article in Akkadica, "Proto-Elamite and Linear Elamite, a misunderstood relationship?", argues that Linear
+      Elamite signs imitate Proto-Elamite ones and do not descend from them.
+  - date: '2026'
+    kind: update
+    who: François Desset, Kambiz Tabibzadeh, Gian Pietro Basello, Gianni Marchesi
+    url: https://en.wikipedia.org/wiki/Linear_Elamite
+    note: 'First volume of the text edition, Linear Elamite Inscriptions and Related Cuneiform Texts I: Linear Elamite
+      Texts from Susa (OrientLab Series Maior).'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Linear_Elamite
+  - label: Language Log discussion
+    url: https://languagelog.ldc.upenn.edu/nll/?p=56019
+  tags:
+  - elam
+  - iran
+  - script
+  - decipherment-claim
+  confidence: 'Status stays claimed: the decipherment is peer reviewed and has named supporters and named sceptics,
+    and I found no source saying the field has settled either way. Reception, the 2023 Dahl article and the 2026
+    text edition are from the Wikipedia article read 2026-11-26, not from the works themselves. The November 2020
+    announcement month could not be re-checked (the Smithsonian page refuses automated requests). The 2022 event
+    is tagged preprint only because the schema has no "published" kind; it is a journal article.'
+  last_verified: '2026-11-26'
+- id: meroitic-language
+  title: Understanding the Meroitic language
+  domain: humanities-decipherment
+  subdomain: ancient languages
+  kind: problem
+  status: partially_resolved
+  summary: Meroitic was the language of the kingdom of Kush in what is now Sudan. Francis Llewellyn Griffith worked
+    out the sound values of its two scripts in the early twentieth century, so the texts can be transliterated,
+    but the vocabulary and grammar are still poorly understood. The language is now usually classed as Northern
+    East Sudanic, which gives comparative leverage.
+  why_it_matters: Meroitic texts are the main indigenous written record of an African state that rivalled Egypt.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Meroitic_language
+  tags:
+  - kush
+  - sudan
+  - africa
+  confidence: One search on 2026-11-26 found no new bilingual text or decipherment advance in 2025-2026. A 2025
+    workshop paper (Ancient Language Processing, NAACL 2025) presents a machine-readable Meroitic corpus; it appeared
+    in search results and is not linked because only a preview URL was seen.
+  last_verified: '2026-11-26'
+- id: origin-of-language
+  title: Origin of human language
+  domain: humanities-decipherment
+  subdomain: evolutionary linguistics
+  kind: problem
+  status: open
+  summary: When, how and why humans came to have language is unknown. Hypotheses range from a recent, sudden origin
+    tied to a single genetic or cognitive change to a gradual evolution from gesture or vocalisation over hundreds
+    of thousands of years. Direct evidence is scarce because speech leaves no fossils.
+  why_it_matters: Language is the trait that most sets humans apart, and its origin bears on cognition, culture
+    and genetics.
+  events:
+  - date: 2025-03
+    kind: update
+    who: Shigeru Miyagawa, Rob DeSalle, Vitor Augusto Nobrega, Remo Nitschke, Mercedes Okumura, Ian Tattersall
+    url: https://news.mit.edu/2025/when-did-human-language-emerge-0314
+    note: 'Frontiers in Psychology paper: from 15 genetic studies of population splits, the authors argue that the
+      capacity for language was present at least 135,000 years ago.'
+  - date: '2025-11-20'
+    kind: update
+    who: Inbal Arnon, Simon E. Fisher et al.
+    url: https://www.mpi.nl/news/interaction-biology-and-culture-rethinking-where-language-comes
+    note: Science article by ten authors arguing that language has no single evolutionary origin and arose from
+      several biological abilities combined with cultural transmission.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Origin_of_language
+  - label: MIT News on the 135,000-year estimate
+    url: https://news.mit.edu/2025/when-did-human-language-emerge-0314
+  in_catalogs: []
+  tags:
+  - evolution
+  - linguistics
+  - cognition
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; MIT News (2025-03-14) and the Max Planck Institute
+    for Psycholinguistics release read 2026-11-26; one search run. The two papers themselves were not opened. Other
+    2026 studies found in the search (gene-regulation and primate brain-pathway work) were not checked and are not
+    listed. Status open reflects wide disagreement on timing and mechanism.
+  last_verified: '2026-11-26'
+- id: phaistos-disc
+  title: The Phaistos Disc
+  domain: humanities-decipherment
+  subdomain: Aegean scripts
+  kind: problem
+  status: open
+  year_posed: 1908
+  summary: The Phaistos Disc is a fired clay disc from Minoan Crete, found in 1908, with a spiral of signs stamped
+    on both sides. It is a single short text with no parallel, which makes decipherment close to impossible on present
+    evidence. Many claimed readings exist and none has been accepted; in a 2026 paper Constantinos Ragazas argued
+    it may be a game board and not writing.
+  why_it_matters: It is the earliest known text printed with movable stamps, if it is a text at all.
+  events:
+  - date: 2026-01
+    kind: update
+    who: Constantinos Ragazas
+    url: https://www.ancient-origins.net/history-archaeology/phaistos-disc-board-game-00102457
+    note: Paper posted on ResearchGate, "The Phaistos Disk as a Board Game", proposing from manufacture and layout
+      that the disc is a game board, not writing.
+  - date: 2026-07
+    kind: preprint
+    who: Giorgi, Baldacci
+    url: https://www.preprints.org/manuscript/202607.1880
+    note: Tested whether the signs encode a protein sequence; reported the hypothesis unsupported and claimed no
+      decipherment.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Phaistos_Disc
+  - label: National Geographic
+    url: https://www.nationalgeographic.com/history/article/phaistos-clay-disk-minoans-mystery
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - aegean
+  - minoan
+  - unique-text
+  confidence: Wikipedia article read as raw wikitext 2026-11-26; Ancient Origins (2026-01-18) and National Geographic
+    (2024-09-26) read 2026-11-26. preprints.org returned 403 to both tools, so the Giorgi and Baldacci entry rests
+    on the search-result summary of that page. One search run found other self-published 2026 readings and no accepted
+    decipherment.
+  last_verified: '2026-11-26'
+- id: proto-elamite-decipherment
+  title: Decipherment of Proto-Elamite
+  domain: humanities-decipherment
+  subdomain: Near Eastern scripts
+  kind: problem
+  status: partially_resolved
+  summary: Proto-Elamite is an early Iranian script of the late fourth and early third millennium BCE, known from
+    administrative tablets found mainly at Susa. The numerical and metrological systems are largely understood,
+    but the non-numerical signs and the language behind them are not. Recent work uses computational methods to
+    disambiguate numerals and test hypotheses about the sign inventory.
+  why_it_matters: It is one of the earliest writing systems and could show how writing spread beyond Mesopotamia.
+  events:
+  - date: '2025-01-31'
+    kind: preprint
+    who: Logan Born, M. Willis Monroe, Kathryn Kelley, Anoop Sarkar
+    url: https://arxiv.org/abs/2502.00090
+    note: Extracted candidate readings for ambiguous numeral notations and chose among them using document structure
+      and classifiers trained by bootstrapping; reported links between tablet content and numeral size.
+  - date: '2026-07-18'
+    kind: update
+    who: Kathryn Kelley
+    url: https://www.cambridge.org/core/elements/abs/protoelamite/3684B7262E21A8B6AF8657D948A5B1A6
+    note: 'Cambridge Element "Proto-Elamite: Writing and Society in Early Iran", which calls the script only very
+      partly deciphered and describes an ongoing decipherment project using mathematics, comparison and computational
+      tools.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Proto-Elamite_script
+  - label: Monroe et al., Recent Progress in Deciphering Proto-Elamite (Near Eastern Archaeology, 2025)
+    url: https://www.journals.uchicago.edu/doi/10.1086/738240
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - elam
+  - iran
+  - script
+  - numerals
+  - computational
+  confidence: 'ArXiv abstract and Cambridge page read 2026-11-26; Wikipedia read as raw wikitext. The University
+    of Chicago Press link returned 403 to both tools; its title, journal and year are taken from the Wikipedia citation.
+    ''Partially resolved'' refers to the numeral systems only; the language is unread. No search run. ai_involvement
+    is none: machine learning was used as an instrument here, which the catalog does not count as AI involvement.'
+  last_verified: '2026-11-26'
+- id: proto-indo-european-homeland
+  title: The Proto-Indo-European homeland
+  aliases:
+  - Indo-European origins
+  domain: humanities-decipherment
+  subdomain: historical linguistics / archaeogenetics
+  kind: problem
+  status: partially_resolved
+  summary: 'Linguists have long debated where and when Proto-Indo-European, ancestor of languages spoken by about
+    40% of people, was spoken; the main candidates were the Pontic-Caspian steppe and Anatolia. In February 2025
+    two Nature papers from the Reich lab and collaborators traced Indo-European ancestry to a "Caucasus-Lower Volga"
+    population of roughly 4400-4000 BCE, which they present as support for a steppe origin that also explains why
+    Anatolian speakers lack Yamnaya ancestry. Reactions were mixed: some linguists praised the scenario, and Paul
+    Heggarty, co-author of a rival 2023 hypothesis, rejected it.'
+  why_it_matters: It is the test case for linking genes, archaeology and language history.
+  events:
+  - date: '2025-02-05'
+    kind: partial
+    who: Iosif Lazaridis, Nick Patterson, David Anthony, David Reich et al.
+    url: https://news.harvard.edu/gazette/story/2025/02/landmark-studies-track-source-of-indo-european-languages/
+    note: Two Nature papers reporting ancient DNA from 435 individuals (354 and 81) identified the Caucasus-Lower
+      Volga population as the likely source of Proto-Indo-Anatolian speakers.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Proto-Indo-European_homeland
+  - label: Lazaridis et al. 2025 (Nature, PDF)
+    url: https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2025_LazaridisPattersonAnthonyVyazov_IndoEuropean_Nature.pdf
+  - label: New York Times report with outside reactions (author's copy)
+    url: https://carlzimmer.com/ancient-dna-points-to-origins-of-indo-european-language/
+  in_catalogs: []
+  tags:
+  - indo-european
+  - ancient-dna
+  - steppe
+  confidence: Harvard Gazette (2025-02-05) and Carl Zimmer's New York Times report read 2026-11-26; Wikipedia read
+    as raw wikitext, which quotes the 4400-4000 BCE range from the paper. The Nature PDF link resolves but was not
+    read. One search found no 2026 published rebuttal or confirmation. 'Partially resolved' is a judgement that
+    the genetic side has narrowed while the linguistic interpretation is disputed.
+  last_verified: '2026-11-26'
+- id: ricky-mccormick-notes
+  title: Ricky McCormick's encrypted notes
+  domain: humanities-decipherment
+  subdomain: modern cryptograms
+  kind: problem
+  status: open
+  summary: Two pages of encrypted notes were found in the pockets of Ricky McCormick, whose body was found near
+    St. Louis, Missouri, in 1999. In 2011 the FBI asked the public for help after its cryptanalysts could not read
+    them. They remain unsolved.
+  why_it_matters: The FBI named it one of its few publicly unsolved cryptanalysis cases.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Ricky_McCormick%27s_encrypted_notes
+  in_catalogs:
+  - wikipedia-unsolved-cryptograms
+  tags:
+  - cipher
+  - fbi
+  - cold-case
+  confidence: One search on 2026-11-26 found no solution; an April 2026 popular article still describes the notes
+    as undeciphered. The FBI case page was not opened.
+  last_verified: '2026-11-26'
+- id: rohonc-codex
+  title: The Rohonc Codex
+  domain: humanities-decipherment
+  subdomain: cryptograms and unknown scripts
+  kind: problem
+  status: claimed
+  summary: The Rohonc Codex is an illustrated manuscript of 448 pages in an unknown script, held by the Library
+    of the Hungarian Academy of Sciences since 1838. Its origin and date are disputed and many Hungarian scholars
+    have considered it a hoax. In 2018 Levente Zoltán Király and Gábor Tokai published a proposed reading in Cryptologia,
+    as a code for a Christian devotional text; Benedek Láng supports it, other commentators doubt it, and the authors
+    have not published a full account.
+  why_it_matters: Like the Voynich manuscript, it is a test case for telling a real unknown script from an invented
+    one.
+  events:
+  - date: '2018'
+    kind: claim
+    who: Levente Zoltán Király, Gábor Tokai
+    url: https://doi.org/10.1080/01611194.2018.1449147
+    note: '"Cracking the code of the Rohonc Codex", Cryptologia 42(4): the authors read the script as a code in
+      which signs stand for whole words, with content paraphrasing New Testament texts. The language of the underlying
+      text is not given.'
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Rohonc_Codex
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  - wikipedia-unsolved-cryptograms
+  tags:
+  - manuscript
+  - hungary
+  - possible-hoax
+  confidence: 'Status left at open although a peer-reviewed reading exists (2018): it is partial, and I found no
+    source saying specialists have accepted it; a case could be made for claimed. Page count, holding library and
+    the 2018 citation are from the Wikipedia article read 2026-11-26; reception is from a search summary of cryptology
+    blogs. One search found nothing dated 2025-2026. The DOI is as given in the journal record shown in search results
+    and was not opened.'
+  last_verified: '2026-11-26'
+- id: rongorongo-decipherment
+  title: Decipherment of Rongorongo
+  aliases:
+  - Kohau rongorongo
+  - Easter Island script
+  domain: humanities-decipherment
+  subdomain: Oceanian scripts
+  kind: problem
+  status: open
+  summary: Rongorongo is a system of glyphs carved on about two dozen wooden objects from Rapa Nui (Easter Island).
+    Nobody can read it, and scholars still dispute whether it is true writing and whether it was invented before
+    European contact in 1722. In a 2024 radiocarbon study, Silvia Ferrara and colleagues dated the wood of one tablet
+    to 1493-1509, which gives a lower bound on its age but not the carving date.
+  why_it_matters: If it predates contact, it would be one of the very few independent inventions of writing.
+  events:
+  - date: 2024-02
+    kind: update
+    who: Silvia Ferrara et al.
+    url: https://www.smithsonianmag.com/smart-news/research-reveals-the-natives-of-easter-island-invented-a-written-language-from-scratch-180983793/
+    note: 'Scientific Reports radiocarbon study of four tablets held in Rome: three date to the 18th-19th centuries
+      and the wood of one to 1493-1509, before European contact.'
+  - date: 2026-05
+    kind: update
+    who: Evgeniya Korovina
+    url: https://aclanthology.org/2026.lt4hala-1.16/
+    note: LT4HALA 2026 workshop paper tested a one-glyph-one-syllable hypothesis with a genetic algorithm scored
+      on Rapa Nui n-gram statistics; a pure syllabic model did not fit. Not a reading.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Rongorongo
+  - label: Language Log on the independent-invention claim
+    url: https://languagelog.ldc.upenn.edu/nll/?p=63139
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  tags:
+  - rapa-nui
+  - script
+  - independent-invention
+  confidence: Smithsonian (2024-02-15), the Language Log critique (2024-03-21) and the ACL Anthology record read
+    2026-11-26; Wikipedia read as raw wikitext. One search run found no new dating study and no accepted reading
+    in 2025-26.
+  last_verified: '2026-11-26'
+- id: tamam-shud-code
+  title: The Tamam Shud (Somerton Man) code
+  domain: humanities-decipherment
+  subdomain: modern cryptograms
+  kind: problem
+  status: open
+  year_posed: 1949
+  summary: A man found dead on Somerton Park beach, Adelaide, on 1 December 1948 was linked to a copy of the Rubaiyat
+    containing a pencilled sequence of letters. In July 2022 Derek Abbott and genealogist Colleen Fitzpatrick identified
+    him through DNA as Carl "Charles" Webb, though police did not formally confirm it. The letter sequence has never
+    been deciphered; analyses suggest the initial letters of words from an unknown text.
+  why_it_matters: The code is the last unexplained piece of Australia's best-known cold case.
+  events:
+  - date: '2022-07-26'
+    kind: update
+    who: Derek Abbott, Colleen Fitzpatrick
+    url: https://spectrum.ieee.org/somerton-man
+    note: Identification of the man as Carl "Charles" Webb from DNA in hair on the plaster death mask; the letter
+      sequence remained unread. The linked account is Abbott's own, published in IEEE Spectrum in March 2023.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Tamam_Shud_case
+  in_catalogs:
+  - wikipedia-unsolved-cryptograms
+  tags:
+  - cipher
+  - cold-case
+  - australia
+  confidence: Two searches on 2026-11-26 found no police or coronial confirmation of the Webb identification and
+    no reading of the letters in 2023-2026. Dates and names are from the Wikipedia article and Abbott's IEEE Spectrum
+    article, both read the same day.
+  last_verified: '2026-11-26'
+- id: vesuvius-challenge
+  title: Vesuvius Challenge (Herculaneum scrolls)
+  domain: humanities-decipherment
+  subdomain: papyrology / virtual unwrapping
+  kind: challenge
+  status: open
+  posed_by: Nat Friedman, Daniel Gross, Brent Seales
+  year_posed: 2023
+  summary: The Herculaneum papyri were carbonised by the eruption of Vesuvius in 79 CE and cannot be unrolled physically.
+    The Vesuvius Challenge pays for open-source tools that virtually unwrap CT scans and detect ink with machine
+    learning; a 2023 grand prize was awarded for reading about 5% of one scroll. In June 2026 the Challenge's own
+    team reported reading the whole preserved text of PHerc. 1667, and the titles of two other scrolls have been
+    recovered. A new $1M Grand Prize for fully unrolling and reading a further scroll is open until June 2027.
+  why_it_matters: Hundreds of unread scrolls from the only surviving library of classical antiquity could be recovered.
+  prize:
+    amount: 1000000
+    currency: USD
+    usd_approx: 1000000
+    sponsor: Vesuvius Challenge
+    active: true
+    deadline: '2027-06-25'
+    conditions: '2027 Grand Prize pool of $1M: $800k to the first team to fully unroll and make readable one of
+      13 eligible scrolls (100% of the recto, at least 70% of preserved characters legible per counted column, open-source
+      and reproducible), then $100k, $50k and $50k for second to fourth. Separate First Letters prizes ($50k per
+      scroll, up to five more scrolls), a $50k PHerc. Paris. 4 title prize and monthly progress prizes; the site
+      lists an open pool of $2.14M.'
+    url: https://scrollprize.org/prizes
+  events:
+  - date: '2023-03-15'
+    kind: launched
+    who: Nat Friedman, Daniel Gross, Brent Seales
+    url: https://scrollprize.org/grandprize
+    note: Challenge launched with a grand prize for reading passages from a sealed scroll.
+  - date: '2024-02-05'
+    kind: award
+    who: Youssef Nader, Luke Farritor, Julian Schilliger
+    ai_involved: true
+    url: https://scrollprize.org/grandprize
+    note: 2023 Grand Prize ($700k of an $850k pool) for machine-learning ink detection that recovered passages of
+      an Epicurean text, about 5% of the scroll.
+  - date: '2025-05-05'
+    kind: award
+    who: Marcel Roth, Micha Nowak
+    ai_involved: true
+    url: https://finebooksmagazine.com/news/title-work-deciphered-sealed-herculaneum-scroll-digital-unwrapping
+    note: 'First Title Prize ($60k) for reading the title and author inside sealed scroll PHerc. 172: Philodemus,
+      On Vices.'
+  - date: '2026-06-25'
+    kind: record
+    who: Vesuvius Challenge team
+    ai_involved: true
+    url: https://scrollprize.org/firstscroll
+    note: 'Announced that PHerc. 1667 had been virtually unwrapped and read end to end: the lower parts of about
+      22 columns of an ethical treatise the team places in a Stoic context. The work was done mainly by the Challenge''s
+      own team, so no prize was attached. The same release reported the title of PHerc. 139 (Philodemus, On Gods,
+      Book 8).'
+  - date: '2026-06-27'
+    kind: preprint
+    who: Giorgio Angelotti, Stephen Parsons, Federica Nicolardi, Brent Seales et al.
+    ai_involved: true
+    url: https://arxiv.org/abs/2606.29085
+    note: '"Complete virtual unwrapping and reading of a rolled Herculaneum papyrus" (27 authors; nine papyrologists
+      transcribed the text); revised 2026-11-23. Not yet peer reviewed.'
+  - date: '2026-07-15'
+    kind: launched
+    who: Vesuvius Challenge
+    url: https://scrollprize.substack.com/p/a-new-1m-grand-prize-for-2027
+    note: New $1M Grand Prize announced for fully unrolling and reading another scroll by 25 June 2027.
+  - date: '2026-08-06'
+    kind: award
+    url: https://scrollprize.substack.com/p/335k-awarded-in-july
+    note: $33.5k in July progress prizes split among 13 teams and individuals.
+  - date: 2026-11
+    kind: award
+    ai_involved: true
+    url: https://scrollprize.org/winners
+    note: First Letters prizes of $50k each awarded in October and November 2026 for first legible letters in PHerc.
+      343, 306B, 211, 846A and 846B. The winners page lists $2,199,250 awarded since 2023.
+  ai_involvement: assisted
+  links:
+  - label: Open prizes
+    url: https://scrollprize.org/prizes
+  - label: Winners
+    url: https://scrollprize.org/winners
+  - label: First complete reading of a scroll (June 2026)
+    url: https://scrollprize.org/firstscroll
+  - label: Preprint on PHerc. 1667 (arXiv)
+    url: https://arxiv.org/abs/2606.29085
+  tags:
+  - herculaneum
+  - papyri
+  - ct-scanning
+  - machine-learning
+  - prize
+  confidence: scrollprize.org prizes, winners, grand-prize and first-scroll pages, the arXiv abstract and the newsletter
+    archive read 2026-11-26; one search run. Grand Prize amounts, deadline and conditions are from the sponsor's
+    prizes page. The launch date (2023-03-15) and award announcement date (2024-02-05) are from the sponsor's grand-prize
+    page; its winners page dates that prize by its 2023-12-31 deadline. The PHerc. 1667 reading is the team's own
+    claim in a preprint; a Stoic attribution is the authors' interpretation and independent review was not found.
+    The earlier 'about $1.87M paid' figure was not in its cited source and was replaced by the winners-page total.
+  last_verified: '2026-11-26'
+- id: voynich-manuscript
+  title: The Voynich manuscript
+  aliases:
+  - Beinecke MS 408
+  domain: humanities-decipherment
+  subdomain: cryptograms and unknown scripts
+  kind: problem
+  status: open
+  summary: The Voynich manuscript is an illustrated codex written in an unknown script, with vellum radiocarbon
+    dated to the early fifteenth century, now at Yale's Beinecke Library. Nobody knows whether it encodes a natural
+    language, a cipher, or meaningless text. In 2026 Lisa Fagin Davis and Colin Layfield argued that its leaves
+    were bound out of their intended order.
+  why_it_matters: It is the best-known test case for linguistic, cryptanalytic and statistical decipherment methods.
+  events:
+  - date: '2025'
+    kind: update
+    who: Michael A. Greshko
+    url: https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript
+    note: Cryptologia paper on the "Naibbe" cipher, a hand-executable cipher that turns Latin or Italian into Voynich-like
+      text; the author says it cannot be exactly how the manuscript was made.
+  - date: '2026-10-19'
+    kind: update
+    who: Colin Layfield, Lisa Fagin Davis
+    url: https://www.livescience.com/archaeology/undeciphered-voynich-manuscript-may-have-been-bound-out-of-order-study-finds
+    note: Digital Medievalist study arguing the manuscript was meant as loose single bifolia and was later bound
+      out of order, so analyses that rely on page sequence need revisiting.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Voynich_manuscript
+  - label: Layfield and Davis 2026 (Digital Medievalist)
+    url: https://journals.openedition.org/digitalmedievalist/2331
+  in_catalogs:
+  - wikipedia-undeciphered-writing
+  - wikipedia-unsolved-cryptograms
+  tags:
+  - cipher
+  - manuscript
+  - medieval
+  confidence: The Art Newspaper (2026-01-07) and Live Science (2026-10-20) read 2026-11-26; Wikipedia read as raw
+    wikitext; one search run. The search found several self-published 2026 claims to have identified a language,
+    none peer reviewed, and one whose authors withdrew their own earlier claims in a revised report; none is listed
+    as an event. The Greshko paper's year is inferred from its DOI.
+  last_verified: '2026-11-26'
+- id: zodiac-z13-z32-ciphers
+  title: Zodiac Killer Z13 and Z32 ciphers
+  domain: humanities-decipherment
+  subdomain: modern cryptograms
+  kind: problem
+  status: open
+  year_posed: 1970
+  summary: The Zodiac Killer sent four ciphers to San Francisco Bay Area newspapers in 1969-70. Z408 was solved
+    in August 1969 and Z340 on 5 December 2020 by David Oranchak, Sam Blake and Jarl Van Eycke. The two short ones,
+    Z13 ("My name is ...") and Z32, are too short for a unique solution; hundreds of proposed readings exist and
+    none can be verified.
+  why_it_matters: Z13 purportedly encodes the killer's name in a case that remains officially open.
+  events:
+  - date: '2020-12-05'
+    kind: update
+    who: David Oranchak, Sam Blake, Jarl Van Eycke
+    url: https://en.wikipedia.org/wiki/Zodiac_Killer
+    note: Z340 solved; the FBI verified the solution.
+  - date: 2021-06
+    kind: claim
+    who: Fayçal Ziraoui
+    url: https://oxygen.com/crime-news/faycal-ziraoui-says-he-cracked-remaining-zodiac-ciphers
+    note: Press reports of Ziraoui's claimed Z13 and Z32 solutions, which he had posted on forums from January 2021.
+      Oranchak said it is practically impossible to tell whether any proposed solution to such short ciphers is
+      correct.
+  ai_involvement: none
+  links:
+  - label: History.com overview
+    url: https://www.history.com/news/the-zodiac-ciphers-what-we-know
+  - label: Wikipedia (Zodiac Killer)
+    url: https://en.wikipedia.org/wiki/Zodiac_Killer
+  tags:
+  - cipher
+  - true-crime
+  - short-cipher
+  confidence: One search on 2026-11-26 found no verified Z13 or Z32 solution and no 2025-2026 claim of note. Cipher
+    dates are from the Wikipedia article and the Ziraoui details from the Oxygen article, both read the same day.
+    The History.com page redirects by region and was not re-read.
+  last_verified: '2026-11-26'

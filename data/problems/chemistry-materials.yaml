@@ -1,0 +1,751 @@
+- id: artificial-photosynthesis
+  title: Practical artificial photosynthesis (solar fuels)
+  aliases:
+  - artificial leaf
+  - solar-to-fuel conversion
+  domain: chemistry-materials
+  subdomain: photoelectrochemistry
+  kind: problem
+  status: open
+  summary: Devices that use sunlight alone to make fuels from water and CO2 remain lab-scale, with low efficiency
+    or short lifetimes. Groups reporting bias-free devices in 2025-2026 claimed records of 5.41% solar-to-fuel for
+    CO2-to-CO and 4.15% for hydrogen peroxide. Higher figures exist only with wired photovoltaic-electrolyser combinations
+    or concentrated light, which makes comparisons hard.
+  why_it_matters: Stable, cheap solar fuels would provide storable energy and chemical feedstocks without fossil
+    carbon.
+  events:
+  - date: '2025-12-08'
+    kind: record
+    who: Yingpu Bi and colleagues (Lanzhou Institute of Chemical Physics)
+    url: https://www.eurekalert.org/news-releases/1108958
+    note: Bias-free photovoltaic-photoelectrochemical CO2-to-CO at 5.41% solar-to-fuel efficiency (Nano-Micro Letters);
+      "record" is the authors' description.
+  - date: '2026-04-13'
+    kind: record
+    who: Tae-Hyuk Kwon, Ji-Wook Jang and colleagues (UNIST)
+    url: https://view.asiae.co.kr/en/article/2026050620144125940
+    note: Dye-sensitised bias-free hydrogen peroxide production at 4.15% solar-to-fuel with 150 h stability (Advanced
+      Functional Materials); "record" is the institute's description.
+  ai_involvement: none
+  links:
+  - label: EurekAlert on the CO2-to-CO device
+    url: https://www.eurekalert.org/news-releases/1108958
+  - label: Asia Economy on the UNIST electrode (May 2026)
+    url: https://view.asiae.co.kr/en/article/2026050620144125940
+  tags:
+  - solar-fuels
+  - photocatalysis
+  - co2-reduction
+  last_verified: '2026-11-26'
+  confidence: EurekAlert release and Asia Economy report read 2026-11-26. The UNIST page formerly linked now redirects
+    to the department home page and was replaced. Neither record claim was checked against an independent comparison.
+- id: co2-electroreduction-to-multicarbon-products
+  title: Durable electrochemical CO2 reduction to ethylene and other multicarbon products
+  domain: chemistry-materials
+  subdomain: electrocatalysis
+  kind: problem
+  status: open
+  summary: Copper catalysts can turn CO2 and electricity into ethylene and ethanol, but carbonate and salt build-up,
+    electrode flooding and copper restructuring usually end operation within hundreds of hours. The longest run
+    found is a pure-water-fed six-cell stack that operated for over 1,000 hours at 10 A with about 50% ethylene
+    selectivity (Nature Energy, 2024). Industrial electrolysers need years of stable operation.
+  why_it_matters: Durable CO2 electrolysis would let renewable power make chemicals that now come from oil.
+  events:
+  - date: 2024-01
+    kind: record
+    who: Hong Kong Polytechnic University team (post by Shu Ping Lau)
+    url: https://communities.springernature.com/posts/durable-electrocatalytic-co2-reduction-to-ethylene-system-via-eliminating-carbonate-formation
+    note: Pure-water-fed system runs for more than 1,000 h at 10 A with about 50% Faradaic efficiency to ethylene
+      by avoiding carbonate formation (Nature Energy).
+  ai_involvement: none
+  links:
+  - label: Springer Nature community post on the durable system
+    url: https://communities.springernature.com/posts/durable-electrocatalytic-co2-reduction-to-ethylene-system-via-eliminating-carbonate-formation
+  - label: OSTI paper on flooding and durability
+    url: https://www.osti.gov/pages/servlets/purl/3020641
+  tags:
+  - co2-reduction
+  - electrolysis
+  - copper
+  last_verified: '2026-11-26'
+  confidence: Springer Nature community post (dated 2024-01-05) read 2026-11-26; one search found no longer ethylene
+    run reported in 2025-2026.
+- id: crystal-structure-prediction-blind-test
+  title: CCDC crystal structure prediction blind test
+  aliases:
+  - CSP blind test
+  domain: chemistry-materials
+  subdomain: crystal engineering
+  kind: benchmark
+  status: open
+  posed_by: Cambridge Crystallographic Data Centre
+  year_posed: 1999
+  summary: A periodic blind test of whether groups can predict how a given organic molecule packs in a crystal,
+    from its chemical diagram alone. The seventh test, published in 2024, found many methods reproduced a small
+    flexible target but few succeeded on complex ones; periodic DFT-D ranking and one machine-learned potential
+    agreed with experiment in many cases, and crystallographic disorder emerged as a theme.
+  why_it_matters: Unpredicted polymorphs have forced drug recalls, so reliable prediction matters to pharmaceutical
+    development.
+  events:
+  - date: '2024-10-17'
+    kind: update
+    who: Lily Hunnisett, Jason Cole et al. (CCDC and participating groups)
+    ai_involved: true
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11789160/
+    note: Seventh blind test structure-ranking paper published in Acta Cryst. B 80, 548-574. One machine-learned
+      model, using system-specific AIMNet potentials, agreed with experiment in many cases.
+  ai_involvement: assisted
+  links:
+  - label: Seventh blind test, structure ranking
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11789160/
+  - label: Seventh blind test, structure generation
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11789161/
+  - label: IUCr newsletter on the seventh test
+    url: https://www.iucr.org/news/newsletter/volume-28/number-4/seventh-crystal-structure-prediction-blind-test-brings-new-challenges-for-computational-chemists
+  tags:
+  - crystal-structure-prediction
+  - polymorphs
+  - benchmark
+  confidence: Ranking paper read on PMC 2026-11-26. One search found no announcement of an eighth blind test. The
+    CCDC's own blind-test page returned only navigation text, and the IUCr page blocks automated fetches. First
+    test in 1999 is from a search summary; the polymorph recall example is general knowledge.
+  last_verified: '2026-11-26'
+- id: direct-methane-to-methanol
+  title: Direct selective oxidation of methane to methanol
+  domain: chemistry-materials
+  subdomain: catalysis
+  kind: problem
+  status: open
+  summary: Converting methane straight to methanol under mild conditions has been a goal of catalysis for decades.
+    The C-H bond in methane is strong, and methanol oxidises more easily than methane, so gains in conversion come
+    at the cost of selectivity. 2025-2026 work on copper zeolites, ceria and tandem Pt/CeO2-copper systems improved
+    yields, but no process runs at scale.
+  why_it_matters: A direct route would turn stranded and flared gas into a liquid fuel and feedstock instead of
+    CO2.
+  ai_involvement: none
+  links:
+  - label: RSC Advances, Ni-modified Cu/ZSM-5 (2025)
+    url: https://pubs.rsc.org/en/Content/ArticleLanding/2025/RA/D5RA01115A
+  - label: EurekAlert on a tandem methane-to-methanol system
+    url: https://www.eurekalert.org/news-releases/1151780
+  tags:
+  - methane
+  - catalysis
+  - c-h-activation
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-10-29'
+    kind: update
+    who: Yulian He and colleagues (Shanghai Jiao Tong University)
+    url: https://www.eurekalert.org/news-releases/1151780
+    note: Tandem Pt/CeO2 and copper system gives 14.38 mmol methanol per gram of catalyst per hour at 180 C in batch
+      tests, keeping about 83% activity after five cycles.
+  confidence: EurekAlert release (2026-11-13) read 2026-11-26; the RSC Advances page blocks automated fetches. No
+    search was spent on this entry, and no report of an industrial process was seen.
+- id: electrochemical-nitrogen-fixation
+  title: Efficient electrochemical nitrogen fixation to ammonia
+  aliases:
+  - nitrogen reduction reaction
+  - green ammonia
+  domain: chemistry-materials
+  subdomain: electrocatalysis
+  kind: problem
+  status: open
+  summary: The Haber-Bosch process uses about 1-2% of world energy and runs at high temperature and pressure. Lithium-mediated
+    electrochemical reduction is the most widely reproduced route to ammonia at ambient temperature. A 2026 Science
+    paper reported a Faradaic efficiency of 98% at 100 mA/cm2, but energy efficiency of about 21% and stability
+    over tens of hours remain far from industrial needs.
+  why_it_matters: Ammonia feeds roughly half the world through fertiliser and is a candidate carbon-free fuel.
+  events:
+  - date: 2026-02
+    kind: record
+    who: Qiang Zhang, Tao Cheng and colleagues (Soochow University)
+    url: https://tcheng-suda.github.io/blog/2026/02/nh3
+    note: 'Science 391, 724-729: a layered solid-electrolyte interphase gives 98% Faradaic and 21% energy efficiency
+      at 100 mA/cm2; about 80% Faradaic efficiency held for 40 h.'
+  ai_involvement: none
+  links:
+  - label: Lithium-mediated nitrogen reduction mechanisms (iScience, PMC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8482511/
+  - label: Group announcement of the 2026 Science paper
+    url: https://tcheng-suda.github.io/blog/2026/02/nh3
+  - label: Energy & Environmental Science 2026 paper
+    url: https://pubs.rsc.org/af/content/articlelanding/2026/ee/d5ee06529a
+  tags:
+  - ammonia
+  - nitrogen-fixation
+  - electrochemistry
+  confidence: The Science paper's title, volume, pages and headline numbers were read from the corresponding author's
+    group page on 2026-11-26 (DOI 10.1126/science.adw5462); the paper itself and the EBSCO page formerly cited return
+    403. The author names formerly given could not be confirmed and were replaced by those on the group page. The
+    RSC paper also blocks fetches, so the 92.5% at 4 bar figure was removed. The Haber-Bosch energy share is a commonly
+    cited figure.
+  last_verified: '2026-11-26'
+- id: enzymatic-plastic-recycling-at-scale
+  title: Enzymatic plastic degradation at industrial scale
+  aliases:
+  - PET biorecycling
+  - plastic-eating enzymes
+  domain: chemistry-materials
+  subdomain: polymer chemistry / biocatalysis
+  kind: problem
+  status: open
+  summary: Engineered PETase enzymes can depolymerise PET back to monomers in the lab, but no plant yet runs the
+    process at commercial scale, and enzymes for polyolefins such as polyethylene remain elusive. Carbios, the leading
+    developer, pushed both its Longlaville (France) plant and its Chinese joint venture with Wankai back to the
+    first half of 2028. In August 2026 it said it would miss its September financing deadline for Longlaville, which
+    postpones the plant further.
+  why_it_matters: Most plastic is never recycled, and enzymatic recycling could give closed-loop recovery of mixed
+    and coloured waste.
+  events:
+  - date: '2025-12-18'
+    kind: update
+    who: Carbios
+    url: https://resource-recycling.com/plastics/2025/12/19/carbios-delays-french-pet-recycling-plant-by-3-months/
+    note: Longlaville commissioning moved to H1 2028, conditional on financing by the end of Q1 2026.
+  - date: '2026-03-30'
+    kind: update
+    who: Carbios
+    url: https://www.carbios.com/en/supported-by-significant-progress-in-the-financing-of-its-industrial-project-in-france-carbios-confirms-its-objective-to-build-the-longlaville-plant/
+    note: EUR 42.5M of public funding secured; remaining financing still under discussion, with financial close
+      targeted for Q3 2026.
+  - date: '2026-06-03'
+    kind: update
+    who: Carbios and Wankai New Materials
+    url: https://apparelinsider.com/carbios-delays-china-pet-biorecycling-plant-to-2028/
+    note: Haining (China) plant delayed by about a year to H1 2028; Carbios cites technical work needed to adapt
+      the process to the site.
+  - date: '2026-08-03'
+    kind: update
+    who: Carbios
+    url: https://www.finanznachrichten.de/nachrichten-2026-08/69202383-carbios-provides-an-update-on-the-financing-of-its-longlaville-plant-project-399.htm
+    note: Carbios says the 30 September 2026 financial close "will not be met", which postpones the start of production
+      at Longlaville.
+  ai_involvement: none
+  links:
+  - label: Resource Recycling on the French delay
+    url: https://resource-recycling.com/plastics/2025/12/19/carbios-delays-french-pet-recycling-plant-by-3-months/
+  - label: Apparel Insider on the China delay
+    url: https://apparelinsider.com/carbios-delays-china-pet-biorecycling-plant-to-2028/
+  - label: Carbios press release on financing (March 2026)
+    url: https://www.carbios.com/en/supported-by-significant-progress-in-the-financing-of-its-industrial-project-in-france-carbios-confirms-its-objective-to-build-the-longlaville-plant/
+  - label: Carbios financing update (August 2026)
+    url: https://www.finanznachrichten.de/nachrichten-2026-08/69202383-carbios-provides-an-update-on-the-financing-of-its-longlaville-plant-project-399.htm
+  tags:
+  - plastics
+  - recycling
+  - enzymes
+  - pet
+  confidence: Four reports and press releases read 2026-11-26. The apparel trade article is dated 3 June 2026, which
+    may be later than the announcement itself. Carbios's half-year update of 24 September 2026 was not read, so
+    no new start date is given. The polyolefin statement is general knowledge.
+  last_verified: '2026-11-26'
+- id: feynman-grand-prize
+  title: Feynman Grand Prize (nanotechnology)
+  domain: chemistry-materials
+  subdomain: molecular nanotechnology
+  kind: prize
+  status: open
+  posed_by: Foresight Institute (sponsors James Von Ehr and Marc Arnold)
+  year_posed: 1995
+  summary: A $250,000 prize for the first team to design, build and demonstrate both a working nanoscale robotic
+    arm and a nanoscale 8-bit adder meeting set specifications. Foresight announced it in 1995 with funds from James
+    Von Ehr and Marc Arnold, and its prize page still lists it as yet to be claimed. Foresight's separate annual
+    Feynman Prizes are recognition awards and are not covered here.
+  why_it_matters: The prize defines a concrete milestone for atomically precise manufacturing.
+  prize:
+    amount: 250000
+    currency: USD
+    usd_approx: 250000
+    sponsor: Foresight Institute (funds donated by James Von Ehr and Marc Arnold)
+    active: true
+    deadline: null
+    conditions: Demonstrate a robotic arm fitting in a 100 nm cube with 0.1 nm positioning accuracy, and a computing
+      device fitting in a 50 nm cube that adds two 8-bit numbers, to the published specification.
+    url: https://legacy.foresight.org/GrandPrize.1.html
+  ai_involvement: none
+  links:
+  - label: Foresight Feynman Prizes page
+    url: https://foresight.org/prizes/feynman-prizes/
+  - label: Grand Prize specification (legacy Foresight site)
+    url: https://legacy.foresight.org/GrandPrize.1.html
+  - label: Feynman Prize in Nanotechnology (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Feynman_Prize_in_Nanotechnology
+  tags:
+  - nanotechnology
+  - molecular-machines
+  - foresight
+  - molecular-manufacturing
+  last_verified: '2026-11-26'
+  in_catalogs:
+  - wikipedia-challenge-awards
+  confidence: 'Foresight''s current prize page read 2026-11-26: it lists the Feynman Grand Prize at $250,000 as
+    yet to be claimed, and gives no deadline. Specification read on the legacy page; the 1995 announcement year
+    is from Wikipedia. No search was spent on this entry.'
+- id: glass-transition
+  title: Nature of the glass transition
+  aliases:
+  - glass problem
+  - ideal glass
+  domain: chemistry-materials
+  subdomain: condensed matter / physical chemistry
+  kind: problem
+  status: open
+  summary: When liquids are cooled fast enough they become rigid glasses without crystallising, and physicists do
+    not agree whether an underlying thermodynamic phase transition, a growing length scale or purely kinetic slowing
+    explains it. Philip Anderson called it the deepest unsolved problem in solid-state theory in 1995. In 2026 Gerhard
+    Jung and colleagues reported simulations that cooled a two-dimensional model liquid of up to 77 particles to
+    an ideal-glass state, and Jeppe Dyre and Mark Ediger reviewed three open problems in Nature Reviews Physics.
+  why_it_matters: Glasses and amorphous materials are everywhere, from windows to pharmaceuticals, yet we cannot
+    predict their properties from first principles.
+  events:
+  - date: 2026-08
+    kind: partial
+    who: Gerhard Jung, Misaki Ozawa, Giulio Biroli, Ludovic Berthier
+    url: https://www.uibk.ac.at/en/newsroom/2026/one-step-closer-to-the-ideal-glass/
+    note: 'PNAS 123(34): Monte Carlo simulations take a 2D glass-former in equilibrium down to zero temperature.
+      Systems had at most 77 particles; the ideal-glass temperature tends to zero as size grows, and three dimensions
+      are not yet done.'
+  ai_involvement: none
+  links:
+  - label: Physics Today, the mysterious glass transition
+    url: https://physicstoday.aip.org/opinion/the-mysterious-glass-transition
+  - label: Dyre and Ediger, three unsolved problems in glass science (Nature Reviews Physics, 2026)
+    url: https://forskning.ruc.dk/en/publications/physics-and-chemistry-perspectives-on-three-unsolved-problems-in-/
+  - label: Jung et al. preprint (arXiv)
+    url: https://arxiv.org/abs/2507.03590
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Glass_transition
+  - label: Amorphous solid (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Amorphous_solid
+  in_catalogs:
+  - wikipedia-unsolved-physics
+  tags:
+  - glass
+  - amorphous-solids
+  - statistical-physics
+  - amorphous
+  confidence: The Innsbruck release (2026-08-24; PNAS 123(34), doi 10.1073/pnas.2612355123) and the Roskilde record
+    for Dyre and Ediger (Nature Reviews Physics 8, 383-396, online 2026-05-07) were read on 2026-11-26. One search;
+    it also showed a February 2026 Physical Review Letters paper by another group on a 2D ideal glass, which I did
+    not open. The physics group may carry an overlapping entry.
+  last_verified: '2026-11-26'
+- id: high-entropy-materials-design
+  title: Predictive design of high-entropy alloys and ceramics
+  domain: chemistry-materials
+  subdomain: materials design
+  kind: problem
+  status: open
+  summary: High-entropy materials mix five or more elements in near-equal amounts, giving a vast composition space
+    with unusual strength, corrosion resistance and catalytic properties. Researchers cannot yet reliably predict
+    which compositions form single phases or what their properties will be. 2025 reviews name scarce data, black-box
+    models and an open debate over entropy-stabilised versus kinetically trapped phases as the main obstacles.
+  why_it_matters: Reliable prediction would replace slow trial-and-error synthesis across a composition space too
+    large to test.
+  ai_involvement: none
+  links:
+  - label: Metals review on AI-driven HEA design (2025)
+    url: https://mdpi.com/2075-4701/15/9/1012
+  - label: Machine learning for high-entropy alloys (arXiv)
+    url: https://arxiv.org/pdf/2209.03173
+  tags:
+  - high-entropy-alloys
+  - machine-learning
+  - materials-design
+  last_verified: '2026-11-26'
+  confidence: Links checked 2026-11-26 (the MDPI page blocks automated fetches; the arXiv PDF loads). The pages
+    were not re-read and no search was spent on this entry. Machine learning is a tool discussed in the linked reviews,
+    not part of a specific claim, so ai_involvement stays none.
+- id: iridium-free-acidic-water-oxidation-catalyst
+  title: Durable iridium-free catalysts for acidic water electrolysis
+  aliases:
+  - acidic oxygen evolution reaction
+  - PEM electrolyser anode
+  domain: chemistry-materials
+  subdomain: electrocatalysis
+  kind: problem
+  status: open
+  summary: Proton-exchange-membrane electrolysers, a leading way to make green hydrogen, depend on iridium oxide
+    anodes, and iridium is among the scarcest metals. Ruthenium- and manganese-based alternatives tend to dissolve
+    under acidic oxidation. The longest iridium-free run found is about 1,500 hours at 1 A/cm2 for a high-entropy
+    RuO2 reported in 2025, still far short of the tens of thousands of hours industry requires.
+  why_it_matters: Iridium supply could cap the scale-up of PEM electrolysis for green hydrogen.
+  events:
+  - date: '2025-07-26'
+    kind: record
+    who: Fangren Qian, Shuangming Chen, Qingjun Chen, Li Song et al. (USTC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12297328
+    note: 'Nature Communications 16, 6894: high-entropy RuO2 runs about 1,500 h at 1 A/cm2 in a PEM electrolyser.'
+  - date: '2026-04-08'
+    kind: update
+    who: PNNL and collaborators
+    url: https://www.pnnl.gov/publications/tantalum-oxide-stabilized-molybdenum-doped-ruthenium-oxide-electrocatalysts-pem-water
+    note: Tantalum-oxide-coated, molybdenum-doped RuO2 anode runs 100 h in a PEM electrolyser at 500 mA/cm2 (Applied
+      Catalysis B).
+  ai_involvement: none
+  links:
+  - label: High-entropy RuO2 paper (Nature Communications, PMC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12297328
+  - label: PNNL publication (2026)
+    url: https://www.pnnl.gov/publications/tantalum-oxide-stabilized-molybdenum-doped-ruthenium-oxide-electrocatalysts-pem-water
+  - label: Nanoscale review of acid-stable OER catalysts (2025)
+    url: https://pubs.rsc.org/en/Content/ArticleLanding/2025/NR/D5NR03118D
+  tags:
+  - water-splitting
+  - hydrogen
+  - iridium
+  - electrocatalysis
+  confidence: Nature Communications paper (PMC) and PNNL page read 2026-11-26; one search found no longer iridium-free
+    PEM run from 2026. The paper's abstract gives 50 C for the 1,500 h test and its methods section 80 C.
+  last_verified: '2026-11-26'
+- id: liquid-liquid-critical-point-of-water
+  title: Second (liquid-liquid) critical point of water
+  aliases:
+  - liquid-liquid transition in supercooled water
+  domain: chemistry-materials
+  subdomain: physical chemistry
+  kind: problem
+  status: claimed
+  posed_by: Peter Poole, Francesco Sciortino, Ulrich Essmann and H. Eugene Stanley
+  year_posed: 1992
+  summary: A 1992 hypothesis explains water's anomalies, such as its density maximum, by a second critical point
+    between two liquid forms deep in the supercooled region, where ice forms too fast to measure easily. In March
+    2026 Anders Nilsson's group at Stockholm University, with Kyung Hwan Kim's at POSTECH, reported in Science X-ray
+    laser measurements that place the point near 210 K and about 1,000 bar. Francesco Paesani, whose own simulations
+    had put it near 200 K, called it the closest an experiment has come but said it does not close the subject.
+  why_it_matters: Confirming the point would explain why water behaves unlike almost any other liquid.
+  events:
+  - date: 2025-02
+    kind: partial
+    who: Francesco Paesani group (UC San Diego), with Francesco Sciortino
+    url: https://www.sdsc.edu/news/2025/PR20250227_water_dual_phase.html
+    note: 'Nature Physics paper: simulations with neural-network many-body potentials place the critical point near
+      200 K and 1,250 atm.'
+  - date: 2026-03
+    kind: claim
+    who: Seonju You, Anders Nilsson, Kyung Hwan Kim and colleagues (Stockholm University, POSTECH)
+    url: https://www.su.se/english/divisions/department-of-physics/news/articles/2026-03-27-experimental-discovery-of-a-new-critical-point-in-water
+    note: '"Experimental evidence of a liquid-liquid critical point in supercooled water" (Science, doi 10.1126/science.aec0018):
+      amorphous ice melted by infrared laser and probed at PAL-XFEL; critical point placed at about 210 K (-63 C)
+      and 1,000 atm.'
+  - date: '2026-05-07'
+    kind: update
+    who: Francesco Paesani (comment)
+    url: https://physicstoday.aip.org/news/experiment-closes-in-on-a-second-critical-point-of-water
+    note: 'Physics Today report: Paesani says the work "does not close the subject on the LLCP"; the team could
+      not measure a correlation length because the ice samples varied.'
+  ai_involvement: none
+  links:
+  - label: Physics Today news
+    url: https://physicstoday.aip.org/news/experiment-closes-in-on-a-second-critical-point-of-water
+  - label: Stockholm University release
+    url: https://www.su.se/english/divisions/department-of-physics/news/articles/2026-03-27-experimental-discovery-of-a-new-critical-point-in-water
+  - label: Physics World (Apr 2026)
+    url: https://physicsworld.com/a/scientists-find-a-new-critical-point-in-supercooled-water/
+  - label: ScienceDaily (Mar 2026)
+    url: https://sciencedaily.com/releases/2026/03/260328043551.htm
+  tags:
+  - water
+  - supercooled-liquids
+  - critical-point
+  confidence: 'Status stays claimed: one experiment, described by an outside expert as not settling the question,
+    and no independent replication found. The Stockholm release (2026-03-27), Physics Today (2026-05-07), Physics
+    World (2026-04-20, which names the four 1992 authors) and the SDSC release were read on 2026-11-26; the Science
+    paper itself was not. The SDSC page gives 26 February 2025 while its URL says the 27th, so the event carries
+    the month only. The 2026 experiment did not use AI as far as the releases say. ai_involvement is none: machine
+    learning was used as an instrument here, which the catalog does not count as AI involvement.'
+  last_verified: '2026-11-26'
+- id: matbench-discovery
+  title: Matbench Discovery
+  domain: chemistry-materials
+  subdomain: materials discovery / machine learning
+  kind: benchmark
+  status: open
+  posed_by: Janosh Riebesell, Kristin Persson and colleagues
+  year_posed: 2023
+  summary: A benchmark that tests whether machine-learning models can identify thermodynamically stable new inorganic
+    crystals ahead of DFT. In the framework paper (Nature Machine Intelligence, June 2025) the authors found universal
+    interatomic potentials beat other approaches, with F1 scores up to about 0.82 in early rankings. On 26 November
+    2026 the live leaderboard listed 58 models, with a best F1 of 0.941.
+  why_it_matters: It gives a shared, prospective test of claims that AI can speed up materials discovery.
+  events:
+  - date: 2025-06
+    kind: update
+    who: Riebesell et al.
+    ai_involved: true
+    url: https://perssongroup.lbl.gov/papers/Riebesell_et_al-2025-Nature_Machine_Intelligence.pdf
+    note: Framework published in Nature Machine Intelligence.
+  - date: '2026-10-31'
+    kind: record
+    who: AI for Science Institute, Beijing, and IAPCM
+    ai_involved: true
+    url: https://matbench-discovery.materialsproject.org/
+    note: DPA-4.1-Max-OAM-PFT added to the leaderboard with F1 0.941, the highest listed on 26 November 2026.
+  ai_involvement: primary
+  links:
+  - label: Live leaderboard
+    url: https://matbench-discovery.materialsproject.org/
+  - label: Nature Machine Intelligence paper (PDF)
+    url: https://perssongroup.lbl.gov/papers/Riebesell_et_al-2025-Nature_Machine_Intelligence.pdf
+  - label: arXiv version
+    url: https://arxiv.org/html/2308.14920v3
+  tags:
+  - benchmark
+  - materials-discovery
+  - interatomic-potentials
+  last_verified: '2026-11-26'
+  confidence: Live leaderboard read 2026-11-26 (58 models; top F1 0.941, added 2026-10-31). The 0.82 figure from
+    the 2025 paper was not re-read. The earlier sentence naming companies that led the leaderboard could not be
+    confirmed and was removed.
+- id: open-catalyst-project
+  title: Open Catalyst Project (OC20) benchmark
+  domain: chemistry-materials
+  subdomain: catalysis / machine learning
+  kind: benchmark
+  status: open
+  posed_by: Meta AI (FAIR) and Carnegie Mellon University
+  year_posed: 2020
+  summary: A dataset of about 1.3 million DFT relaxations of adsorbates on catalyst surfaces (OC20), later extended
+    by OC22 and OC25, with fixed splits, a public leaderboard and community challenges. Researchers now use machine-learned
+    potentials trained on it for catalyst screening, but errors rise for chemistries absent from training. Predicting
+    catalytic activity from first principles remains open.
+  why_it_matters: Catalysts underpin most chemical manufacturing and energy conversion, and DFT screening is too
+    slow for large searches.
+  ai_involvement: assisted
+  links:
+  - label: Open Catalyst Project page (FAIR chemistry)
+    url: https://facebookresearch.github.io/fairchem/open-catalyst-project/
+  - label: OC20 dataset paper (arXiv)
+    url: https://arxiv.org/abs/2010.09990
+  - label: OC25 paper (arXiv)
+    url: https://arxiv.org/abs/2509.17862
+  tags:
+  - catalysis
+  - benchmark
+  - dft
+  - interatomic-potentials
+  confidence: Project page (opencatalystproject.org now redirects to the FAIR chemistry site) and both arXiv pages
+    read 2026-11-26. One search found no OC challenge open in 2025-2026. The current leaderboard and the NeurIPS
+    2021 challenge were not re-checked, so the latter was dropped from the summary.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2020-10-20'
+    kind: launched
+    who: Lowik Chanussot et al. (Meta FAIR and Carnegie Mellon University)
+    ai_involved: true
+    url: https://arxiv.org/abs/2010.09990
+    note: 'OC20 dataset and community challenges posted: 1,281,040 DFT relaxations and about 265 million single-point
+      evaluations for training machine-learned models.'
+  - date: '2025-09-22'
+    kind: preprint
+    who: Sushree Jagriti Sahoo, Mikael Maraschin, Joel Varley, Daniel Levine et al.
+    ai_involved: true
+    url: https://arxiv.org/abs/2509.17862
+    note: Open Catalyst 2025 (OC25) introduced, described by its authors as the largest dataset for solid-liquid
+      interfaces, with machine-learned models trained on it.
+- id: origin-of-homochirality
+  title: Origin of biological homochirality
+  domain: chemistry-materials
+  subdomain: prebiotic chemistry
+  kind: problem
+  status: open
+  summary: Life uses almost only left-handed amino acids and right-handed sugars, while ordinary chemistry makes
+    both forms equally. Proposed explanations include asymmetric photochemistry, autocatalytic amplification and
+    spin-polarised electrons. Furkan Ozturk and Dimitar Sasselov proposed in 2022 that magnetised magnetite could
+    bias prebiotic chemistry, and in 2023 they and co-authors crystallised an enantiopure RNA precursor on magnetite
+    from a racemic mixture. Which mechanism, if any, acted on the early Earth is not established.
+  why_it_matters: Homochirality is a precondition for the polymers of life, so its origin is part of the origin-of-life
+    problem.
+  events:
+  - date: '2023'
+    kind: partial
+    who: S. Furkan Ozturk, Ziwei Liu, John Sutherland, Dimitar Sasselov
+    url: https://arxiv.org/abs/2303.01394
+    note: 'Science Advances paper: crystallisation of racemic ribo-aminooxazoline on magnetite gives about 60% enantiomeric
+      excess, raised to homochiral crystals by a second crystallisation.'
+  - date: 2025-08
+    kind: update
+    who: S. Furkan Ozturk, Dimitar Sasselov
+    url: https://pubmed.ncbi.nlm.nih.gov/40828029/
+    note: 'PNAS article "Life''s homochirality: Across a prebiotic network" argues for establishing handedness through
+      the RNA precursor and passing it on to the whole network.'
+  - date: '2026-10-07'
+    kind: update
+    who: Henri Kagan, Kenso Soai
+    url: https://www.chemistryworld.com/news/explainer-why-has-work-on-homochirality-won-the-2026-nobel-prize-in-chemistry/4024328.article
+    note: Chemistry World reports the 2026 Nobel Prize in Chemistry to Henri Kagan and Kenso Soai "for the discovery
+      of non-linear effects and autocatalysis in asymmetric organic synthesis", work often cited as a route to amplifying
+      a small chiral excess. The prize does not settle the origin question.
+  ai_involvement: none
+  links:
+  - label: Ozturk and Sasselov proposal (PMC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9282223
+  - label: Ozturk et al. 2023, crystallisation on magnetite (arXiv)
+    url: https://arxiv.org/abs/2303.01394
+  - label: Companion 2023 Nature Communications paper
+    url: https://www.nature.com/articles/s41467-023-42130-8.pdf
+  - label: Wikipedia list of unsolved problems in chemistry
+    url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry
+  in_catalogs:
+  - wikipedia-unsolved-chemistry
+  tags:
+  - homochirality
+  - origin-of-life
+  - ciss
+  confidence: The 2023 event previously pointed at a Nature Communications PDF; the crystallisation result is the
+    Science Advances paper, whose arXiv listing (authors, journal reference, 60% figure) was read on 2026-11-26,
+    so the event and its author list were changed. The Nature Communications paper is kept as a link and was not
+    re-read. The 2025 PNAS item is from its PubMed title and a search summary (PubMed blocked the fetch). The Nobel
+    item is from the Chemistry World article read the same day; I did not check it against nobelprize.org. Two searches.
+    The earlier sentence about critics and surface confinement was removed because I found no source for it.
+  last_verified: '2026-11-26'
+- id: perovskite-solar-cell-stability
+  title: Long-term stability of perovskite solar cells
+  domain: chemistry-materials
+  subdomain: photovoltaic materials
+  kind: problem
+  status: open
+  summary: Lab perovskite cells reach about 27% efficiency and large modules approach 20%, but most devices degrade
+    under heat, moisture, light and UV within thousands of hours instead of lasting the 20-25 years expected of
+    silicon. Authors of 2026 reviews in Chemical Society Reviews and Energy & Environmental Science call operational
+    stability the main barrier to commercialisation, especially for tandem cells.
+  why_it_matters: Stable perovskites could make solar power cheaper and push tandem modules past silicon's efficiency
+    ceiling.
+  ai_involvement: none
+  links:
+  - label: Chemical Society Reviews (2026)
+    url: https://pubs.rsc.org/en/content/articlehtml/2026/cs/d5cs01085c
+  - label: Commercialisation keynote abstract (2026)
+    url: https://www.nanoge.org/proceedings/IPEROP26/68ebbffe5b0c9a34daf11c81
+  - label: pv magazine on a 5,000 h module test (2026)
+    url: https://www.pv-magazine.com/2026/01/15/researchers-achieve-record-perovskite-solar-module-stability-under-light-heat-and-uv-stress/
+  tags:
+  - perovskites
+  - photovoltaics
+  - stability
+  confidence: pv magazine report read 2026-11-26; one search found lab stability gains and no certified field lifetime
+    comparable to silicon. The RSC review page blocks automated fetches. The energy group may carry an overlapping
+    entry.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-01-15'
+    kind: record
+    who: Narges Yaghoobi Nia and colleagues (Iritaly Trading Company, EPFL and partners)
+    url: https://www.pv-magazine.com/2026/01/15/researchers-achieve-record-perovskite-solar-module-stability-under-light-heat-and-uv-stress/
+    note: 'Nature Energy paper reported by pv magazine: a 48 cm2 module at 18.5% efficiency kept about 95% of its
+      output after 5,000 h of 1-sun light soaking.'
+- id: practical-lithium-air-battery
+  title: A practical lithium-air battery
+  aliases:
+  - lithium-oxygen battery
+  domain: chemistry-materials
+  subdomain: energy storage
+  kind: problem
+  status: open
+  summary: Lithium-air cells have a theoretical energy density close to petrol, but side reactions, electrolyte
+    breakdown and poor round-trip efficiency limit lab cells to hundreds or about a thousand cycles at modest capacity.
+    No commercial cell exists. In November 2026 CATL's chief scientist described lithium-air as a long-term research
+    option, behind sodium-ion and solid-state cells.
+  why_it_matters: A practical cell could make long-range electric aviation and cheaper electric vehicles feasible.
+  ai_involvement: none
+  links:
+  - label: Battery Design, lithium-air chemistry
+    url: https://www.batterydesign.net/chemistry/lithium-air/
+  - label: Energy-Storage.news on Cambridge Li-air work
+    url: https://www.energy-storage.news/analyst-highlights-valley-of-death-risks-for-cambridge-unis-breakthrough-li-air-battery/
+  - label: Wikipedia list of unsolved problems in chemistry
+    url: https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry
+  - label: electrive on CATL and lithium-air (November 2026)
+    url: https://electrive.com/2026/11/10/catl-explores-lithium-air-batteries-as-a-long-term-research-focus
+  in_catalogs:
+  - wikipedia-unsolved-chemistry
+  tags:
+  - batteries
+  - lithium-air
+  confidence: Battery Design page and electrive report read 2026-11-26; one search found no 2026 cycle-life advance.
+    The earlier claim of a 960-hour cell was not on any page read and was removed. The Energy-Storage.news link
+    blocks automated fetches.
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-11-10'
+    kind: update
+    who: Wu Kai (CATL), reported by electrive
+    url: https://electrive.com/2026/11/10/catl-explores-lithium-air-batteries-as-a-long-term-research-focus
+    note: Report that CATL chief scientist Wu Kai presented lithium-air as a long-term research focus, with no target
+      year.
+- id: solid-state-lithium-metal-battery
+  title: Commercial solid-state lithium-metal batteries
+  domain: chemistry-materials
+  subdomain: energy storage
+  kind: problem
+  status: open
+  summary: Solid electrolytes paired with lithium-metal anodes promise higher energy density and safety, but lithium
+    dendrites, interface cracking and manufacturing cost have kept them out of consumer cars. Toyota's target has
+    slipped from 2020 to 2027-2028, and QuantumScape opened a pilot line in February 2026. A timeline tracker dated
+    September 2026 reported no all-solid-state cell in any customer car.
+  why_it_matters: The technology could extend EV range and cut fire risk.
+  events:
+  - date: '2026-10-21'
+    kind: update
+    who: Alexander C. Kaufman (MIT Technology Review)
+    url: https://www.technologyreview.com/2026/10/21/1146137/solid-state-batteries-impossible-issue
+    note: Review of the durability problem and slipping commercial timelines.
+  ai_involvement: none
+  links:
+  - label: MIT Technology Review (Oct 2026)
+    url: https://www.technologyreview.com/2026/10/21/1146137/solid-state-batteries-impossible-issue
+  - label: Battery Design production timelines
+    url: https://www.batterydesign.net/solid-state-production-timelines/
+  tags:
+  - batteries
+  - solid-state
+  - dendrites
+  last_verified: '2026-11-26'
+  confidence: MIT Technology Review article and Battery Design timeline page (content dated September 2026) read
+    2026-11-26. One search found no car deliveries with all-solid-state cells; a motorcycle maker's claimed solid-state
+    deliveries were not confirmed and are left out.
+- id: synthesis-of-element-120
+  title: Synthesis of element 120
+  aliases:
+  - unbinilium
+  domain: chemistry-materials
+  subdomain: superheavy element chemistry
+  kind: problem
+  status: open
+  summary: No element beyond oganesson (118) has been made, and the calcium-48 beams used for elements 114-118 cannot
+    reach 120 with available targets. In July 2024 Berkeley Lab made two atoms of livermorium (116) with a titanium-50
+    beam, the method planned for a titanium-50 plus californium-249 attempt at element 120. The team estimated 120
+    would be 10-20 times harder. No discovery has been reported, and sources disagree on whether the run has begun.
+  why_it_matters: Element 120 would open the eighth row of the periodic table and test predictions of an island
+    of stability.
+  events:
+  - date: '2024-07-23'
+    kind: partial
+    who: Berkeley Lab 88-Inch Cyclotron team (Jacklyn Gates)
+    url: https://newscenter.lbl.gov/2024/07/23/a-new-way-to-make-element-116-opens-the-door-to-heavier-atoms/
+    note: Livermorium made with a Ti-50 beam on Pu-244, demonstrating the route to element 120.
+  - date: '2026-09-02'
+    kind: update
+    who: Kristian Myhre (Oak Ridge National Laboratory)
+    url: https://indico2.riken.jp/event/5355/contributions/28965/
+    note: 'Conference abstract: Oak Ridge "is fabricating the 249Cf target" and Berkeley Lab "is on a path to explore"
+      element 120, with no start date given.'
+  ai_involvement: none
+  links:
+  - label: Berkeley Lab news
+    url: https://newscenter.lbl.gov/2024/07/23/a-new-way-to-make-element-116-opens-the-door-to-heavier-atoms/
+  - label: Chemistry World on the element 120 hunt
+    url: https://chemistryworld.com/news/element-120-may-now-be-in-reach-and-the-hunt-for-it-could-begin-next-year/4019871.article
+  - label: DOE Office of Science (Apr 2025)
+    url: https://www.energy.gov/science/henp/articles/new-progress-toward-discovery-new-elements
+  - label: Unbinilium (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Unbinilium
+  tags:
+  - superheavy-elements
+  - periodic-table
+  - nuclear-chemistry
+  confidence: DOE article, Chemistry World, Wikipedia and an Oak Ridge conference abstract read 2026-11-26; two
+    searches found no 2025-2026 Berkeley Lab announcement. Wikipedia says an attempt was ongoing as of September
+    2025, while the September 2026 abstract describes the target as still being fabricated. The Berkeley Lab news
+    page blocks automated fetches. The physics group may also list this.
+  last_verified: '2026-11-26'

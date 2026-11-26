@@ -1,0 +1,2744 @@
+- id: adaptyv-protein-design-competition
+  title: Adaptyv Bio protein design competition (EGFR binders)
+  domain: biology-medicine
+  subdomain: protein engineering
+  kind: challenge
+  status: prize_closed
+  posed_by: Adaptyv Bio
+  year_posed: 2024
+  summary: An open two-round competition in 2024 in which designers submitted EGFR-binding proteins that Adaptyv
+    Bio expressed and tested in its own lab. Participants sent more than 1,800 designs and Adaptyv tested 601; in
+    round 2, 378 of 400 expressed and 53 of those bound EGFR. Cradle placed first with a 1.2 nM binder made by mutating
+    the cetuximab scFv with protein language models, and the organisers' preprint reports 82 nM for the best de
+    novo binder. Adaptyv ran a second competition on a Nipah virus target over 2025 and 2026.
+  why_it_matters: Lab-tested public competitions give a realistic check on AI protein-design claims.
+  events:
+  - date: '2024-12-08'
+    kind: award
+    who: Cradle
+    ai_involved: true
+    url: https://adaptyvbio.substack.com/p/protein-design-competition-results
+    note: Round 2 results posted; 378 of 400 designs expressed and 53 bound EGFR; Cradle first with a 1.2 nM scFv
+      carrying 10 framework mutations of cetuximab, made with protein language models.
+  - date: '2025-04-23'
+    kind: preprint
+    who: Tudor-Stefan Cotet and co-authors with the Adaptyv competition organisers
+    url: https://www.biorxiv.org/content/10.1101/2025.04.17.648362v1
+    note: 'Crowdsourced protein design: lessons from the Adaptyv EGFR binder competition. Over 1,800 submissions,
+      601 tested, best de novo binder 82 nM and best optimised binder 1.21 nM.'
+  - date: 2026-01
+    kind: update
+    who: Adaptyv Bio
+    ai_involved: true
+    url: https://proteinbase.com/collections/nipah-binder-competition-results
+    note: Second competition (Nipah virus glycoprotein G) results released on Proteinbase; 1,196 designs tested,
+      1,028 expressed and 111 bound, top binder listed at 0.37 nM and top de novo binder at 1.4 nM.
+  ai_involvement: assisted
+  links:
+  - label: Competition results (round 2)
+    url: https://adaptyvbio.substack.com/p/protein-design-competition-results
+  - label: Lessons preprint (bioRxiv)
+    url: https://www.biorxiv.org/content/10.1101/2025.04.17.648362v1
+  - label: Nipah competition results (Proteinbase)
+    url: https://proteinbase.com/collections/nipah-binder-competition-results
+  tags:
+  - protein-design
+  - binders
+  - competition
+  confidence: Results post, bioRxiv abstract page and Proteinbase results read 2026-11-26. The winner's affinity
+    is 1.2 nM on the results post and 1.21 nM in the preprint; the 82 nM de novo figure is the preprint's. Neither
+    competition announced a cash prize. No formal winner list was published for the Nipah round, so the names given
+    are the top entries on the Proteinbase results table.
+  last_verified: '2026-11-26'
+- id: ageing-mechanisms-and-rejuvenation
+  title: Mechanisms of ageing and whether ageing can be reversed
+  aliases:
+  - biology of aging
+  - rejuvenation
+  - partial epigenetic reprogramming
+  domain: biology-medicine
+  subdomain: geroscience
+  kind: problem
+  status: open
+  summary: Researchers still debate what primarily drives biological ageing and whether it can be reversed in humans
+    rather than just slowed. Partial epigenetic reprogramming with Yamanaka factors has rejuvenated tissues in animals.
+    In 2026 the FDA cleared, and Life Biosciences dosed the first patient in, a phase 1 trial of ER-100, an OSK
+    reprogramming therapy delivered to one eye for glaucoma and NAION; the trial tests safety, not lifespan.
+  why_it_matters: Ageing is the largest risk factor for most chronic diseases, so a causal account could change
+    how all of them are treated.
+  events:
+  - date: '2026-01-28'
+    kind: update
+    who: Life Biosciences / FDA
+    url: https://longevity.technology/news/fda-clears-first-human-trial-of-epigenetic-reprogramming-therapy/
+    note: FDA clearance reported for the first human trial of a partial epigenetic reprogramming therapy, ER-100,
+      which delivers OCT4, SOX2 and KLF4 for open-angle glaucoma and NAION.
+  - date: '2026-06-09'
+    kind: update
+    who: Life Biosciences
+    url: https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/
+    note: Company announced the first participant dosed in the phase 1 trial of ER-100 (NCT07290244), testing safety
+      and tolerability with visual-function endpoints.
+  ai_involvement: none
+  links:
+  - label: Life Biosciences on first dosing
+    url: https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/
+  - label: MIT Technology Review on the reprogramming trial
+    url: https://www.technologyreview.com/2026/01/27/1131796/
+  tags:
+  - ageing
+  - reprogramming
+  - longevity
+  confidence: Company release read 2026-11-26; it gives 2026-06-09 for first dosing and NCT07290244, but no enrolment
+    number, so the earlier "up to 18 participants" figure was dropped. MIT Technology Review (27 Jan 2026) says
+    about a dozen volunteers. No trial results have been reported.
+  last_verified: '2026-11-26'
+- id: alzheimers-disease-causation
+  title: Cause of Alzheimer's disease and the amyloid hypothesis
+  aliases:
+  - amyloid cascade hypothesis
+  domain: biology-medicine
+  subdomain: neurology / neurodegeneration
+  kind: problem
+  status: open
+  summary: Researchers still dispute whether amyloid-beta plaques drive Alzheimer's disease or are one feature of
+    a broader process involving tau, inflammation and vascular damage. The anti-amyloid antibodies lecanemab and
+    donanemab clear plaques and slow decline modestly in trials. A Cochrane review published on 16 April 2026 pooled
+    17 trials and 20,342 participants and concluded that removing amyloid is not associated with clinically meaningful
+    effects, a conclusion the Alzheimer's Society, Eisai and several researchers contested because most of the pooled
+    trials tested discontinued antibodies. NICE still does not recommend either drug for NHS use and reopened its
+    appraisal after both manufacturers won appeals.
+  why_it_matters: About two decades of drug development have rested on the amyloid hypothesis, so its status directs
+    where research money goes.
+  events:
+  - date: '2025-06-19'
+    kind: update
+    who: NICE
+    url: https://www.alzheimer-europe.org/news/nice-publishes-final-guidance-recommending-against-routine-nhs-use-donanemab-and-lecanemab
+    note: NICE final draft guidance did not recommend lecanemab or donanemab for routine NHS use or managed access,
+      citing small benefits against cost; Eisai and Eli Lilly said they would appeal.
+  - date: '2026-04-16'
+    kind: update
+    who: Francesco Nonino, Edo Richard and co-authors (Cochrane)
+    url: https://pubmed.ncbi.nlm.nih.gov/41985900/
+    note: Cochrane review of amyloid-beta-targeting antibodies (CD016297), 17 trials and 20,342 participants, found
+      little to no clinically meaningful effect and likely increased risk of brain swelling and bleeding.
+  - date: '2026-07-30'
+    kind: update
+    who: NICE
+    url: https://pharmaceutical-journal.com/?p=421995
+    note: NICE committee met again on 8 July 2026 after successful appeals; Eisai accepted the committee's assumptions
+      for commercial talks on lecanemab and no final decision date has been set.
+  ai_involvement: none
+  links:
+  - label: Cochrane review (PubMed)
+    url: https://pubmed.ncbi.nlm.nih.gov/41985900/
+  - label: Alzheimer Europe on the NICE guidance
+    url: https://www.alzheimer-europe.org/news/nice-publishes-final-guidance-recommending-against-routine-nhs-use-donanemab-and-lecanemab
+  - label: Undark on rethinking the amyloid hypothesis (2025)
+    url: https://undark.org/2025/01/07/alzheimers-rethink-amyloid-hypothesis/
+  tags:
+  - alzheimers
+  - amyloid
+  - dementia
+  confidence: Cochrane record confirmed through NCBI (PMID 41985900, Nonino to Richard, 16 April 2026); trial and
+    participant counts and the criticisms come from news coverage, because alzheimers.org.uk and the Cochrane site
+    both refused automated fetches. Alzheimer Europe and the Pharmaceutical Journal (30 July 2026) supply the NICE
+    timeline, in which the appeals were upheld and the appraisal reopened with no new final guidance. Membership
+    of the Wikipedia unsolved-medicine list was checked on 2026-11-26 and that page does not list this problem,
+    so the catalog tag was removed.
+  last_verified: '2026-11-26'
+- id: antimicrobial-resistance-new-antibiotic-classes
+  title: New antibiotic classes against drug-resistant Gram-negative bacteria
+  aliases:
+  - antimicrobial resistance
+  - AMR
+  - discovery void
+  domain: biology-medicine
+  subdomain: infectious disease / drug discovery
+  kind: problem
+  status: open
+  summary: No new class of antibiotic for Gram-negative bacteria has been approved in about 50 years, while resistance
+    keeps rising. Roche, with collaborators at Harvard, described zosurabalpin in January 2024, a tethered macrocyclic
+    peptide that blocks the LptB2FGC transporter and so starves the outer membrane of lipopolysaccharide in carbapenem-resistant
+    Acinetobacter baumannii. Roche said in May 2025 that it would start a single pivotal phase 3 trial of about
+    400 patients in late 2025 or early 2026. No approval, and no confirmation that the phase 3 trial has begun,
+    had been reported as of this check.
+  why_it_matters: Drug-resistant infections already cause over a million deaths a year, and routine surgery depends
+    on working antibiotics.
+  events:
+  - date: '2024-01-05'
+    kind: partial
+    who: Roche with collaborators at Harvard
+    url: https://theconversation.com/new-antibiotic-zosurabalpin-shows-promise-against-drug-resistant-bacteria-an-expert-explains-how-it-works-220564
+    note: Zosurabalpin described in Nature (s41586-023-06799-7); it blocks the LptB2FGC machine that moves lipopolysaccharide
+      to the outer membrane of carbapenem-resistant Acinetobacter baumannii.
+  - date: '2025-05-27'
+    kind: update
+    who: Roche
+    url: https://pharmaphorum.com/news/roche-takes-new-antibiotic-phase-3-urgent-threat
+    note: Roche said zosurabalpin would move into a single pivotal phase 3 trial of about 400 hospitalised patients
+      with invasive CRAB infections, planned to start in late 2025 or early 2026.
+  ai_involvement: none
+  links:
+  - label: The Conversation on zosurabalpin
+    url: https://theconversation.com/new-antibiotic-zosurabalpin-shows-promise-against-drug-resistant-bacteria-an-expert-explains-how-it-works-220564
+  - label: Pharmaphorum on the phase 3 decision
+    url: https://pharmaphorum.com/news/roche-takes-new-antibiotic-phase-3-urgent-threat
+  tags:
+  - amr
+  - antibiotics
+  - gram-negative
+  confidence: Searched 2026-11-26 and found no 2026 news confirming that the phase 3 trial started, no first-patient
+    announcement and no approval; a ClinicalTrials.gov API query for "zosurabalpin" returned nothing, so the trial
+    may be registered under a code name. The 2024 mechanism and the May 2025 phase 3 plan are confirmed. AI-discovered
+    candidates such as halicin and abaucin remain preclinical and are not covered by this entry.
+  last_verified: '2026-11-26'
+- id: archon-genomics-xprize
+  title: Archon Genomics XPRIZE
+  domain: biology-medicine
+  subdomain: genome sequencing
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation
+  year_posed: 2006
+  summary: A $10M prize for sequencing 100 human genomes within 30 days at high accuracy and no more than $1,000
+    per genome, those terms as revised in November 2011. XPRIZE cancelled the prize in August 2013, shortly before
+    testing was due to begin, saying it had been "outpaced by innovation", and the money went back to the donors
+    because no master team agreements were in place.
+  why_it_matters: It is the clearest case of a prize made moot by the market reaching the goal first.
+  prize:
+    amount: 10000000
+    amount_paid: 0
+    currency: USD
+    usd_approx: 10000000
+    sponsor: Stewart Blusson (title sponsor Express Scripts)
+    active: false
+    url: https://en.wikipedia.org/wiki/Archon_X_Prize
+  events:
+  - date: 2006-10-04
+    kind: launched
+    url: https://en.wikipedia.org/wiki/Archon_X_Prize
+    note: Prize announced.
+  - date: 2013-08-22
+    kind: closed
+    url: https://en.wikipedia.org/wiki/Archon_X_Prize
+    note: Cancelled before evaluation; money returned to the donors.
+  ai_involvement: none
+  links:
+  - label: Wikipedia
+    url: https://en.wikipedia.org/wiki/Archon_X_Prize
+  in_catalogs:
+  - wikipedia-challenge-awards
+  - xprize
+  tags:
+  - genomics
+  - sequencing
+  - cancelled
+  confidence: Wikipedia article read 2026-11-26 and it confirms the 4 October 2006 announcement, the $10M from Stewart
+    Blusson, Express Scripts as title sponsor, the 22 August 2013 cancellation with the "outpaced by innovation"
+    wording, and the return of the money. The $1,000-per-genome and 100-genome terms are the November 2011 revision;
+    the article does not give the 2006 numeric targets.
+  last_verified: '2026-11-26'
+- id: biological-pattern-formation
+  title: How genes and physics produce biological form (pattern formation and morphogenesis)
+  aliases:
+  - morphogenesis
+  - Turing patterns
+  - positional information
+  domain: biology-medicine
+  subdomain: developmental biology
+  kind: problem
+  status: open
+  summary: Developmental biologists can name many genes and signals that pattern embryos, but cannot yet predict
+    an organism's shape from its genome. Turing reaction-diffusion and positional-information models explain parts
+    of the process, mostly in static tissues. Alex Plum and Mattia Serra argued in PRX Life in November 2025 that
+    a full account has to treat morphogen transport in tissues that are themselves moving and deforming.
+  why_it_matters: Predicting form from genes would underpin tissue engineering, regeneration and the study of birth
+    defects.
+  events:
+  - date: '2025-11-06'
+    kind: update
+    who: Alex M. Plum and Mattia Serra (UC San Diego)
+    url: https://journals.aps.org/prxlife/abstract/10.1103/h74q-3dgj
+    note: '"Morphogen patterning in dynamic tissues" (PRX Life 3, 043009) rewrites advection-reaction-diffusion
+      patterning in the moving frames of cells and defines a signalling range for deforming tissue.'
+  ai_involvement: none
+  links:
+  - label: Plum and Serra, PRX Life (2025)
+    url: https://journals.aps.org/prxlife/abstract/10.1103/h74q-3dgj
+  - label: Frontiers editorial on morphogenesis and patterning (2025)
+    url: https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2025.1712557/full
+  tags:
+  - morphogenesis
+  - development
+  - turing-patterns
+  confidence: Both 2025 sources read 2026-11-26. PRX Life 3, 043009 published 6 November 2025 by Plum and Serra;
+    the Frontiers item is an editorial by Glenn Edwards and Shinji Takada published 6 October 2025, not a research
+    paper. No claim of a solution found.
+  last_verified: '2026-11-26'
+- id: brain-preservation-prize
+  title: Brain Preservation Prize
+  domain: biology-medicine
+  subdomain: cryobiology / neuroscience
+  kind: prize
+  status: prize_closed
+  posed_by: Brain Preservation Foundation (Kenneth Hayworth)
+  year_posed: 2010
+  summary: The Brain Preservation Foundation offered a $100,000 prize, launched in 2010, for preserving every synapse
+    of a whole brain in a form that could be stored for centuries, verified by electron microscopy. 21st Century
+    Medicine won the small-mammal half with a rabbit brain in February 2016 using aldehyde-stabilised cryopreservation,
+    and the $80,000 large-mammal half with a pig brain in March 2018. The foundation's lead researcher on the winning
+    work now publishes as Aurelia Song, with Greg Fahy as senior author.
+  why_it_matters: The prizes set a verifiable standard for structural brain preservation, relevant to connectomics
+    and to cryonics claims.
+  prize:
+    amount: 80000
+    currency: USD
+    usd_approx: 80000
+    sponsor: Brain Preservation Foundation
+    active: false
+    deadline: null
+    conditions: Preserve synaptic connectivity across a whole large-mammal brain in a form compatible with long-term
+      storage.
+    url: https://www.brainpreservation.org/large-mammal-announcement/
+  events:
+  - date: '2016-02-09'
+    kind: award
+    who: 21st Century Medicine
+    url: https://en.wikipedia.org/wiki/Brain_Preservation_Foundation
+    note: Small Mammal Brain Preservation Prize awarded for a whole rabbit brain.
+  - date: '2018-03-13'
+    kind: award
+    who: 21st Century Medicine (lead researcher Aurelia Song, senior author Greg Fahy)
+    url: https://www.brainpreservation.org/large-mammal-announcement/
+    note: Large Mammal Brain Preservation Prize ($80,000) awarded for a whole pig brain preserved by aldehyde-stabilised
+      cryopreservation and checked by 3D electron microscopy.
+  ai_involvement: none
+  links:
+  - label: Brain Preservation Foundation announcement of the large-mammal award
+    url: https://www.brainpreservation.org/large-mammal-announcement/
+  - label: Fight Aging on the large-mammal award
+    url: https://www.fightaging.org/archives/2018/03/large-mammal-brain-preservation-prize-won-using-a-method-of-vitrifixation/
+  - label: Wikipedia (Brain Preservation Foundation)
+    url: https://en.wikipedia.org/wiki/Brain_Preservation_Foundation
+  tags:
+  - brain-preservation
+  - cryobiology
+  - connectomics
+  - preservation
+  - awarded
+  confidence: Foundation pages read 2026-11-26. brainpreservation.org gives a $100,000 prize launched in 2010 and
+    fully claimed in 2018, and its large-mammal announcement gives $80,000 and names aldehyde-stabilised cryopreservation;
+    the amount field keeps the $80,000 large-mammal figure. Wikipedia supplies the award dates (9 February 2016
+    and 13 March 2018). The foundation's site mentions a newer prize for recovering memory from a preserved connectome,
+    but gives no amount or status, so it is not recorded here. Duplicate award events merged.
+  last_verified: '2026-11-26'
+  in_catalogs:
+  - wikipedia-challenge-awards
+- id: cache-hit-finding-challenge
+  title: CACHE (Critical Assessment of Computational Hit-finding Experiments)
+  domain: biology-medicine
+  subdomain: computational drug discovery
+  kind: benchmark
+  status: open
+  posed_by: Structural Genomics Consortium and partners
+  year_posed: 2022
+  summary: 'A blind benchmark in which teams computationally select compounds for a protein target and the organisers
+    test them experimentally. In CACHE #1 (LRRK2 WDR domain), 23 teams picked 1,955 compounds and 73 bound at under
+    150 uM, with seven confirmed series at 18 to 140 uM; the organisers reported that machine-learning methods did
+    about as well as exhaustive docking. Later rounds have run on Nsp13, the Nsp3 macrodomain, CBLB, MCHR1, SETDB1,
+    PGK2 and GID4. Finding potent first-in-class hits computationally remains hard.'
+  why_it_matters: CACHE gives prospective, experimentally checked evidence on which virtual-screening and AI methods
+    actually find binders.
+  events:
+  - date: '2024-11-05'
+    kind: update
+    who: Fengling Li, Matthieu Schapira and co-authors
+    ai_involved: true
+    url: https://par.nsf.gov/biblio/10554378
+    note: 'CACHE #1 results published in the Journal of Chemical Information and Modeling: 73 of 1,955 predicted
+      molecules bound LRRK2 below 150 uM, and machine-learning-accelerated methods matched exhaustive docking.'
+  - date: '2026-02-09'
+    kind: update
+    who: Oleksandra Herasymenko, Matthieu Schapira and co-authors
+    ai_involved: true
+    url: https://pubmed.ncbi.nlm.nih.gov/41565251/
+    note: 'CACHE #3 results published (J Chem Inf Model): 23 groups selected 1,739 candidates against the SARS-CoV-2
+      Nsp3 macrodomain, over 85% chemically novel, and the best confirmed hits resembled known compounds.'
+  - date: '2026-08-18'
+    kind: update
+    who: Conscience / CACHE organisers
+    ai_involved: true
+    url: https://conscience.ca/?p=5365
+    note: 'CACHE #5 results announced for the MCHR1 receptor: several teams found novel actives, with no single
+      breakthrough; CACHE #6, #7 and #8 were listed as in progress and #9 as expected later in 2026.'
+  ai_involvement: assisted
+  links:
+  - label: CACHE challenge site
+    url: https://cache-challenge.org/
+  - label: 'CACHE #1 results paper'
+    url: https://par.nsf.gov/biblio/10554378
+  - label: 'CACHE #5 results announcement'
+    url: https://conscience.ca/?p=5365
+  tags:
+  - drug-discovery
+  - virtual-screening
+  - benchmark
+  confidence: Challenge site, the round 1 paper record and the round 5 announcement read 2026-11-26, with the round
+    3 paper confirmed through NCBI (PMID 41565251). The earlier "1-4% bound" and Nsp13 claims were replaced with
+    the figures the sources actually give. One DREAM x CACHE Target 2035 PGK2 challenge was still accepting predictions
+    with a 30 November 2026 application date. The chemRxiv preprint URL previously cited returns 403, so it was
+    dropped. year_posed 2022 fits the round 1 application deadline of 31 January 2022 but is not stated on the site.
+  last_verified: '2026-11-26'
+- id: cafa-protein-function-prediction
+  title: CAFA (Critical Assessment of protein Function Annotation)
+  domain: biology-medicine
+  subdomain: bioinformatics
+  kind: benchmark
+  status: open
+  posed_by: Function-SIG / ISCB community
+  summary: A recurring blind assessment of computational methods that predict protein function (Gene Ontology terms)
+    from sequence, scored on annotations that accumulate after the prediction deadline. Iddo Friedberg announced
+    CAFA 6 for the organisers on 16 October 2025, running on Kaggle with $50,000 in prize money. Function prediction
+    for proteins with no close characterised relatives remains weak.
+  why_it_matters: Most sequenced proteins have no experimentally determined function.
+  events:
+  - date: '2025-10-16'
+    kind: launched
+    who: Iddo Friedberg for the CAFA 6 organisers
+    ai_involved: true
+    url: https://groups.google.com/a/iscb.org/g/mlcsb.cosi/c/Cvc_Vn8e4Jc
+    note: CAFA 6 announced as live on Kaggle with $50,000 in total prize money.
+  ai_involvement: assisted
+  links:
+  - label: CAFA 6 announcement (ISCB mailing list)
+    url: https://groups.google.com/a/iscb.org/g/mlcsb.cosi/c/Cvc_Vn8e4Jc
+  - label: CAFA 6 on Kaggle
+    url: https://www.kaggle.com/competitions/cafa-6-protein-function-prediction
+  in_catalogs:
+  - kaggle
+  tags:
+  - protein-function
+  - benchmark
+  - gene-ontology
+  confidence: The launch announcement was read 2026-11-26 and confirms Kaggle hosting and the $50,000 prize pool.
+    The Kaggle page itself returns only its title to an automated fetch, so the submission deadline, the final standings
+    and whether results have been published could not be confirmed; a third-party standings snapshot of 2 February
+    2026 implies a close around early April 2026 and a secondary listing says final evaluation in May 2026, neither
+    from the organisers. No year_posed is given because CAFA's first round predates this entry's sources.
+  last_verified: '2026-11-26'
+- id: cambrian-explosion-cause
+  title: Cause of the Cambrian explosion
+  domain: biology-medicine
+  subdomain: palaeobiology
+  kind: problem
+  status: open
+  summary: Most animal body plans appear in the fossil record within roughly 20-25 million years of the Cambrian
+    start, about 539 million years ago, and the trigger is debated. Proposed causes include rising oxygen, ecological
+    arms races, and genetic toolkits. A 2024 data compilation found only a small oxygen rise at the time, and Chadlin
+    Ostrander and colleagues reported in Science Advances in September 2025 that deep-ocean oxygen stayed unstable
+    for about a hundred million years afterwards.
+  why_it_matters: The Cambrian radiation set the template for animal life, and its cause bears on how environment
+    and genetics drive evolutionary change.
+  events:
+  - date: 2024-07
+    kind: update
+    who: Stanford and Southampton-led consortium
+    url: https://www.southampton.ac.uk/news/2024/07/small-change-in-earths-oxygen-levels-may-have-sparked-huge-evolutionary-leap.page
+    note: Nature Geoscience compilation finds only a modest oxygen increase around the explosion.
+  - date: '2025-09-03'
+    kind: update
+    who: Chadlin Ostrander (University of Utah), Erik Sperling, Justin Strauss and colleagues
+    url: https://sustainability.stanford.edu/news/oxygen-levels-fluctuated-wildly-long-after-cambrian-explosion
+    note: Thallium isotopes from Peel River sediments in the Yukon, reported in Science Advances, show deep-ocean
+      oxygen stayed unstable from about 485 to 380 million years ago, with no sustained rise to modern levels.
+  ai_involvement: none
+  links:
+  - label: Stanford Sustainability on oxygen fluctuations
+    url: https://sustainability.stanford.edu/news/oxygen-levels-fluctuated-wildly-long-after-cambrian-explosion
+  - label: Southampton on the small oxygen rise (2024)
+    url: https://www.southampton.ac.uk/news/2024/07/small-change-in-earths-oxygen-levels-may-have-sparked-huge-evolutionary-leap.page
+  tags:
+  - cambrian
+  - palaeontology
+  - oxygen
+  confidence: Stanford Sustainability article read 2026-11-26; it gives the Science Advances paper, the lead author
+    and the thallium and Yukon details. news.stanford.edu now refuses automated fetches, so the 2024 compilation
+    link was replaced with the Southampton release for the same study. The 539 Ma start and 20-25 Myr window in
+    the summary are standard textbook values, not taken from these two sources.
+  last_verified: '2026-11-26'
+- id: cancer-metastasis
+  title: Understanding and stopping cancer metastasis
+  aliases:
+  - metastatic cancer
+  - metastatic dormancy
+  domain: biology-medicine
+  subdomain: oncology
+  kind: problem
+  status: open
+  summary: Reviews attribute roughly 90% of cancer deaths to metastasis rather than the primary tumour, yet how
+    cells leave a tumour, survive dormant for years and later regrow remains poorly understood. Joan Massagué's
+    group at Memorial Sloan Kettering and others now focus on dormant metastasis-initiating cells that hide from
+    the immune system, with low STING signalling as one proposed reason. Few treatments target metastasis directly.
+  why_it_matters: Preventing or reversing metastasis would address the main cause of cancer death.
+  events:
+  - date: '2025-07-10'
+    kind: update
+    who: Joan Massagué and colleagues (Memorial Sloan Kettering)
+    url: https://www.mskcc.org/news/how-cancer-spreads-four-emerging-insights
+    note: MSK summary of recent work on dormant metastatic cells, low STING activity during dormancy and the role
+      of gelsolin in resisting immune killing.
+  ai_involvement: none
+  links:
+  - label: MSK, four emerging insights about metastasis
+    url: https://www.mskcc.org/news/how-cancer-spreads-four-emerging-insights
+  - label: Frontiers in Oncology review (2025)
+    url: https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2025.1684896/full
+  tags:
+  - cancer
+  - metastasis
+  - dormancy
+  confidence: Both links read 2026-11-26. The MSK article is dated 10 July 2025 and says metastasis causes as many
+    as 9 in 10 cancer deaths; the Frontiers review (Alshahrani and colleagues, 2 December 2025) states about 90%.
+    No claim of a solution found.
+  last_verified: '2026-11-26'
+- id: casp-protein-structure-prediction
+  title: CASP (Critical Assessment of protein Structure Prediction)
+  domain: biology-medicine
+  subdomain: structural biology
+  kind: benchmark
+  status: open
+  posed_by: John Moult and colleagues
+  year_posed: 1994
+  summary: A biennial blind test in which groups predict structures of proteins and other molecules before the experimental
+    structures are released. CASP14 (2020) marked AlphaFold2's breakthrough on single chains. Andriy Kryshtafovych,
+    John Moult and co-assessors reported for CASP16 (2024) that complexes, RNA, ligands and model ranking remain
+    weak points. CASP17 ran its modelling season to 31 August 2026, with results due on 29 November 2026 and a conference
+    in Rome on 1 to 5 December 2026.
+  why_it_matters: CASP is the field's main independent check on structure-prediction claims.
+  events:
+  - date: '2025-11-03'
+    kind: update
+    who: Andriy Kryshtafovych, John Moult and co-assessors
+    ai_involved: true
+    url: https://pubmed.ncbi.nlm.nih.gov/41178755/
+    note: '"Progress and bottlenecks for deep learning in computational structure biology: CASP round XVI" published
+      online in Proteins (issue dated January 2026).'
+  - date: '2026-08-31'
+    kind: update
+    who: CASP organisers
+    ai_involved: true
+    url: https://predictioncenter.org/casp17/index.cgi
+    note: CASP17 modelling season closed; targets were released from 27 April to 31 July 2026, results are due to
+      be posted on 29 November 2026 and the conference runs 1 to 5 December 2026 in Rome.
+  ai_involvement: primary
+  links:
+  - label: CASP17 at the Prediction Center
+    url: https://predictioncenter.org/casp17/index.cgi
+  - label: CASP16 overview (PubMed)
+    url: https://pubmed.ncbi.nlm.nih.gov/41178755/
+  - label: CASP16 protein target highlights
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750041/
+  tags:
+  - casp
+  - benchmark
+  - protein-structure
+  confidence: CASP17 page read 2026-11-26 for the season and conference dates; results were not yet posted on that
+    date. The CASP16 overview record was confirmed through NCBI (PMID 41178755, Kryshtafovych to Moult, Proteins,
+    online 3 November 2025), so the event date was corrected from the bare year 2025.
+  last_verified: '2026-11-26'
+- id: coller-dolittle-challenge
+  title: Coller Dolittle Challenge for two-way interspecies communication
+  domain: biology-medicine
+  subdomain: animal communication
+  kind: prize
+  status: open
+  posed_by: Jeremy Coller Foundation and Tel Aviv University
+  year_posed: 2024
+  summary: 'The Jeremy Coller Foundation and Tel Aviv University offer a grand prize for the first two-way communication
+    with an animal in which the animal does not recognise it is communicating with humans. Annual $100,000 prizes
+    reward progress: the 2025 prize went to Laela Sayigh and colleagues for evidence of possible language-like whistles
+    in dolphins, and the 2026 prize to Julie Elie for work showing that zebra finches classify calls by meaning.
+    Submissions for the 2027 round have closed; the two sponsor pages give different deadlines in August and September
+    2026.'
+  why_it_matters: It sets a concrete test for whether machine learning can help humans understand animal signals.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: Jeremy Coller Foundation, Tel Aviv University
+    active: true
+    deadline: null
+    conditions: Grand prize of US$10M in equity investment or US$500k cash; annual US$100k progress prizes.
+    url: https://www.jeremycollerfoundation.org/introducing-the-coller-dolittle-challenge
+  events:
+  - date: '2025-05-17'
+    kind: award
+    who: Laela Sayigh (Woods Hole Oceanographic Institution) with Peter Tyack, Vincent Janik, Frants Jensen, Katie
+      McHugh and Randall Wells
+    url: https://jeremycollerfoundation.org/press-releases/researchers-awarded-100000-for-identifying-first-evidence-of-possible-language-like-communication-in-dolphins/
+    note: Inaugural $100,000 annual prize for evidence that wild bottlenose dolphins share non-signature whistles
+      with context-specific meanings, tested by playback.
+  - date: '2026-06-26'
+    kind: award
+    who: Julie E. Elie (Theunissen Lab, University of California, Berkeley)
+    ai_involved: true
+    url: https://www.jeremycollerfoundation.org/news-and-insights/press-releases/scientists-win-us100-000-in-2026-coller-dolittle-prize
+    note: 2026 $100,000 prize, presented on 25 June, for an 11-category dictionary of zebra finch calls built with
+      machine learning and behavioural tests, in which the birds' errors followed meaning rather than sound.
+  ai_involvement: assisted
+  links:
+  - label: Challenge announcement
+    url: https://www.jeremycollerfoundation.org/introducing-the-coller-dolittle-challenge
+  - label: 2026 prize announcement
+    url: https://www.jeremycollerfoundation.org/news-and-insights/press-releases/scientists-win-us100-000-in-2026-coller-dolittle-prize
+  - label: TAU challenge site
+    url: https://coller-dolittle-24.sites.tau.ac.il/
+  tags:
+  - animal-communication
+  - machine-learning
+  - prize
+  confidence: Sponsor pages read 2026-11-26. They confirm the $10M equity or $500k cash grand prize, the $100k annual
+    prize, and both winners; the grand prize is unclaimed. The 2025 release does not credit machine learning to
+    the dolphin work, so ai_involved is set only on the 2026 award. Deadline for the 2027 round is given as 30 August
+    2026 by the Jeremy Coller Foundation and 30 September 2026 (noon CET) by the TAU site; the TAU page also still
+    says the first annual prize will be awarded in 2027, which contradicts the two awards already made. Launch year
+    2024 rests on the TAU site's address and copyright line, not a stated launch date.
+  last_verified: '2026-11-26'
+- id: de-novo-enzyme-design
+  title: De novo design of efficient enzymes
+  aliases:
+  - protein design
+  - inverse folding for catalysis
+  domain: biology-medicine
+  subdomain: protein engineering
+  kind: problem
+  status: open
+  summary: 'Deep-learning tools now design protein binders and scaffolds with high success rates, which was recognised
+    by the 2024 Chemistry Nobel to David Baker. Designing enzymes from scratch for arbitrary reactions is much harder:
+    de novo enzymes still have low success rates and catalytic efficiencies well below natural ones without lab
+    evolution. The Baker lab reported in December 2025 that RFdiffusion2 designed metallohydrolases, one of which
+    reached a catalytic proficiency the lab describes as common among natural enzymes, after a second design round.
+    Reviews from 2026 still list catalysis, conformational dynamics and data scarcity as the main open problems.'
+  why_it_matters: Designed enzymes could make chemical manufacturing cleaner and enable reactions nature never evolved.
+  events:
+  - date: '2025-12-03'
+    kind: partial
+    who: Institute for Protein Design (University of Washington), including Donghyo Kim, Seth Woodbury and Woody
+      Ahern with David Baker
+    ai_involved: true
+    url: https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts
+    note: RFdiffusion2 designed metallohydrolases from active-site descriptions; the lab reports one design reaching
+      catalytic proficiency typical of natural enzymes after a second design round, and 41 of 41 scaffolding benchmark
+      problems solved against 16 for the previous best method.
+  ai_involvement: assisted
+  links:
+  - label: Institute for Protein Design on RFdiffusion2 enzymes
+    url: https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts
+  - label: Generative AI for enzyme design and biocatalysis (arXiv 2026)
+    url: https://arxiv.org/abs/2602.03779
+  - label: Nature news on open problems after the 2024 Nobel (PDF)
+    url: https://media.nature.com/original/magazine-assets/d41586-024-03595-9/d41586-024-03595-9.pdf
+  in_catalogs:
+  - wikipedia-unsolved-chemistry
+  tags:
+  - protein-design
+  - enzymes
+  - deep-learning
+  confidence: The arXiv record (Middendorf and Ferruz, submitted 3 February 2026) and the Institute for Protein
+    Design announcement of 3 December 2025 were read 2026-11-26. The efficiency claim is the institute's own wording;
+    the announcement gives no kinetic constants, so no numbers are repeated here. The previously listed Baker lab
+    PDF could not be fetched (certificate error) and was replaced. Status stays open because the designed enzymes
+    cover one reaction class.
+  last_verified: '2026-11-26'
+- id: drosophila-whole-brain-connectome
+  title: Whole-brain connectome of the adult fruit fly
+  aliases:
+  - FlyWire
+  domain: biology-medicine
+  subdomain: neuroscience / connectomics
+  kind: problem
+  status: resolved
+  summary: 'The FlyWire consortium published the complete wiring diagram of an adult female Drosophila brain in
+    nine Nature papers on 2 October 2024: 139,255 neurons and about 54.5 million connections. It was the first whole-brain
+    connectome of an adult animal with a complex brain. Stuart Berg, Gregory Jefferis and colleagues then published
+    the complete male central nervous system, brain and ventral nerve cord together, in Cell in September 2026.'
+  why_it_matters: The map lets researchers simulate and test whole-brain circuit models in a genetically tractable
+    animal.
+  events:
+  - date: '2024-10-02'
+    kind: accepted
+    who: FlyWire consortium (Sven Dorkenwald, Philipp Schlegel, Mala Murthy, Sebastian Seung, Gregory Jefferis and
+      others)
+    url: https://www.sciencenews.org/article/fruit-fly-brain-connections-traced
+    note: Nine Nature papers published, among them "Neuronal wiring diagram of an adult brain" and the whole-brain
+      annotation paper; 139,255 neurons and 54.5 million connections, traced by machine learning and proofread by
+      hand in more than 50 labs.
+  - date: '2026-09-03'
+    kind: update
+    who: Stuart Berg, Gregory Jefferis and colleagues (Janelia, MRC LMB, Cambridge, Google Research)
+    url: https://www.janelia.org/publication/sexual-dimorphism-in-the-complete-drosophila-male-central-nervous-system-connectome
+    note: '"Sexual dimorphism in the complete connectome of the Drosophila male central nervous system" published
+      in Cell: about 166,700 proofread neurons across brain and nerve cord, with male and female types compared.'
+  ai_involvement: none
+  links:
+  - label: Janelia on the male CNS connectome (2026)
+    url: https://www.janelia.org/publication/sexual-dimorphism-in-the-complete-drosophila-male-central-nervous-system-connectome
+  - label: Science News on the 2024 female brain connectome
+    url: https://www.sciencenews.org/article/fruit-fly-brain-connections-traced
+  tags:
+  - connectome
+  - drosophila
+  - flywire
+  confidence: 'Science News (2 October 2024) and the Janelia publication record read 2026-11-26; the Janelia record
+    gives Cell, 3 September 2026, DOI 10.1016/j.cell.2026.08.015, first author Berg and last author Jefferis, with
+    a bioRxiv preprint of 30 October 2025 confirmed through NCBI. The 2024 "more than 8,400 cell types" figure was
+    not on either source read today, so it was dropped from the summary. nih.gov now refuses automated fetches,
+    so that link was replaced. ai_involvement is none: machine learning was used as an instrument here, which the
+    catalog does not count as AI involvement.'
+  last_verified: '2026-11-26'
+- id: evolution-2-0-prize
+  title: Evolution 2.0 Prize (origin of the genetic code)
+  aliases:
+  - Artificial Intelligence + Origin of Life Prize
+  domain: biology-medicine
+  subdomain: origin of life
+  kind: prize
+  status: open
+  posed_by: Perry Marshall / Natural Code LLC
+  year_posed: 2017
+  summary: A privately funded prize for the first demonstration of a digital code arising naturally, without a designer,
+    from chemistry. Natural Code LLC announced it at $5 million in October 2017 and the guidelines record the amount
+    as $10 million as of 31 May 2019, announced at the Royal Society. An initial $100,000 is paid for a qualifying
+    demonstration, and the remainder only if the process yields a patent that the winner assigns to Natural Code.
+    No winner has been announced.
+  why_it_matters: The prize frames the origin of genetic information as a concrete experimental target.
+  prize:
+    amount: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: Natural Code LLC (Perry Marshall and investors)
+    active: true
+    deadline: null
+    conditions: Show a purely chemical encoder-code-decoder system, transmitting at least 32 states, emerging without
+      design; $100k initial award, remainder contingent on a granted patent assigned to the sponsor.
+    url: https://www.herox.com/evolution2.0
+  events:
+  - date: '2017-10-02'
+    kind: launched
+    who: Natural Code LLC
+    url: https://prnewswire.com/news-releases/search-for-the-next-einstein-or-tesla-via-crowdsourcing-300528759.html
+    note: Prize announced at $5 million, with George Church, Denis Noble and Michael Ruse named as judges; the release
+      says the contest runs through 17 November 2026.
+  - date: '2020-01-13'
+    kind: update
+    who: Natural Code LLC
+    url: https://prnewswire.com/news-releases/evolution-2-0-prize-unprecedented-10-million-offered-to-replicate-cellular-evolution-300985419.html
+    note: Release announcing the $10 million prize; the HeroX guidelines record the amount as $10 million as of
+      31 May 2019, announced at the Royal Society in London.
+  ai_involvement: none
+  links:
+  - label: HeroX prize page
+    url: https://www.herox.com/evolution2.0
+  - label: Prize guidelines (HeroX)
+    url: https://www.herox.com/evolution2.0/guidelines
+  - label: 2020 announcement of the $10 million prize
+    url: https://prnewswire.com/news-releases/evolution-2-0-prize-unprecedented-10-million-offered-to-replicate-cellular-evolution-300985419.html
+  in_catalogs:
+  - herox
+  tags:
+  - origin-of-life
+  - genetic-code
+  - privately-funded
+  confidence: HeroX page and guidelines read 2026-11-26; the page still shows the Enter stage, states no deadline,
+    announces no winner, and carries sponsor updates dated 30 October and 17 November 2026. The only end date found
+    anywhere is "through Nov. 17, 2026" in the 2017 launch release, with IEEE Spectrum in 2018 saying the contest
+    would be open until 2026; no page says whether that date passed, was extended or was dropped, so active stays
+    true. The prize was raised to $10 million at the Royal Society in 2019 per the guidelines, while the PR Newswire
+    announcement of that figure is dated 13 January 2020, so the earlier 2019-05-31 event was split in two. The
+    sponsor is associated with intelligent-design debates.
+  last_verified: '2026-11-26'
+- id: function-of-sleep
+  title: The function of sleep
+  aliases:
+  - why do we sleep
+  - glymphatic clearance debate
+  domain: biology-medicine
+  subdomain: neuroscience
+  kind: problem
+  status: open
+  summary: Nearly all animals sleep despite the risks, but its core function is unknown. A prominent idea is that
+    the glymphatic system clears brain waste mainly during sleep. Nick Franks and colleagues reported in Nature
+    Neuroscience in May 2024 that dye clearance slows during sleep and anaesthesia in mice, Maiken Nedergaard published
+    a Matters Arising reply in March 2025, and a human study in January 2026 reported higher morning plasma levels
+    of amyloid and tau biomarkers after sleep than after sleep deprivation. The question is unresolved.
+  why_it_matters: Poor sleep is linked to dementia, metabolic and psychiatric disease, but without a mechanism the
+    links are hard to act on.
+  events:
+  - date: '2024-05-13'
+    kind: update
+    who: Nick Franks and colleagues (Imperial College London)
+    url: https://www.thetransmitter.org/glymphatic-system/new-method-reignites-controversy-over-brain-clearance-during-sleep/
+    note: Nature Neuroscience study injecting dye into mouse brain tissue found more dye retained during sleep and
+      anaesthesia, which Nedergaard and Jonathan Kipnis disputed on methodological grounds.
+  - date: '2025-03-11'
+    kind: update
+    who: Maiken Nedergaard (University of Rochester)
+    url: https://www.thetransmitter.org/glymphatic-system/new-method-reignites-controversy-over-brain-clearance-during-sleep/
+    note: Matters Arising commentary published in Nature Neuroscience disputing the Franks group's conclusion.
+  - date: '2026-01-27'
+    kind: update
+    who: Paul Dagum, Jeffrey Iliff and colleagues
+    url: https://pubmed.ncbi.nlm.nih.gov/41593094/
+    note: '"The glymphatic system clears amyloid beta and tau from brain to plasma in humans" published in Nature
+      Communications, a crossover study in people comparing sleep with sleep deprivation.'
+  ai_involvement: none
+  links:
+  - label: The Transmitter on the clearance controversy
+    url: https://www.thetransmitter.org/glymphatic-system/new-method-reignites-controversy-over-brain-clearance-during-sleep/
+  - label: Human glymphatic clearance study (PubMed, 2026)
+    url: https://pubmed.ncbi.nlm.nih.gov/41593094/
+  - label: NeurologyLive on the SLEEP 2025 debate
+    url: https://neurologylive.com/view/debate-glymphatic-system-reexamines-sleep-role-alzheimer-disease-pathology
+  in_catalogs:
+  - wikipedia-unsolved-biology
+  tags:
+  - sleep
+  - glymphatic
+  - neuroscience
+  confidence: The Transmitter article (22 May 2024) read 2026-11-26 supplies the names, the journal and the March
+    2025 Matters Arising date; Wisden was not named there, so that attribution was removed. NeurologyLive (17 July
+    2025) reports the SLEEP 2025 debate between Andrew Varga and Jeffrey Iliff, not an exchange between the paper's
+    authors. The 2026 human study was confirmed through NCBI (PMID 41593094, Dagum to Iliff, 27 January 2026).
+  last_verified: '2026-11-26'
+- id: general-anaesthesia-mechanism
+  title: How general anaesthetics cause unconsciousness
+  domain: biology-medicine
+  subdomain: neuroscience / pharmacology
+  kind: problem
+  status: open
+  summary: General anaesthesia has been used since 1846, yet how chemically different drugs all produce reversible
+    unconsciousness is still unclear. Proposals in 2025 and 2026 range from sevoflurane binding that holds a sodium
+    channel inactive, to shifts in brain-wave phase, to a shared destabilisation of cortical activity under propofol,
+    ketamine and dexmedetomidine. These levels of explanation have not been joined up.
+  why_it_matters: A mechanism would improve anaesthesia safety and give an experimental handle on consciousness
+    itself.
+  events:
+  - date: '2026-03-17'
+    kind: partial
+    who: Adam Eisen, Earl Miller and Ila Fiete (MIT)
+    url: https://bcs.mit.edu/news/three-anesthesia-drugs-all-have-same-effect-brain-mit-researchers-find
+    note: Cell Reports study reporting that propofol, ketamine and dexmedetomidine each destabilise neural activity
+      in the same way despite acting on different receptors.
+  - date: '2026-06-19'
+    kind: partial
+    who: Hugh Hemmings and Karl Herold (Weill Cornell Medicine) with Bonnie Wallace and David Hollingworth (Birkbeck)
+    url: https://news.cornell.edu/stories/2026/07/demystifying-molecular-mechanisms-general-anesthesia
+    note: Nature Communications paper using X-ray crystallography of a bacterial sodium channel to show sevoflurane
+      binding a pocket outside the ion pathway and holding the channel inactive.
+  ai_involvement: none
+  links:
+  - label: Cornell Chronicle on the sevoflurane structure (2026)
+    url: https://news.cornell.edu/stories/2026/07/demystifying-molecular-mechanisms-general-anesthesia
+  - label: MIT on the shared destabilisation signature (2026)
+    url: https://bcs.mit.edu/news/three-anesthesia-drugs-all-have-same-effect-brain-mit-researchers-find
+  - label: MIT on anaesthetics shifting brain-wave phase (2025)
+    url: https://alumcommunity.mit.edu/news/1243508
+  tags:
+  - anaesthesia
+  - consciousness
+  - pharmacology
+  confidence: Three sources read 2026-11-26. The Cornell Chronicle piece is dated 10 July 2026 and reports a Nature
+    Communications paper published 19 June 2026, so the event date was corrected to the paper's date. The MIT destabilisation
+    study appeared in Cell Reports on 17 March 2026; the separate 2025 phase-shift study covered ketamine and dexmedetomidine
+    only, not propofol.
+  last_verified: '2026-11-26'
+- id: healthy-longevity-global-grand-challenge
+  title: Healthy Longevity Global Grand Challenge (National Academy of Medicine)
+  domain: biology-medicine
+  subdomain: healthy ageing
+  kind: challenge
+  status: prize_closed
+  posed_by: US National Academy of Medicine and international partners
+  year_posed: 2019
+  summary: A seven-year, multi-phase international competition (Catalyst, Accelerator and Grand Prize phases) for
+    innovations that extend healthy human lifespan. The 2025 Catalyst round was billed as the last annual call.
+    The US Grand Prize phase, open only to the 720 teams that had held a Catalyst Award between 2020 and 2025, named
+    14 winners from 147 applications at the National Academy of Medicine summit in Washington on 20 October 2026,
+    with about $2 million in awards. Across the whole programme the academy and its partners report more than 725
+    awards worth over $38 million.
+  why_it_matters: The programme seeded hundreds of early-stage healthy-ageing projects across many countries.
+  prize:
+    amount: null
+    amount_paid: 1965000
+    currency: USD
+    usd_approx: null
+    sponsor: National Academy of Medicine
+    active: false
+    deadline: null
+    conditions: Grand Prize phase open to prior Catalyst Award recipients. The phase page advertised prizes of $1.5
+      million, $250,000 and $125,000 without a total; the awards made in October 2026 sum to $1,965,000.
+    url: https://nam.edu/our-work/programs/healthy-longevity-global-grand-challenge/2026-us-nam-grand-prize-phase/
+  events:
+  - date: '2026-10-20'
+    kind: award
+    who: Hans Keirstead (Immunis, Inc., IMM01-STEM) and David Pepin (Massachusetts General Hospital, MenoGo) as
+      grand prize winners
+    url: https://nam.edu/news-and-insights/national-academy-of-medicine-names-winners-of-healthy-longevity-global-grand-prize-competition/
+    note: US Grand Prize phase winners announced in Washington, D.C.; two grand prizes of $700,000, two second places
+      of $175,000 (CheckEye and DreamFace Technologies), one third place of $125,000 and nine honourable mentions
+      of $10,000.
+  ai_involvement: none
+  links:
+  - label: NAM winners announcement
+    url: https://nam.edu/news-and-insights/national-academy-of-medicine-names-winners-of-healthy-longevity-global-grand-prize-competition/
+  - label: Winners page
+    url: https://nam.edu/our-work/programs/healthy-longevity-global-grand-challenge/2026-us-nam-grand-prize-phase/healthy-longevity-grand-prize-phase-winners/
+  tags:
+  - longevity
+  - nam
+  - grand-challenge
+  confidence: Both NAM pages read 2026-11-26. The winners announcement gives the placings and the per-award amounts
+    above, about $2 million across 14 winning projects from 147 applications, and says the academy founded the competition
+    in 2019. The phase page advertised $1.5m, $250k and $125k before the event, so the amounts actually awarded
+    differ from the advertised ones; the prize block keeps the $2 million total that was awarded. Other countries'
+    phases were not checked.
+  last_verified: '2026-11-26'
+- id: hiv-cure
+  title: A scalable cure for HIV
+  aliases:
+  - HIV remission
+  - HIV reservoir
+  domain: biology-medicine
+  subdomain: infectious disease
+  kind: problem
+  status: open
+  summary: Antiretroviral therapy controls HIV but does not clear the latent reservoir, so the virus returns when
+    treatment stops. About a dozen people appear to have been cured after stem-cell transplants for cancer, including
+    two cases reported at the International AIDS Conference in July 2026, but transplants are not usable as a general
+    cure. In the RIO trial, half of the participants who stopped therapy after a second course of broadly neutralising
+    antibodies had not rebounded by 20 weeks, and the investigators attribute the delay to immune changes rather
+    than to the antibodies themselves.
+  why_it_matters: About 40 million people live with HIV and depend on lifelong daily or long-acting therapy.
+  events:
+  - date: '2026-04-14'
+    kind: partial
+    who: Julia Edgar and the RIO trial investigators
+    url: https://i-base.info/htb/53678
+    note: CROI 2026 report on RIO stage 2; of 28 participants given a bNAb course about six months before stopping
+      therapy, 50% rebounded within 20 weeks against 100% after the first interruption, with lower peak viral loads.
+  - date: '2026-04-22'
+    kind: partial
+    who: Oslo patient case report authors
+    url: https://www.aabb.org/news-resources/news/article/2026/04/22/oslo-patient--shows-long-term-hiv-remission-following-stem-cell-transplant
+    note: Nature Microbiology report of a man with no detectable HIV for 36 months off therapy after a transplant
+      from a CCR5-delta32 homozygous sibling, described as possibly the tenth such case.
+  - date: '2026-07-27'
+    kind: partial
+    who: Wissam El Atrouni and colleagues (University of Kansas Medical Center)
+    url: https://www.healio.com/news/infectious-disease/20260817/kansas-city-man-potentially-cured-of-hiv
+    note: Kansas City case presented at the International AIDS Conference in Rio de Janeiro; a 21-year-old transplant
+      recipient had no detectable virus 14 months after stopping therapy.
+  - date: '2026-09-07'
+    kind: update
+    who: Michel Nussenzweig and other AIDS 2026 presenters, reported by aidsmap
+    url: https://www.eatg.org/hiv-news/aids-2026-aidsmap-we-finally-understand-what-we-have-to-do-antibody-studies-point-the-way-to-an-hiv-cure/
+    note: aidsmap summary of AIDS 2026 antibody studies, reporting prolonged remission in a sizeable share of participants,
+      two further transplant cures at the conference, and a role for T-cell responses.
+  ai_involvement: none
+  links:
+  - label: i-Base on the RIO trial at CROI 2026
+    url: https://i-base.info/htb/53678
+  - label: AABB on the Oslo patient
+    url: https://www.aabb.org/news-resources/news/article/2026/04/22/oslo-patient--shows-long-term-hiv-remission-following-stem-cell-transplant
+  - label: aidsmap on AIDS 2026 antibody studies (via EATG)
+    url: https://www.eatg.org/hiv-news/aids-2026-aidsmap-we-finally-understand-what-we-have-to-do-antibody-studies-point-the-way-to-an-hiv-cure/
+  tags:
+  - hiv
+  - cure
+  - bnab
+  - reservoir
+  confidence: aidsmap.com refuses automated fetches, so its two articles were checked through i-Base (14 April 2026),
+    Healio (27 July 2026) and the EATG reprint of the aidsmap AIDS 2026 piece (7 September 2026). Those sources
+    correct two things in the earlier entry. The two transplant cures were reported at AIDS 2026 in July, not in
+    September, and the RIO remission applies to participants given antibodies before a second treatment interruption,
+    not to placebo recipients as such. The claim that remission is unrelated to reservoir size appears in aidsmap's
+    AIDS 2026 coverage via search snippets but not in any full text read here, so it was removed from the summary.
+    All of this is conference reporting, not peer-reviewed papers, apart from the Oslo case.
+  last_verified: '2026-11-26'
+- id: hiv-vaccine
+  title: An effective HIV vaccine
+  aliases:
+  - germline-targeting HIV vaccine
+  domain: biology-medicine
+  subdomain: infectious disease / vaccinology
+  kind: problem
+  status: open
+  summary: Every HIV vaccine efficacy trial so far has failed, mainly because no vaccine has induced broadly neutralising
+    antibodies (bnAbs) in people. Germline-targeting immunogens from Scripps Research, IAVI and partners activated
+    bnAb precursor B cells in the phase 1 G002 and G003 trials reported in Science in 2025. Jon Steichen, Patrick
+    Madden, William Schief and colleagues reported in Nature on 30 June 2026 that a sequential regimen produced
+    bnAb lineages in more than half of vaccinated macaques, with serum bnAb activity in 44%; protection was not
+    tested.
+  why_it_matters: A preventive vaccine is widely seen as necessary to end the HIV pandemic.
+  events:
+  - date: '2025-05-15'
+    kind: partial
+    who: Scripps Research and IAVI (G002 in North America, G003 in South Africa and Rwanda), with William Schief
+      as senior author
+    url: https://www.scripps.edu/news-and-events/press-room/2025/20250515-schief-hiv-vaccine-trials.html
+    note: Phase 1 results in Science; all 17 G002 participants given a prime and a heterologous boost developed
+      VRC01-class responses, and 94% of G003 participants responded to two priming doses.
+  - date: '2026-06-30'
+    kind: partial
+    who: Jon Steichen and Patrick Madden with William Schief and Shane Crotty
+    url: https://www.scripps.edu/news-and-events/press-room/2026/20260706-schief-nature.html
+    note: '"Vaccination elicits HIV broadly neutralizing antibodies in primates" in Nature; more than half of the
+      animals on the full sequential regimen developed bnAb lineages and 44% had serum bnAb activity, with the strongest
+      serum neutralising an estimated 52% of strains on standard panels.'
+  ai_involvement: none
+  links:
+  - label: Scripps release on the 2025 phase 1 trials
+    url: https://www.scripps.edu/news-and-events/press-room/2025/20250515-schief-hiv-vaccine-trials.html
+  - label: Scripps release on the 2026 primate study
+    url: https://www.scripps.edu/news-and-events/press-room/2026/20260706-schief-nature.html
+  - label: Companion Science paper on precursor targeting (PubMed)
+    url: https://pubmed.ncbi.nlm.nih.gov/40373114/
+  tags:
+  - hiv
+  - vaccine
+  - bnab
+  - germline-targeting
+  confidence: Both Scripps releases read 2026-11-26; they give the trial names, participant fractions and the Nature
+    publication date of 30 June 2026, and both state that protection was not tested. PMID 40373114 (Caniels to Sanders,
+    Science, 31 July 2025) is a companion paper on precursor targeting rather than the G002/G003 report, so its
+    link label was corrected. Searching found no published results from the follow-on IAVI G004 trial.
+  last_verified: '2026-11-26'
+- id: junk-dna-genome-function
+  title: What fraction of the human genome is functional? (C-value and junk DNA debate)
+  aliases:
+  - C-value enigma
+  - junk DNA
+  domain: biology-medicine
+  subdomain: genomics / evolution
+  kind: problem
+  status: open
+  summary: Genome size varies wildly between species without tracking organismal complexity, and only about 2% of
+    the human genome codes for protein. ENCODE (2012) reported biochemical activity across about 80% of the genome,
+    while evolutionary estimates based on selection put the functional share near 8-15%. Most of the disagreement
+    is about how to define function.
+  why_it_matters: The answer decides where disease-causing variants are likely to lie and how genomes evolve.
+  ai_involvement: none
+  links:
+  - label: Junk DNA (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Junk_DNA
+  - label: Quanta, the complex truth about junk DNA
+    url: https://www.quantamagazine.org/the-complex-truth-about-junk-dna-20210901/
+  tags:
+  - genomics
+  - junk-dna
+  - encode
+  - c-value
+  confidence: Two searches on 2026-11-26 found no 2025-2026 paper that changes the range of estimates; results were
+    the 2012 ENCODE figure, constraint-based estimates of about 5-15% and Dan Graur's 2017 upper limit of 25%. Links
+    not re-read.
+  last_verified: '2026-11-26'
+- id: alpha-synuclein-imaging-prize
+  title: Alpha-Synuclein Imaging Prize (Michael J. Fox Foundation)
+  aliases:
+  - MJFF alpha-synuclein PET tracer prize
+  domain: biology-medicine
+  subdomain: neuroimaging / Parkinson's disease
+  kind: prize
+  status: open
+  posed_by: Michael J. Fox Foundation
+  year_posed: 2016
+  summary: The Michael J. Fox Foundation offers $2 million to the first team that develops a viable, selective PET
+    tracer for alpha-synuclein, the protein that aggregates in Parkinson's disease, and agrees to make it broadly
+    available. The foundation announced the prize in June 2016 and set no deadline. Entrants from academia or industry
+    must show selective binding over amyloid-beta and tau and proof of concept in people with Parkinson's or another
+    synucleinopathy. The foundation's page lists no winner.
+  why_it_matters: Parkinson's drug trials lack an imaging biomarker comparable to amyloid PET in Alzheimer's.
+  prize:
+    amount: 2000000
+    currency: USD
+    usd_approx: 2000000
+    sponsor: Michael J. Fox Foundation
+    active: true
+    deadline: null
+    conditions: First team to submit preclinical and human data showing a selective alpha-synuclein PET tracer,
+      and to license it non-exclusively for use by the foundation and its awardees. No deadline.
+    url: https://www.michaeljfox.org/news/alpha-synuclein-imaging-prize
+  events:
+  - date: '2016-06-14'
+    kind: launched
+    who: Michael J. Fox Foundation
+    url: http://www.itnonline.com/content/competition-seeks-first-pet-tracer-key-parkinsons-protein
+    note: $2m prize announced at the SNMMI annual meeting, with no deadline, for the first team to show a selective
+      and viable tracer and to make it available to researchers.
+  ai_involvement: none
+  links:
+  - label: MJFF Alpha-Synuclein Imaging Prize (rules)
+    url: https://www.michaeljfox.org/news/alpha-synuclein-imaging-prize
+  - label: Imaging Technology News on the 2016 announcement
+    url: http://www.itnonline.com/content/competition-seeks-first-pet-tracer-key-parkinsons-protein
+  tags:
+  - parkinsons
+  - pet-tracer
+  - alpha-synuclein
+  confidence: 'The foundation''s prize page was read in a browser on 2026-11-26 (it refuses automated fetches):
+    amount, rules, judging panel and the absence of a deadline are confirmed there. The page is undated and names
+    no winner; a search found no report of an award, so the prize is treated as open. The 14 June 2016 announcement
+    date comes from Imaging Technology News. See ken-griffin-alpha-synuclein-imaging-competition for the separate,
+    closed $10 million competition.'
+  last_verified: '2026-11-26'
+- id: ken-griffin-alpha-synuclein-imaging-competition
+  title: Ken Griffin Alpha-Synuclein Imaging Competition (Michael J. Fox Foundation)
+  aliases:
+  - Alpha-synuclein PET tracer competition
+  domain: biology-medicine
+  subdomain: neuroimaging / Parkinson's disease
+  kind: challenge
+  status: prize_closed
+  posed_by: Michael J. Fox Foundation
+  year_posed: 2019
+  summary: In September 2019 the Michael J. Fox Foundation launched a $10 million competition to speed up work on
+    a PET tracer that images alpha-synuclein, the protein that aggregates in Parkinson's disease, funded largely
+    by a $7.5 million gift from Ken Griffin. AC Immune, Mass General Brigham and Merck shared $8.5 million as winners
+    on 30 July 2020, and Merck was named top performer with a further $1.5 million when the competition closed on
+    28 March 2023. The foundation's separate $2 million prize for the first viable tracer has its own entry.
+  why_it_matters: Parkinson's drug trials lack an imaging biomarker comparable to amyloid PET in Alzheimer's.
+  prize:
+    amount: 10000000
+    amount_paid: 10000000
+    currency: USD
+    usd_approx: 10000000
+    sponsor: Michael J. Fox Foundation, with Ken Griffin
+    active: false
+    deadline: null
+    conditions: Develop a selective alpha-synuclein PET tracer. $8.5 million shared by three teams in 2020 and $1.5
+      million to the top performer in 2023.
+    url: https://www.michaeljfox.org/news/three-teams-win-ken-griffin-alpha-synuclein-imaging-competition
+  events:
+  - date: 2019-09
+    kind: launched
+    who: Michael J. Fox Foundation
+    url: https://www.michaeljfox.org/news/three-teams-win-ken-griffin-alpha-synuclein-imaging-competition
+    note: Competition launched, according to the foundation's 2020 winners announcement.
+  - date: '2020-07-30'
+    kind: award
+    who: AC Immune, Mass General Brigham, Merck
+    url: https://www.michaeljfox.org/news/three-teams-win-ken-griffin-alpha-synuclein-imaging-competition
+    note: Three winning teams share $8.5m in the Ken Griffin Alpha-Synuclein Imaging Competition.
+  - date: '2023-03-28'
+    kind: award
+    who: Merck
+    url: https://www.michaeljfox.org/news/three-teams-win-ken-griffin-alpha-synuclein-imaging-competition
+    note: Merck named top performer and receives a further $1.5m as the competition closes.
+  ai_involvement: none
+  links:
+  - label: 'MJFF: three teams win the competition (30 July 2020, with 2023 update)'
+    url: https://www.michaeljfox.org/news/three-teams-win-ken-griffin-alpha-synuclein-imaging-competition
+  - label: MJFF Alpha-Synuclein Imaging Prize (the separate $2 million prize)
+    url: https://www.michaeljfox.org/news/alpha-synuclein-imaging-prize
+  tags:
+  - parkinsons
+  - pet-tracer
+  - alpha-synuclein
+  confidence: 'The foundation''s winners page was read in a browser on 2026-11-26 (it refuses automated fetches):
+    the September 2019 launch, the 30 July 2020 winners, the $7.5 million Griffin gift and the 28 March 2023 top-performer
+    award to Merck are confirmed there. A first-in-human trial of Merck''s tracer was reported as planned, with
+    no result found. The standing $2 million prize is the entry alpha-synuclein-imaging-prize.'
+  last_verified: '2026-11-26'
+- id: long-covid-mechanism
+  title: Mechanism of long COVID
+  aliases:
+  - post-acute sequelae of SARS-CoV-2
+  - PASC
+  domain: biology-medicine
+  subdomain: infectious disease / immunology
+  kind: problem
+  status: open
+  summary: Researchers have not established why some people stay ill for months or years after SARS-CoV-2 infection.
+    Leading hypotheses include persistent virus in tissue reservoirs, immune dysregulation, autoantibodies, microvascular
+    damage and autonomic dysfunction. Malika Aid, Dan Barouch and colleagues reported proinflammatory and immune
+    exhaustion signatures in Nature Immunology, and the RECOVER-VITAL trial of extended nirmatrelvir-ritonavir in
+    959 people, published in August 2026, found no symptom benefit, which weakens the case that persistent virus
+    drives symptoms broadly.
+  why_it_matters: Long COVID affects millions of people and has no approved treatment.
+  events:
+  - date: '2025-12-12'
+    kind: update
+    who: Malika Aid, Dan Barouch and colleagues
+    url: https://pubmed.ncbi.nlm.nih.gov/41388153/
+    note: '"Long COVID involves activation of proinflammatory and immune exhaustion pathways" published online in
+      Nature Immunology.'
+  - date: '2026-08-31'
+    kind: update
+    who: Lindsey Baden and the RECOVER-VITAL investigators
+    url: https://www.contagionlive.com/view/paxlovid-shows-no-benefit-for-long-covid
+    note: Phase 2 RECOVER-VITAL trial in Lancet Infectious Diseases; 25 days of nirmatrelvir-ritonavir in 959 adults
+      at 69 US sites did not reduce long COVID symptoms against placebo over six months.
+  ai_involvement: none
+  links:
+  - label: Nature Immunology 2026 study (PubMed)
+    url: https://pubmed.ncbi.nlm.nih.gov/41388153/
+  - label: Contagion Live on the RECOVER-VITAL result
+    url: https://www.contagionlive.com/view/paxlovid-shows-no-benefit-for-long-covid
+  tags:
+  - long-covid
+  - viral-persistence
+  - immunology
+  confidence: The Nature Immunology record was confirmed through NCBI (PMID 41388153, Aid to Barouch, online 12
+    December 2025) and the RECOVER-VITAL result through Contagion Live (2 September 2026) reporting the Lancet Infectious
+    Diseases paper of 31 August 2026. ucsf.edu refuses automated fetches, so that link was dropped; the earlier
+    claim of viral material found in deep tissues in 2026 was not confirmed from a source read today and was removed.
+  last_verified: '2026-11-26'
+- id: long-term-memory-storage
+  title: How long-term memories are stored and maintained
+  aliases:
+  - engram
+  - memory maintenance
+  domain: biology-medicine
+  subdomain: neuroscience
+  kind: problem
+  status: open
+  summary: Memories can last decades while the synaptic proteins that hold them turn over in days. Panayiotis Tsokas
+    with Todd Sacktor, André Fenton and colleagues proposed in Science Advances in 2024 that a continually renewed
+    bond between KIBRA and the kinase PKMzeta tags strengthened synapses and keeps them potentiated. Karl Peter
+    Giese called the case convincing while David Glanzman cautioned that synaptic strengthening is not the only
+    model of memory, and some memory types do not depend on PKMzeta. Human evidence remains indirect.
+  why_it_matters: A molecular account of memory storage bears on dementia, PTSD and learning.
+  events:
+  - date: 2024-06
+    kind: partial
+    who: Panayiotis Tsokas, Todd Sacktor, André Fenton and colleagues
+    url: https://www.quantamagazine.org/the-molecular-bond-that-helps-secure-your-memories-20250507/
+    note: Science Advances paper (10.1126/sciadv.adl0030) proposing the KIBRA-PKMzeta interaction as a persistent
+      synaptic tag; blocking it erased spatial memory in mice both at formation and four weeks later.
+  ai_involvement: none
+  links:
+  - label: Quanta Magazine (May 2025)
+    url: https://www.quantamagazine.org/the-molecular-bond-that-helps-secure-your-memories-20250507/
+  - label: Scientific American
+    url: https://www.scientificamerican.com/article/brain-scientists-finally-discover-the-glue-that-makes-memories-stick-for-a/
+  in_catalogs:
+  - wikipedia-unsolved-neuroscience
+  tags:
+  - memory
+  - synaptic-plasticity
+  - pkmzeta
+  confidence: Quanta (7 May 2025) and Scientific American (28 August 2024) read 2026-11-26; both cover the 2024
+    Science Advances study and name Tsokas as lead author with Sacktor and Fenton as principal investigators, and
+    Quanta records both the supportive and the sceptical outside comments. Searching on 2026-11-26 found 2026 follow-ups
+    from the same research line (a structural modelling paper, a second inhibitor and a tauopathy study) but no
+    independent replication, so the status stays open and no event was added for them.
+  last_verified: '2026-11-26'
+- id: longitude-prize-als
+  title: Longitude Prize on ALS
+  domain: biology-medicine
+  subdomain: drug target discovery / neurodegeneration
+  kind: prize
+  status: open
+  posed_by: Challenge Works and the MND Association
+  year_posed: 2025
+  summary: A five-year, £7.5 million (about $10 million) prize for AI-based approaches that identify, prioritise
+    and validate new drug targets for ALS, the most common form of motor neurone disease. Teams pass through Discover,
+    Prioritise and Validate stages, and one winner receives £1 million at the end. Twenty teams from 12 countries,
+    chosen from nearly 100 entries, received £100,000 each on 7 May 2026; ten teams take £200,000 each in 2027,
+    five take £500,000 each in 2028, and the winner is due in early 2031.
+  why_it_matters: ALS has very few effective treatments, and most candidate drugs have failed for lack of validated
+    targets.
+  prize:
+    amount: 7500000
+    currency: GBP
+    usd_approx: 10000000
+    sponsor: MND Association and partners, delivered by Challenge Works (Nesta)
+    active: true
+    deadline: null
+    conditions: Staged prize; 20 teams (£100k), 10 teams (£200k), 5 teams (£500k), then one £1m winner for validated
+      targets.
+    url: https://als.longitudeprize.org/about/about-the-prize
+  events:
+  - date: '2025-06-25'
+    kind: launched
+    who: Challenge Works and the MND Association
+    ai_involved: true
+    url: https://www.mndassociation.org/media/latest-news/longitude-prize-als-launches
+    note: £7.5m prize launched for AI-based drug target discovery in ALS; entries open June to December 2025.
+  - date: '2026-05-07'
+    kind: award
+    who: Challenge Works and the MND Association
+    ai_involved: true
+    url: https://www.kcl.ac.uk/news/kings-researchers-part-of-teams-awarded-longitude-prize-discovery-awards
+    note: Twenty teams from 12 countries, selected from nearly 100 entries, each received a £100,000 Discovery Award,
+      £2 million in total, and access to genomic, epigenomic, transcriptomic and proteomic ALS datasets.
+  ai_involvement: assisted
+  links:
+  - label: About the prize
+    url: https://als.longitudeprize.org/about/about-the-prize
+  - label: MND Association, stage 1 awards
+    url: https://www.mndassociation.org/media/latest-news/twenty-international-teams-awarded-ps2-million-longitude-prize-als
+  - label: Longitude Prize on ALS
+    url: https://als.longitudeprize.org/news-content/announcing-the-20-discovery-award-winners-of-the-longitude-prize-on-als
+  tags:
+  - longitude-prize
+  - als
+  - mnd
+  - ai-drug-discovery
+  - drug-discovery
+  - ai
+  confidence: The prize's own "about the prize" page read 2026-11-26 confirms the £7.5m fund and the four stage
+    amounts. The prize site's news item is dated 11 May 2026 while the MND Association, King's College London and
+    other partners date the Discovery Awards announcement 7 May 2026, so 7 May was kept. The prize site and the
+    King's release give the final award as early 2031, which replaces the earlier guess of about 2030. mndassociation.org
+    refused automated fetches, so the King's release was used for the award event. usd_approx is rounded from press
+    coverage of about $10M.
+  last_verified: '2026-11-26'
+- id: longitude-prize-amr
+  title: Longitude Prize on AMR
+  aliases:
+  - Longitude Prize 2014
+  domain: biology-medicine
+  subdomain: diagnostics / antimicrobial resistance
+  kind: prize
+  status: prize_closed
+  posed_by: Nesta (now Challenge Works), chosen by public vote
+  year_posed: 2014
+  summary: The prize offered £8 million, from a £10 million fund, for an affordable, rapid point-of-care test that
+    tells clinicians whether a bacterial infection is present and which antibiotics will work. After a decade and
+    over 250 entrant teams, Sysmex Astrego won on 12 June 2024 with the PA-100 AST System, based on work from Uppsala
+    University, which detects bacteria in urine in about 15 minutes and reports antibiotic susceptibility in as
+    little as 45 minutes.
+  why_it_matters: Fast susceptibility tests reduce blind antibiotic prescribing, a driver of resistance.
+  prize:
+    amount: 8000000
+    currency: GBP
+    usd_approx: 10000000
+    sponsor: Nesta / Challenge Works with UK government funding
+    active: false
+    deadline: null
+    conditions: Rapid, accurate, affordable point-of-care test guiding antibiotic use.
+    url: https://challengeworks.org/challenge-prizes/longitude-prize/
+  events:
+  - date: '2014-06-25'
+    kind: launched
+    who: Nesta
+    url: https://en.wikipedia.org/wiki/Longitude_Prize
+    note: Antibiotic resistance chosen as the prize's subject by public vote, announced on BBC One's The One Show;
+      the six candidate challenges had been shortlisted in May 2014.
+  - date: '2024-06-12'
+    kind: award
+    who: Sysmex Astrego
+    url: https://www.cidrap.umn.edu/antimicrobial-stewardship/rapid-test-urinary-tract-infections-wins-longitude-prize
+    note: PA-100 AST System wins the £8m prize, after more than 250 teams entered over a decade.
+  ai_involvement: none
+  links:
+  - label: Challenge Works page for the prize
+    url: https://challengeworks.org/challenge-prizes/longitude-prize/
+  - label: CIDRAP on the award
+    url: https://www.cidrap.umn.edu/antimicrobial-stewardship/rapid-test-urinary-tract-infections-wins-longitude-prize
+  - label: Wikipedia (Longitude Prize)
+    url: https://en.wikipedia.org/wiki/Longitude_Prize
+  tags:
+  - longitude-prize
+  - amr
+  - diagnostics
+  confidence: amr.longitudeprize.org now redirects to challengeworks.org, whose page (read 2026-11-26) confirms
+    Sysmex Astrego, the PA-100 AST System, the £8 million award and a 2014 start. Wikipedia gives the £10 million
+    fund with an £8 million payout, the 25 June 2014 public vote, the 12 June 2024 award, and Nesta, the Technology
+    Strategy Board and the BBC as the sponsors, so Innovate UK is not claimed as a funder here. CIDRAP supplies
+    the 250-plus teams and the 15-minute and 45-minute timings.
+  last_verified: '2026-11-26'
+- id: longitude-prize-dementia
+  title: Longitude Prize on Dementia
+  domain: biology-medicine
+  subdomain: assistive technology / dementia
+  kind: prize
+  status: prize_closed
+  posed_by: Alzheimer's Society, Innovate UK, Challenge Works
+  year_posed: 2022
+  summary: The prize, with a £4.4 million total pot running from 2022 to 2026, rewarded personalised, AI-enabled
+    technologies that help people with early-stage dementia live independently. Five finalists each received £300,000
+    in October 2024. CrossSense, a team including Professor Julia Simner of the University of Sussex, won the £1
+    million top prize announced on 18 March 2026 for smart glasses with an AI assistant that labels objects and
+    flags hazards.
+  why_it_matters: Most people with dementia live at home, and practical tools that preserve independence are scarce.
+  prize:
+    amount: 1000000
+    currency: GBP
+    sponsor: Alzheimer's Society and Innovate UK, delivered by Challenge Works
+    active: false
+    deadline: null
+    conditions: Technology co-designed with people with dementia that helps them live independently for longer;
+      £1m to the winner from a £4.4m total pot.
+    url: https://challengeworks.org/challenge-prizes/longitude-prize-on-dementia/
+  events:
+  - date: '2024-10-08'
+    kind: update
+    who: Challenge Works
+    url: https://www.ukri.org/news/five-finalists-awarded-1-5-million-in-longitude-prize-on-dementia/
+    note: Five finalists (CrossSense, Supersense, Theora360, AUTONOMOUS and MemoryAid) named on BBC One's The One
+      Show and awarded £300,000 each to use over 15 months.
+  - date: '2026-03-18'
+    kind: award
+    who: CrossSense Ltd
+    url: https://www.sussex.ac.uk/broadcast/read/70371
+    note: CrossSense named winner of the £1m prize for smart glasses whose AI assistant labels objects, flags hazards
+      and gives reminders.
+  ai_involvement: none
+  links:
+  - label: Challenge Works page for the prize
+    url: https://challengeworks.org/challenge-prizes/longitude-prize-on-dementia/
+  - label: University of Sussex on the winning team
+    url: https://www.sussex.ac.uk/broadcast/read/70371
+  - label: UKRI on the five finalists
+    url: https://www.ukri.org/news/five-finalists-awarded-1-5-million-in-longitude-prize-on-dementia/
+  tags:
+  - longitude-prize
+  - dementia
+  - assistive-technology
+  confidence: 'UKRI (8 October 2024), the University of Sussex (18 March 2026) and the Challenge Works prize page
+    read 2026-11-26. UKRI gives the fund as £4.4 million with £1.5 million split between five finalists, so the
+    earlier £4.42m figure was rounded to match; Challenge Works says "more than £4 million". alzheimers.org.uk refuses
+    automated fetches, so its page was replaced as the prize URL. No source read today gives a ceremony venue, so
+    the earlier mention of a London ceremony was dropped. ai_involvement is none: the winning product has an AI
+    assistant, but no AI system contributed to a claim about the problem.'
+  last_verified: '2026-11-26'
+- id: maximum-human-lifespan
+  title: Is there a fixed maximum human lifespan?
+  domain: biology-medicine
+  subdomain: demography / geroscience
+  kind: problem
+  status: open
+  summary: Demographers disagree on whether the plateau in maximum recorded age reflects a biological limit or simply
+    too few supercentenarians to measure. Jeanne Calment's 122 years, set in 1997, remains the record. Estimates
+    of the ceiling range from about 115-125 years to about 150 years, and some researchers argue there is no fixed
+    limit at all.
+  why_it_matters: The answer shapes pension and health-system planning and sets expectations for anti-ageing interventions.
+  events:
+  - date: '2024-10-07'
+    kind: update
+    who: S. Jay Olshansky, Bradley Willcox, Lloyd Demetrius and Hiram Beltran-Sanchez
+    url: https://doi.org/10.1038/s43587-024-00702-3
+    note: 'Nature Aging paper "Implausibility of radical life extension in humans in the twenty-first century":
+      gains in life expectancy slowed from 1990 to 2019 in the eight longest-lived countries, Hong Kong and the
+      United States. Demographers quoted by Salon (Bongaarts, Tuljapurkar, Rose) disputed the conclusion.'
+  ai_involvement: none
+  links:
+  - label: Olshansky et al., Nature Aging 2024
+    url: https://doi.org/10.1038/s43587-024-00702-3
+  - label: Salon on the 2024 debate
+    url: https://salon.com/2024/10/12/study-suggests-wealthy-nations-are-reaching-peak-life-expectancy-not-everyone-agrees
+  - label: Live Science on the no-limit view
+    url: https://www.livescience.com/were-nowhere-near-reaching-the-maximum-human-life-span-controversial-study-suggests
+  tags:
+  - lifespan
+  - demography
+  - ageing
+  confidence: Olshansky paper (title, authors, 2024-10-07) confirmed in Europe PMC and the Salon article read 2026-11-26.
+    That paper concerns life expectancy, not the record age itself. The 115-125 and 150-year estimates in the summary
+    were not re-checked against their sources; the Live Science page loads in a browser but refused the fetch tool.
+    One 2026 search found no new study that changes the picture.
+  last_verified: '2026-11-26'
+- id: methuselah-mouse-prize
+  title: Methuselah Mouse Prize (MPrize)
+  aliases:
+  - Mprize
+  domain: biology-medicine
+  subdomain: geroscience
+  kind: prize
+  status: prize_closed
+  posed_by: Methuselah Foundation (Aubrey de Grey, David Gobel)
+  year_posed: 2003
+  summary: 'A donor-funded prize, started in 2003, for breaking the lifespan record of the laboratory mouse (Longevity
+    Prize) and for late-onset interventions that extend mouse life (Rejuvenation Prize). The Methuselah Foundation
+    lists four winners: Andrzej Bartke (a mouse that lived 1,819 days), Stephen Spindler (caloric restriction),
+    Sandy Keith (a mouse that lived 1,551 days) and Z. Dave Sharp (rapamycin). The fund passed $1 million in pledges
+    in March 2005. In a March 2022 post the Foundation described the prize in the past tense and said its work had
+    moved to human longevity; it has not published a formal closure.'
+  why_it_matters: The prize was an early test of inducement funding for ageing research.
+  prize:
+    amount: null
+    currency: USD
+    sponsor: Methuselah Foundation
+    active: false
+    deadline: null
+    conditions: Awarded when the Mus musculus lifespan record was broken, or for peer-reviewed late-onset rejuvenation
+      results. No call for entries is posted now.
+    url: https://www.mfoundation.org/news/2022/3/16/mprize-blog
+  events:
+  - date: '2004-09-29'
+    kind: update
+    who: Methuselah Foundation
+    url: https://www.eurekalert.org/news-releases/525865
+    note: Foundation announced $500,000 in funding commitments for the prize.
+  - date: '2005-03-08'
+    kind: update
+    who: Methuselah Foundation
+    url: https://www.eurekalert.org/news-releases/847540
+    note: Prize fund passed $1 million in pledges.
+  - date: '2022-03-17'
+    kind: update
+    who: Methuselah Foundation
+    url: https://www.mfoundation.org/news/2022/3/16/mprize-blog
+    note: Foundation post describes the MPrize as a past initiative ("We feel we did our part to extend the lifespan
+      of mice") and lists its four winners.
+  ai_involvement: none
+  links:
+  - label: Methuselah Foundation, MPrize blog (2022)
+    url: https://www.mfoundation.org/news/2022/3/16/mprize-blog
+  - label: 2005 release on the fund passing $1 million
+    url: https://www.eurekalert.org/news-releases/847540
+  - label: Live Science on the prize fund
+    url: https://www.livescience.com/6888-anti-aging-prize-tops-1-million.html
+  tags:
+  - ageing
+  - mouse
+  - methuselah-foundation
+  confidence: Foundation post (dated 2022-03-17) and the 2004 and 2005 releases read 2026-11-26. The status prize_closed
+    rests on the past-tense wording of the 2022 post; no formal closure statement was found, and one search found
+    none. The earlier figure of about $3.5 million around 2009 could not be confirmed and was removed. Total amount
+    paid out is not stated by the sponsor.
+  last_verified: '2026-11-26'
+- id: missing-heritability
+  title: Missing heritability and predicting phenotype from genotype
+  aliases:
+  - genotype-to-phenotype prediction
+  domain: biology-medicine
+  subdomain: human genetics
+  kind: problem
+  status: partially_resolved
+  summary: Genome-wide association studies long explained far less trait variation than twin and family studies
+    predicted. In a Nature paper published online on 12 November 2025, Wainschtein and colleagues used whole-genome
+    sequences from 347,630 unrelated UK Biobank participants of European ancestry and recovered on average about
+    88% of pedigree-based heritability across 34 traits, about 68% from common variants and 20% from rare ones.
+    Turning that into accurate individual prediction, extending it to other ancestries, and explaining the remaining
+    gap are still open.
+  why_it_matters: Closing the gap determines how useful polygenic prediction can be for disease risk.
+  events:
+  - date: '2025-11-12'
+    kind: partial
+    who: Pierrick Wainschtein, Loic Yengo and colleagues
+    url: https://doi.org/10.1038/s41586-025-09720-6
+    note: '"Estimation and mapping of the missing heritability of human phenotypes" (Nature): WGS captures about
+      88% of pedigree heritability on average; for 15 highly powered traits there is no significant gap.'
+  ai_involvement: none
+  links:
+  - label: Wainschtein et al., Nature 2025
+    url: https://doi.org/10.1038/s41586-025-09720-6
+  - label: UK Biobank publication page
+    url: https://www.ukbiobank.ac.uk/publications/uk-biobank-whole-genome-sequencing-reveals-robust-contributions-of-rare-variants-to-complex-trait-heritability/
+  - label: News-Medical summary
+    url: https://www.news-medical.net/news/20251113/Whole-genome-sequencing-reveals-how-much-human-heritability-we-can-finally-explain.aspx
+  tags:
+  - heritability
+  - gwas
+  - rare-variants
+  - uk-biobank
+  confidence: Title, authors, sample size and the 88/68/20 figures taken from the News-Medical summary read 2026-11-26
+    and a search listing of the paper (online 12 November 2025); the Nature full text was not read and the UK Biobank
+    page returned 403. ML is not part of the claim.
+  last_verified: '2026-11-26'
+- id: nasa-vascular-tissue-challenge
+  title: NASA Vascular Tissue Challenge
+  domain: biology-medicine
+  subdomain: tissue engineering
+  kind: challenge
+  status: prize_closed
+  posed_by: NASA Centennial Challenges with the Methuselah Foundation
+  year_posed: 2016
+  summary: 'NASA and the Methuselah Foundation''s New Organ Alliance offered a $500,000 purse for lab-grown, vascularised
+    human organ tissue more than 1 cm thick that survived at least 30 days. Two Wake Forest Institute for Regenerative
+    Medicine teams won in June 2021: Team Winston ($300,000) and Team WFIRM ($100,000). NASA said then that two
+    other teams were still competing for a $100,000 third prize; NASA''s archived page marks the challenge completed
+    (2016-2021) and names no third winner. Thick, perfused engineered organs for transplant are still not available.'
+  why_it_matters: Vascularisation is the main barrier to growing transplantable organs.
+  prize:
+    amount: 500000
+    amount_paid: 400000
+    currency: USD
+    usd_approx: 500000
+    sponsor: NASA Centennial Challenges, Methuselah Foundation
+    active: false
+    deadline: null
+    conditions: Thick (>1 cm) vascularised human tissue with adequate perfusion surviving 30 days. Purse of $500,000
+      for the first three teams; $400,000 was awarded.
+    url: https://www.nasa.gov/news-release/teams-engineer-complex-human-tissues-win-top-prizes-in-nasa-challenge
+  events:
+  - date: '2021-06-09'
+    kind: award
+    who: Wake Forest Institute for Regenerative Medicine (Team Winston, Team WFIRM)
+    url: https://www.nasa.gov/news-release/teams-engineer-complex-human-tissues-win-top-prizes-in-nasa-challenge
+    note: First ($300,000) and second ($100,000) prizes announced; third place ($100,000) still open at that date.
+  - date: '2021'
+    kind: closed
+    who: NASA Centennial Challenges
+    url: https://www.nasa.gov/?p=319216
+    note: NASA archived page lists the challenge as completed (2016-2021) with first and second place winners only.
+  ai_involvement: none
+  links:
+  - label: NASA news release
+    url: https://www.nasa.gov/news-release/teams-engineer-complex-human-tissues-win-top-prizes-in-nasa-challenge
+  - label: Methuselah Foundation release
+    url: https://mfoundation.org/news/2021/6/9/vasculartissuechallenge
+  - label: NASA archived challenge page
+    url: https://www.nasa.gov/?p=319216
+  in_catalogs:
+  - challenge-gov
+  tags:
+  - tissue-engineering
+  - nasa
+  - organs
+  confidence: NASA release (2021-06-09), Methuselah Foundation release (dated 2021-06-10) and the archived NASA
+    challenge page read 2026-11-26. Two searches found no announcement of a third-place award, so the $100,000 third
+    prize appears unawarded but that is not stated outright by NASA. The exact closing date is not given.
+  last_verified: '2026-11-26'
+- id: nature-of-luca
+  title: Nature and timing of the last universal common ancestor (LUCA)
+  aliases:
+  - LUCA
+  domain: biology-medicine
+  subdomain: evolutionary biology
+  kind: problem
+  status: open
+  summary: All living cells descend from one ancestral population, but its age, genome and way of life are inferred
+    only indirectly. Moody et al. (2024) estimated that LUCA lived about 4.2 billion years ago as an anaerobic acetogen
+    with roughly 2,600 proteins and an early immune system. Other researchers doubt that a complex cell could exist
+    so soon after Earth formed, since the oldest microfossils are about 3.5 billion years old.
+  why_it_matters: LUCA's date and biology constrain how fast life arose and what early ecosystems looked like.
+  events:
+  - date: '2024-07-12'
+    kind: partial
+    who: Edmund Moody, Philip Donoghue, Tim Lenton and colleagues
+    url: https://bristol.ac.uk/news/2024/july/luca.html
+    note: Nature Ecology & Evolution paper dates LUCA to ~4.2 Ga (4.09-4.33 Ga) using pre-LUCA gene duplicates.
+  ai_involvement: none
+  links:
+  - label: University of Bristol release
+    url: https://bristol.ac.uk/news/2024/july/luca.html
+  - label: Quanta Magazine overview
+    url: https://www.quantamagazine.org/all-life-on-earth-today-descended-from-a-single-cell-meet-luca-20241120/
+  tags:
+  - luca
+  - early-earth
+  - phylogenetics
+  confidence: 'The Bristol release (dated 2024-07-12) was read on 2026-11-26: lead author, journal, 4.2 Ga and the
+    immune-system claim match. The protein count of about 2,600 and the acetogen description are not in the release
+    and were not re-checked against the paper. Two searches found no published 2025-2026 rebuttal or revised date;
+    the sentence about doubts reflects press coverage of the 2024 paper.'
+  last_verified: '2026-11-26'
+- id: neural-correlates-of-consciousness
+  title: Neural basis of consciousness
+  aliases:
+  - neural correlates of consciousness
+  - NCC
+  - IIT vs global workspace
+  domain: biology-medicine
+  subdomain: neuroscience
+  kind: problem
+  status: open
+  summary: Neuroscientists do not agree on which brain activity is necessary and sufficient for conscious experience.
+    The COGITATE adversarial collaboration tested integrated information theory against global neuronal workspace
+    theory with preregistered predictions in 256 people using fMRI, MEG and intracranial EEG. In its April 2025
+    Nature paper the consortium reported results that matched some predictions of each theory and challenged key
+    tenets of both, so neither theory came out ahead.
+  why_it_matters: A working theory of consciousness would guide care of patients with disorders of consciousness,
+    anaesthesia monitoring and debates about animal and machine minds.
+  events:
+  - date: '2023-06-23'
+    kind: update
+    who: COGITATE consortium; Christof Koch and David Chalmers
+    url: https://www.quantamagazine.org/what-a-contest-of-consciousness-theories-really-proved-20230824/
+    note: First results presented at the Association for the Scientific Study of Consciousness meeting in New York;
+      Christof Koch conceded his 25-year bet with David Chalmers.
+  - date: '2025-04-30'
+    kind: update
+    who: COGITATE consortium
+    url: https://pubmed.ncbi.nlm.nih.gov/40307561/
+    note: Nature paper "Adversarial testing of global neuronal workspace and integrated information theories of
+      consciousness"; results challenge key tenets of both theories.
+  ai_involvement: none
+  links:
+  - label: Nature 2025 paper (PubMed)
+    url: https://pubmed.ncbi.nlm.nih.gov/40307561/
+  - label: Nautilus on the bet and the results
+    url: https://nautil.us/inside-the-big-bet-on-consciousness-1207750/
+  in_catalogs:
+  - wikipedia-unsolved-neuroscience
+  tags:
+  - consciousness
+  - adversarial-collaboration
+  - iit
+  - gnwt
+  confidence: Nature paper checked in Europe PMC and the Quanta article read 2026-11-26. One 2026 search found no
+    published results from the second COGITATE experiment or other adversarial collaborations; that is a search
+    result, not a statement from the consortium.
+  last_verified: '2026-11-26'
+- id: nih-complement-arie-nams-challenge
+  title: NIH Complement-ARIE NAMs Reduction to Practice Challenge
+  domain: biology-medicine
+  subdomain: non-animal research methods
+  kind: challenge
+  status: open
+  posed_by: NIH Common Fund (Complement-ARIE)
+  year_posed: 2025
+  summary: A $7 million NIH Common Fund prize competition for putting combinatorial new approach methodologies (NAMs),
+    such as organ chips, organoids and computational models, into practice so they can complement or replace animal
+    experiments. Phase 1 launched on 25 September 2025 and closed on 1 March 2026; NIH named 20 Phase 1 winners
+    on 20 July 2026. Phase 2 is under way and is closed to new competitors, with a first milestone deadline estimated
+    for about March 2027 and final winners estimated for about August 2028.
+  why_it_matters: Validated human-based methods could make preclinical testing more predictive and reduce animal
+    use.
+  prize:
+    amount: 7000000
+    currency: USD
+    usd_approx: 7000000
+    sponsor: NIH Common Fund
+    active: true
+    deadline: null
+    conditions: 'Three phases. Phase 1: up to 20 winners at $80,000. Phase 2: up to 10 at $150,000 (milestone 1)
+      and up to 7 at $200,000 (milestone 2). Phase 3: three runners-up at $500,000 and a $1,000,000 grand prize.
+      Only Phase 1 winners can continue.'
+    url: https://www.nih.gov/challenges/nih-complement-animal-research-experimentation-nams-reduction-practice-challenge
+  events:
+  - date: '2025-09-25'
+    kind: launched
+    who: NIH Common Fund
+    url: https://www.herox.com/Complement-ARIE-RTP
+    note: Phase 1 launched; submissions closed 2026-03-01.
+  - date: '2026-07-20'
+    kind: award
+    who: NIH Common Fund
+    url: https://www.herox.com/Complement-ARIE-RTP/update/8035
+    note: 20 Phase 1 winners announced, eligible for Phase 2.
+  ai_involvement: none
+  links:
+  - label: Challenge page
+    url: https://www.nih.gov/challenges/nih-complement-animal-research-experimentation-nams-reduction-practice-challenge
+  - label: Common Fund launch announcement
+    url: https://commonfund.nih.gov/complementarie/news/nih-common-fund-launches-complement-arie-reduction-practice-prize
+  - label: HeroX challenge page (timeline and prizes)
+    url: https://www.herox.com/Complement-ARIE-RTP
+  - label: 'HeroX update: Phase 1 winners'
+    url: https://www.herox.com/Complement-ARIE-RTP/update/8035
+  in_catalogs:
+  - challenge-gov
+  tags:
+  - nih
+  - nams
+  - animal-alternatives
+  confidence: Purse, phase prizes, dates and the 20 Phase 1 winners read on the HeroX challenge pages 2026-11-26
+    (HeroX hosts the challenge for NIH). The nih.gov and commonfund.nih.gov pages returned 403. Phase 2 and 3 dates
+    are estimates on the HeroX timeline.
+  last_verified: '2026-11-26'
+- id: nih-kidney-ai-discovery-challenge
+  title: 'NIH Kidney Artificial Intelligence Discovery Challenge: From Nebulae to Nephrons'
+  domain: biology-medicine
+  subdomain: nephrology / AI
+  kind: challenge
+  status: open
+  posed_by: US National Institutes of Health (NIDDK)
+  year_posed: 2026
+  summary: An NIDDK challenge that asks entrants to apply anomaly-detection methods from astronomy, and other AI
+    and computational analyses, to open Kidney Precision Medicine Project data (tissue images, multi-omics and clinical
+    data). Up to three prizes of $50,000, $30,000 and $20,000 are planned, a $100,000 purse. Submissions close on
+    29 April 2027 and winners are due on 1 September 2027.
+  why_it_matters: Chronic kidney disease is common and has few disease-modifying treatments.
+  prize:
+    amount: 100000
+    currency: USD
+    usd_approx: 100000
+    sponsor: National Institute of Diabetes and Digestive and Kidney Diseases (NIH)
+    active: true
+    deadline: '2027-04-29'
+    conditions: 'Up to three prizes: $50,000, $30,000, $20,000. Only open KPMP data may be used. Cash prizes go
+      to U.S. citizens, permanent residents and U.S.-incorporated entities; submissions go through HeroX.'
+    url: https://www.nih.gov/challenges/kidney-artificial-intelligence-discovery-challenge-nebulae-nephrons
+  ai_involvement: none
+  links:
+  - label: Challenge page
+    url: https://www.nih.gov/challenges/kidney-artificial-intelligence-discovery-challenge-nebulae-nephrons
+  in_catalogs:
+  - challenge-gov
+  tags:
+  - nih
+  - kidney
+  - ai
+  confidence: 'NIH challenge page read in a browser 2026-11-26 (it returns 403 to scripts): purse, the three prize
+    amounts, the dates and the eligibility rules are confirmed there. No entries have been judged, so ai_involvement
+    is none for now.'
+  last_verified: '2026-11-26'
+  events:
+  - date: '2026-09-15'
+    kind: launched
+    who: NIDDK
+    url: https://www.nih.gov/challenges/kidney-artificial-intelligence-discovery-challenge-nebulae-nephrons
+    note: Challenge launched; submissions run from 5 November 2026 to 29 April 2027, judging to 30 June 2027, winners
+      due 1 September 2027.
+- id: nih-regen-drug-repurposing-challenge
+  title: NIH Repurposing Generic (ReGen) Drugs Evidence Package Challenge
+  domain: biology-medicine
+  subdomain: drug repurposing
+  kind: challenge
+  status: open
+  posed_by: US National Institutes of Health (NCATS)
+  year_posed: 2026
+  summary: An NIH prize competition run by NCATS with up to $4 million in prizes, up to 40 awards of $100,000, for
+    evidence packages supporting new uses of off-patent generic drugs. Registration opened on 2 November 2026 and
+    closes on 15 January 2027; evidence packages are due on 26 March 2027 and winners are due on 2 July 2027.
+  why_it_matters: Generic drugs with new uses rarely get trials because no company stands to profit, so structured
+    evidence could speed them to patients.
+  prize:
+    amount: 4000000
+    currency: USD
+    usd_approx: 4000000
+    sponsor: National Center for Advancing Translational Sciences (NIH)
+    active: true
+    deadline: '2027-03-26'
+    conditions: Up to 40 prizes of $100,000 for evidence packages on repurposing generic drugs. Registration closes
+      2027-01-15.
+    url: https://www.nih.gov/challenges/repurposing-generic-regen-drugs-evidence-package-challenge
+  events:
+  - date: '2026-09-08'
+    kind: launched
+    who: NCATS
+    url: https://www.nih.gov/challenges/repurposing-generic-regen-drugs-evidence-package-challenge
+    note: Challenge launched; evidence packages due 26 March 2027, winners due 2 July 2027.
+  - date: '2026-11-02'
+    kind: launched
+    who: NIH
+    url: https://www.nih.gov/challenges/repurposing-generic-regen-drugs-evidence-package-challenge
+    note: Registration opened.
+  ai_involvement: none
+  links:
+  - label: Challenge page
+    url: https://www.nih.gov/challenges/repurposing-generic-regen-drugs-evidence-package-challenge
+  - label: NIH Extramural Nexus on FY2026 challenges
+    url: https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/10/driving-innovation-through-challenges-and-prize-competitions
+  in_catalogs:
+  - challenge-gov
+  tags:
+  - nih
+  - drug-repurposing
+  - generics
+  confidence: 'NIH challenge page read in a browser 2026-11-26 (it returns 403 to scripts): the purse of up to $4,000,000,
+    up to 40 prizes of $100,000, registration from 2 November 2026 to 15 January 2027 and the 26 March 2027 submission
+    deadline are confirmed there. The NIH Extramural Nexus page was not re-read. The earlier sentence about 32 NIH
+    challenges worth $62 million in fiscal 2026 could not be confirmed and was removed.'
+  last_verified: '2026-11-26'
+- id: nih-targeting-rna-disease-challenge
+  title: NIH Targeting RNA in Disease with Novel Technologies (TRDNT) Challenge
+  domain: biology-medicine
+  subdomain: RNA therapeutics
+  kind: challenge
+  status: open
+  posed_by: NIH Common Fund Venture Program
+  year_posed: 2026
+  summary: An NIH Common Fund Venture Program prize competition for new technologies that target endogenous RNA
+    to treat disease, with up to $13.1 million planned across three phases. Phase I (planning and proposals) offered
+    up to 25 prizes of $20,000 and closed to applications on 15 July 2026. NIH lists 25 Phase I winners, each receiving
+    $20,000; the later phases depend on funding.
+  why_it_matters: Most of the transcribed genome is RNA that conventional protein-targeted drugs cannot reach.
+  prize:
+    amount: 13100000
+    amount_paid: 500000
+    currency: USD
+    usd_approx: 13100000
+    sponsor: NIH Common Fund Venture Program
+    active: true
+    deadline: null
+    conditions: 'Planned purse of $13.1 million across three phases; later phases depend on NIH funding. Phase I:
+      25 prizes of $20,000 (applications closed 2026-07-15), all awarded. Phase II (anticipated): up to 25 interim
+      prizes of $120,000 and up to 15 final prizes of $320,000. Phase III (anticipated): up to 8 prizes of $525,000
+      and 3 runner-up prizes of $200,000.'
+    url: https://www.nih.gov/challenges/targeting-rna-disease-novel-technologies-trdnt-challenge
+  events:
+  - date: '2026-01-30'
+    kind: launched
+    who: NIH Common Fund Venture Program
+    url: https://www.nih.gov/challenges/targeting-rna-disease-novel-technologies-trdnt-challenge
+    note: Phase I launched; submissions open 30 May to 15 July 2026.
+  - date: '2026-07-15'
+    kind: update
+    who: NIH Common Fund
+    url: https://cimit.org/nih-targeting-rna-in-disease-with-novel-technologies-trdnt-challenge-phase-i/
+    note: Phase I application deadline passed.
+  - date: '2026'
+    kind: award
+    url: https://www.nih.gov/challenges/targeting-rna-disease-novel-technologies-trdnt-challenge
+    note: NIH lists 25 Phase I winners at $20,000 each, among them teams at UC Irvine, NYU, MIT, Johns Hopkins and
+      Columbia, companies such as Ribolytix and Tinker Therapeutics, and one individual. The page gives no announcement
+      day; the schedule said August 2026.
+  ai_involvement: none
+  links:
+  - label: Challenge page
+    url: https://www.nih.gov/challenges/targeting-rna-disease-novel-technologies-trdnt-challenge
+  - label: UNC TraCS notice (purse and Phase I deadline)
+    url: https://tracs.unc.edu/index.php/news-articles/2440-nih-offering-up-to-13m-in-targeting-rna-in-disease-with-novel-technologies-trdnt-challenge
+  - label: CIMIT notice for Phase I
+    url: https://cimit.org/nih-targeting-rna-in-disease-with-novel-technologies-trdnt-challenge-phase-i/
+  in_catalogs:
+  - challenge-gov
+  tags:
+  - nih
+  - rna-targeting
+  confidence: 'NIH challenge page read in a browser 2026-11-26 (it returns 403 to scripts): the planned $13.1 million
+    purse, the phase structure, the dates and the 25 Phase I winners are confirmed there. The page does not date
+    the winners announcement and does not say whether Phase II, anticipated for August 2026, has launched.'
+  last_verified: '2026-11-26'
+- id: origin-of-eukaryotes
+  title: Origin of eukaryotic cells (eukaryogenesis)
+  domain: biology-medicine
+  subdomain: evolutionary biology
+  kind: problem
+  status: open
+  summary: Complex cells with nuclei and mitochondria arose once, from an archaeal host and a bacterial endosymbiont,
+    but the host lineage, the order of events and the timing are disputed. In a May 2025 Nature paper, Zhang and
+    colleagues placed eukaryotes as a deep branch that predates the diversification of Heimdallarchaeia, contradicting
+    an earlier placement within Hodarchaeales, and inferred an anaerobic, hydrogen-dependent ancestor. In February
+    2026 Appler, Baker and colleagues reported 404 new Asgard genomes in Nature and argued that Heimdallarchaeia
+    carry proteins for an aerobic lifestyle, which points to an oxygen-using ancestor instead.
+  why_it_matters: Eukaryogenesis made all plants, animals and fungi possible and is one of the largest transitions
+    in the history of life.
+  events:
+  - date: '2025-05-07'
+    kind: update
+    who: Zhang et al.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12222021/
+    note: Nature paper with 223 new Asgard genomes and 16 new lineages; places eukaryotes outside Heimdallarchaeia
+      and supports the hydrogen hypothesis.
+  - date: '2026-02-18'
+    kind: update
+    who: Kathryn Appler, Brett Baker and colleagues
+    url: https://doi.org/10.1038/s41586-026-10128-z
+    note: 'Nature paper "Oxygen metabolism in descendants of the archaeal-eukaryotic ancestor": 404 Asgard genomes
+      including 136 new Heimdallarchaeia; reports hallmark proteins of an aerobic lifestyle.'
+  ai_involvement: none
+  links:
+  - label: Deep origin of eukaryotes (Nature 2025, PMC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12222021/
+  - label: Appler et al., Nature 2026
+    url: https://doi.org/10.1038/s41586-026-10128-z
+  - label: UT Austin on expanded Asgard genomes
+    url: https://cns.utexas.edu/news/research/break-longstanding-mystery-about-origin-complex-life
+  in_catalogs:
+  - wikipedia-unsolved-biology
+  tags:
+  - eukaryogenesis
+  - asgard-archaea
+  - endosymbiosis
+  confidence: Both Nature abstracts read through Europe PMC and the UT Austin release (2026-02-17) read 2026-11-26.
+    The 2026 authors used AlphaFold2 structure predictions as a tool, which is not counted as AI involvement in
+    a claim. No dedicated 2026 search was run for this entry.
+  last_verified: '2026-11-26'
+- id: origin-of-life-abiogenesis
+  title: Origin of life (abiogenesis)
+  aliases:
+  - RNA world problem
+  - prebiotic chemistry problem
+  domain: biology-medicine
+  subdomain: origin of life / prebiotic chemistry
+  kind: problem
+  status: open
+  summary: Nobody knows how non-living chemistry on the early Earth produced the first self-replicating, evolving
+    systems, or where this happened. The RNA world hypothesis needs an RNA that can copy itself, and such an RNA
+    has to be large enough to catalyse replication yet small enough to arise by chance. In February 2026 the Holliger
+    group at the MRC Laboratory of Molecular Biology reported in Science QT45, a 45-nucleotide polymerase ribozyme
+    that synthesised its complementary strand and a copy of itself in separate reactions, each with a yield of about
+    0.2% in 72 days. A self-sustaining replication cycle has not been shown.
+  why_it_matters: The answer would tell us how likely life is to arise elsewhere and what minimal chemistry is needed
+    for evolution.
+  events:
+  - date: '2026-02-12'
+    kind: partial
+    who: Edoardo Gianni, Philipp Holliger and colleagues (MRC Laboratory of Molecular Biology)
+    url: https://doi.org/10.1126/science.adt2760
+    note: 'Science paper "A small polymerase ribozyme that can synthesize itself and its complementary strand":
+      QT45, found in random-sequence pools, copies RNA from trinucleotide substrates in eutectic ice.'
+  ai_involvement: none
+  links:
+  - label: Gianni et al., Science 2026
+    url: https://doi.org/10.1126/science.adt2760
+  - label: MRC LMB news on QT45
+    url: https://mrclmb.ac.uk/?p=14716
+  - label: Chemistry World coverage
+    url: https://www.chemistryworld.com/news/self-synthesising-rna-strand-offers-clues-to-lifes-origins/4022966.article
+  - label: Wikipedia list of unsolved problems in biology (Wikiwand mirror)
+    url: https://www.wikiwand.com/en/List_of_unsolved_problems_in_biology
+  in_catalogs:
+  - wikipedia-unsolved-biology
+  tags:
+  - rna-world
+  - ribozyme
+  - prebiotic-chemistry
+  confidence: 'Corrected this pass: the QT45 paper is in Science (published 2026-02-12), not Nature Chemistry in
+    2025. Abstract read through Europe PMC, MRC LMB news (2026-02-13) and Chemistry World (2026-02-16) read 2026-11-26.
+    The Science and Wikiwand pages return 403 to automated fetches. No separate search for other 2026 origin-of-life
+    results was run.'
+  last_verified: '2026-11-26'
+- id: placebo-effect-mechanism
+  title: Mechanism of the placebo effect
+  domain: biology-medicine
+  subdomain: neuroscience / pharmacology
+  kind: problem
+  status: open
+  summary: Placebo responses are real and measurable, but how expectation turns into physiological change is only
+    partly mapped. In a 2025 rat study and a 2026 mouse study, researchers traced placebo pain relief to prefrontal
+    and cingulate cortex inputs to the periaqueductal grey in the brainstem and to endogenous opioid release there.
+    Why responses vary so much between individuals, and how far the mechanism extends beyond pain, remains open.
+  why_it_matters: Placebo responses complicate every clinical trial and could be used deliberately in treatment.
+  events:
+  - date: '2025-05-21'
+    kind: partial
+    who: Hiroyuki Neyama, Yilong Cui and colleagues (RIKEN)
+    url: https://www.riken.jp/en/news_pubs/research_news/rr/20250521_1/index.html
+    note: Rat study in Science Advances links placebo analgesia to the endogenous opioid system in the medial prefrontal
+      cortex and a descending pain-suppression pathway.
+  - date: '2026-04-16'
+    kind: partial
+    who: Giulia Livrizzi, Janie Chang-Weinberg, Matthew Banghart and colleagues (UC San Diego)
+    url: https://today.ucsd.edu/story/neurobiologists-hack-brain-circuits-tied-to-placebo-pain-relief
+    note: 'Mouse study in Neuron: placebo analgesia requires medial prefrontal and anterior cingulate inputs to
+      the ventrolateral periaqueductal grey, where conditioning increases opioid release. A preprint appeared in
+      February 2025.'
+  ai_involvement: none
+  links:
+  - label: UC San Diego news
+    url: https://today.ucsd.edu/story/neurobiologists-hack-brain-circuits-tied-to-placebo-pain-relief
+  - label: RIKEN research news
+    url: https://www.riken.jp/en/news_pubs/research_news/rr/20250521_1/index.html
+  - label: Livrizzi et al., Neuron 2026
+    url: https://doi.org/10.1016/j.neuron.2026.03.025
+  tags:
+  - placebo
+  - pain
+  - neuroscience
+  confidence: 'Corrected this pass: the UC San Diego study appeared in Neuron on 2026-04-16, not in Nature in 2025.
+    UCSD and RIKEN releases read 2026-11-26 and the Neuron abstract read through Europe PMC. No search for other
+    2025-26 placebo studies was run.'
+  last_verified: '2026-11-26'
+- id: protein-folding-mechanism
+  title: How proteins fold (folding pathways and dynamics)
+  aliases:
+  - Levinthal's paradox
+  - protein folding problem
+  domain: biology-medicine
+  subdomain: biophysics
+  kind: problem
+  status: open
+  summary: AlphaFold and related tools predict a protein's folded structure from its sequence, but they do not explain
+    how the chain reaches that structure, how fast, or what alternative states it visits. The energy-landscape (funnel)
+    picture answers Levinthal's paradox in principle. Predicting folding pathways, kinetics and conformational ensembles
+    for real proteins remains open.
+  why_it_matters: Misfolding underlies many diseases, and protein function often depends on motion rather than a
+    single structure.
+  ai_involvement: none
+  links:
+  - label: Levinthal's paradox (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Levinthal%27s_paradox
+  - label: Protein dynamics beyond structure prediction (arXiv 2026)
+    url: https://arxiv.org/pdf/2606.08647
+  - label: How do proteins fold? (arXiv 2025)
+    url: https://arxiv.org/pdf/2510.27074
+  in_catalogs:
+  - wikipedia-unsolved-biology
+  - wikipedia-unsolved-chemistry
+  tags:
+  - protein-folding
+  - biophysics
+  - dynamics
+  confidence: Both arXiv abstracts read 2026-11-26 (2510.27074 submitted 2025-10-31; 2606.08647 submitted 2026-06-07);
+    both are reviews that describe folding pathways and dynamics as unresolved. No search for a 2025-26 result was
+    run; this is a broad problem with no single claim to track.
+  last_verified: '2026-11-26'
+- id: protein-structure-prediction
+  title: Protein structure prediction from sequence
+  domain: biology-medicine
+  subdomain: structural biology
+  kind: problem
+  status: partially_resolved
+  summary: 'Predicting a single protein chain''s structure from its sequence is largely solved: AlphaFold2 reached
+    near-experimental accuracy at CASP14 in 2020, and its developers shared the 2024 Chemistry Nobel. The CASP16
+    assessors (2024 round) wrote that monomer accuracy is about as high as experimental uncertainty allows, but
+    that complexes remain an unsolved challenge, with leading groups predicting only slightly more than half of
+    the targets to high accuracy, and that alternative conformations and RNA are predicted poorly. CASP17 results
+    are due on 29 November 2026.'
+  why_it_matters: Accurate structures for complexes and drug-bound states would speed drug design and the interpretation
+    of genetic variants.
+  events:
+  - date: '2020-11-30'
+    kind: record
+    who: DeepMind (AlphaFold2)
+    ai_involved: true
+    url: https://predictioncenter.org/casp14/
+    note: CASP14 results presented at the conference of 30 November to 4 December 2020; AlphaFold2 reached near-experimental
+      accuracy on single chains.
+  - date: '2025-11-03'
+    kind: update
+    who: CASP organisers (Kryshtafovych, Schwede, Topf, Fidelis, Moult)
+    ai_involved: true
+    url: https://pubmed.ncbi.nlm.nih.gov/41178755/
+    note: CASP16 overview paper in Proteins reports progress and bottlenecks; the companion complex assessment calls
+      complex prediction an unsolved challenge.
+  - date: 2026-11
+    kind: update
+    who: CASP organisers
+    ai_involved: true
+    url: https://predictioncenter.org/casp17
+    note: CASP17 prediction season finished; assessment results scheduled for 29 November 2026, conference in Rome
+      on 1-5 December 2026.
+  ai_involvement: primary
+  links:
+  - label: CASP16 overview (Proteins, PubMed)
+    url: https://pubmed.ncbi.nlm.nih.gov/41178755/
+  - label: CASP16 protein complex assessment
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12750043/
+  - label: AlphaFold2 paper (Nature 2021)
+    url: https://doi.org/10.1038/s41586-021-03819-2
+  - label: CASP17 site
+    url: https://predictioncenter.org/casp17
+  in_catalogs:
+  - wikipedia-unsolved-biology
+  - wikipedia-unsolved-chemistry
+  tags:
+  - alphafold
+  - casp
+  - structural-biology
+  confidence: CASP16 overview and complex-assessment abstracts read through Europe PMC, and the CASP14 and CASP17
+    pages read, 2026-11-26. The CASP14 page gives the conference dates only; the accuracy statement is the standard
+    account and the Nobel sentence was not re-checked. CASP17 results were not yet public on the day of this check,
+    so this entry should be revisited in December 2026.
+  last_verified: '2026-11-26'
+- id: proteins-of-unknown-function
+  title: Proteins and genes of unknown function (the dark proteome)
+  aliases:
+  - unknome
+  - dark proteome
+  - microproteins
+  domain: biology-medicine
+  subdomain: molecular biology
+  kind: problem
+  status: open
+  summary: Decades after genome sequencing, a large share of human genes and proteins have no known function, and
+    research attention stays concentrated on well-studied genes. In a May 2026 Nature paper the TransCODE Consortium
+    found peptide evidence for about a quarter of 7,264 non-canonical open reading frames across 95,520 proteomics
+    experiments, which press coverage counts as 1,785 microproteins. The authors call them "peptideins" because
+    it is unclear whether they work as proteins; most have no assigned role.
+  why_it_matters: Disease genes and drug targets may sit among the uncharacterised parts of the proteome.
+  events:
+  - date: '2026-05-06'
+    kind: update
+    who: TransCODE Consortium (Deutsch et al.)
+    url: https://doi.org/10.1038/s41586-026-10459-x
+    note: Nature paper "Expanding the human proteome with microproteins and peptideins"; about 25% of 7,264 ncORFs
+      give detectable peptides.
+  ai_involvement: none
+  links:
+  - label: Deutsch et al., Nature 2026
+    url: https://doi.org/10.1038/s41586-026-10459-x
+  - label: ScienceAlert on the 1,785 microproteins
+    url: https://www.sciencealert.com/scientists-discover-over-1700-dark-proteins-hidden-in-human-cells
+  - label: The Scientist, stepping into the unknome
+    url: https://www.the-scientist.com/stepping-into-the-unknome-71706
+  - label: Stowers Institute on the dark proteome
+    url: https://www.stowers.org/news/rethinking-protein-scientists-explore-the-hidden-dark-proteome
+  in_catalogs:
+  - wikipedia-unsolved-biology
+  tags:
+  - proteomics
+  - unknome
+  - microproteins
+  confidence: Nature abstract read through Europe PMC and the ScienceAlert article (2026-05-18) read 2026-11-26.
+    The 1,785 count is from ScienceAlert, not the abstract. The Scientist and Stowers links load but were not re-read.
+    No other 2026 search was run.
+  last_verified: '2026-11-26'
+- id: rna-3d-structure-prediction
+  title: RNA 3D structure prediction
+  aliases:
+  - RNA folding problem
+  domain: biology-medicine
+  subdomain: structural biology
+  kind: problem
+  status: open
+  summary: Unlike proteins, RNA 3D structure cannot yet be predicted reliably from sequence. The CASP16 organisers
+    wrote that deep-learning methods were notably unsuccessful for RNA, were not superior to traditional approaches,
+    and that both gave very poor results without structural homology. In a 2025 Kaggle competition the top entry
+    used a template-discovery pipeline without deep learning, according to the organisers' preprint. CASP17, with
+    35 RNA targets, reports on 29 November 2026.
+  why_it_matters: RNA structure governs gene regulation and is a growing drug target, but experimental RNA structures
+    are scarce.
+  events:
+  - date: '2025-11-03'
+    kind: update
+    who: CASP organisers
+    url: https://pubmed.ncbi.nlm.nih.gov/41178755/
+    note: 'CASP16 overview: deep-learning methods for RNA are not superior to traditional approaches.'
+  - date: '2025-12-30'
+    kind: preprint
+    who: Das Lab and Kaggle participants (Lee et al.)
+    url: https://doi.org/10.64898/2025.12.30.696949
+    note: 'bioRxiv preprint on the Stanford RNA 3D Folding Kaggle competition: top three entries within statistical
+      error of the best CASP16 groups; the top strategy used template discovery without deep learning.'
+  ai_involvement: none
+  links:
+  - label: CASP16 overview (Proteins, PubMed)
+    url: https://pubmed.ncbi.nlm.nih.gov/41178755/
+  - label: CASP16 nucleic acid predictions evaluated by structure providers
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12412911
+  - label: Template-based RNA prediction from a blind code competition (preprint)
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12776560/
+  - label: CASP17 site
+    url: https://predictioncenter.org/casp17
+  in_catalogs:
+  - wikipedia-unsolved-chemistry
+  tags:
+  - rna
+  - structure-prediction
+  - casp
+  confidence: CASP16 overview, the nucleic-acid evaluation and the Kaggle preprint abstracts read through Europe
+    PMC 2026-11-26. The earlier wording about template availability was replaced with the overview's own wording.
+    The CASP17 RNA target count is from a search summary of the CASP17 numbers page. CASP17 results were not yet
+    public; revisit in December 2026. ai_involvement stays none because the reported result is that ML did not lead.
+  last_verified: '2026-11-26'
+- id: stanford-rna-3d-folding-kaggle
+  title: Stanford RNA 3D Folding (Kaggle)
+  domain: biology-medicine
+  subdomain: structural biology
+  kind: challenge
+  status: prize_closed
+  posed_by: Das Lab, Stanford University
+  year_posed: 2025
+  summary: A Kaggle code competition launched in late February 2025 with $75,000 in prizes for predicting RNA 3D
+    structure from sequence, scored on 43 unreleased structures. Over 1,700 teams entered; in a December 2025 preprint
+    the organisers reported that the top three entries scored within statistical error of the best CASP16 groups
+    and that the top entry used a template-discovery pipeline without deep learning. A second competition, Part
+    2, launched on 7 January 2026 with another $75,000 and final submissions due 25 March 2026; its winners were
+    not confirmed in this check.
+  why_it_matters: Automated entries from a public competition matched expert groups on RNA structure for the first
+    time, but did not surpass them.
+  prize:
+    amount: 75000
+    currency: USD
+    usd_approx: 75000
+    sponsor: Stanford Das Lab and partners
+    active: false
+    deadline: null
+    conditions: 'Part 1: $75,000 split among the top three teams. Part 2 (2026): $75,000, of which $50,000 to the
+      top team.'
+    url: https://daslab.stanford.edu/news/
+  events:
+  - date: '2025-02-26'
+    kind: launched
+    who: Das Lab
+    url: https://developer.nvidia.com/blog/stanford-das-lab-accelerates-rna-folding-research-with-nvidia-dgx-cloud
+    note: Part 1 launched with $75,000 in prizes; final submission deadline 29 May 2025.
+  - date: '2025-09-24'
+    kind: award
+    who: Das Lab
+    url: https://daslab.stanford.edu/news/
+    note: Das Lab news reports the competition closed and recognises Kagglers john, odat and team Eigen.
+  - date: '2025-12-30'
+    kind: preprint
+    who: Das Lab and Kaggle participants (Lee et al.)
+    url: https://doi.org/10.64898/2025.12.30.696949
+    note: Results preprint on bioRxiv; top entries match CASP16 winners within statistical error.
+  - date: '2026-01-07'
+    kind: launched
+    who: Das Lab
+    url: https://daslab.stanford.edu/news/
+    note: Part 2 launched on Kaggle with harder targets; entries until 18 March 2026 and final submissions due 25
+      March 2026.
+  ai_involvement: none
+  links:
+  - label: Results preprint (PMC copy)
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12776560/
+  - label: Das Lab news
+    url: https://daslab.stanford.edu/news/
+  - label: Kaggle competition page (Part 1)
+    url: https://www.kaggle.com/competitions/stanford-rna-3d-folding
+  - label: Coverage of Part 2
+    url: https://www.edtechinnovationhub.com/news/stanford-backed-rna-folding-challenge-returns-as-ai-tackles-biologys-next-hard-problem
+  in_catalogs:
+  - kaggle
+  tags:
+  - rna
+  - kaggle
+  - structure-prediction
+  confidence: Preprint abstract (Europe PMC), Das Lab news page, NVIDIA blog and Part 2 coverage read 2026-11-26.
+    NVIDIA gives 26 February 2025 as the launch date and the Das Lab news item is dated 27 February. The results
+    paper is a preprint, not a journal article. Kaggle pages need JavaScript and could not be read, so Part 2 winners
+    and the status of its payout are unconfirmed; one search found no winner announcement.
+  last_verified: '2026-11-26'
+- id: therapeutic-cancer-vaccines
+  title: Effective therapeutic cancer vaccines
+  aliases:
+  - personalised neoantigen vaccines
+  - individualized neoantigen therapy
+  domain: biology-medicine
+  subdomain: oncology / immunology
+  kind: problem
+  status: open
+  summary: For decades, vaccines that train the immune system against a patient's existing tumour failed in late-stage
+    trials. On 19 August 2026 Merck and Moderna announced that INTerpath-001, a phase 3 trial of the personalised
+    mRNA therapy intismeran autogene plus pembrolizumab in 1,137 patients with resected stage IIB-IV melanoma, met
+    its primary endpoint. At ESMO in October 2026 investigators reported a 42% lower risk of recurrence or death
+    than with pembrolizumab alone (hazard ratio 0.58), and the results were published in NEJM in November 2026.
+    Overall survival data are immature, the therapy is not yet approved, and results in other tumour types are pending.
+  why_it_matters: A working personalised vaccine platform could extend to many solid tumours that recur after surgery.
+  events:
+  - date: '2026-08-19'
+    kind: partial
+    who: Merck and Moderna
+    url: https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/
+    note: 'Topline announcement: INTerpath-001 phase 3 met primary (recurrence-free survival) and key secondary
+      (distant metastasis-free survival) endpoints at an interim analysis.'
+  - date: '2026-10-23'
+    kind: update
+    who: INTerpath-001 investigators
+    url: https://www.healio.com/news/hematology-oncology/20261023/personalized-mrna-vaccine-reduced-melanoma-recurrence-risk-42-after-surgery
+    note: 'Data presented at ESMO 2026 (LBA1): hazard ratio 0.58 for recurrence or death, 0.62 for distant metastasis
+      or death; overall survival immature.'
+  - date: '2026-11-11'
+    kind: update
+    who: Georgina Long and colleagues
+    url: https://doi.org/10.1056/NEJMoa2609762
+    note: 'Phase 3 results published in NEJM: "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to
+      IV Melanoma".'
+  ai_involvement: none
+  links:
+  - label: Merck and Moderna topline release
+    url: https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/
+  - label: ASCO Post on INTerpath-001
+    url: https://ascopost.com/news/august-2026/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma/
+  - label: Healio on ESMO 2026 data
+    url: https://www.healio.com/news/hematology-oncology/20261023/personalized-mrna-vaccine-reduced-melanoma-recurrence-risk-42-after-surgery
+  - label: Long et al., NEJM 2026
+    url: https://doi.org/10.1056/NEJMoa2609762
+  tags:
+  - cancer-vaccine
+  - mrna
+  - melanoma
+  - neoantigen
+  confidence: Merck release (2026-08-19), ASCO Post (2026-08-21) and Healio (2026-10-23) read 2026-11-26; NEJM paper
+    found in Europe PMC with first publication date 2026-11-11 (the NEJM site itself returns 403). One search found
+    no regulatory filing announcement; the companies said in August they would engage regulators.
+  last_verified: '2026-11-26'
+- id: tuberculosis-vaccine
+  title: An effective adult tuberculosis vaccine
+  aliases:
+  - M72/AS01E
+  domain: biology-medicine
+  subdomain: infectious disease / vaccinology
+  kind: problem
+  status: open
+  summary: BCG, from 1921, protects young children but not adolescents and adults, who drive most TB transmission.
+    M72/AS01E showed about 50% efficacy against pulmonary TB over three years in a phase 2b trial. A phase 3 trial
+    sponsored by the Gates Medical Research Institute began in 2024 and reached full enrolment of about 20,000 participants
+    at 54 sites in five countries in April 2025. The primary analysis is event-driven (110 TB cases), and no efficacy
+    result had been announced by November 2026.
+  why_it_matters: Tuberculosis kills more people than any other single infectious agent.
+  events:
+  - date: '2024'
+    kind: launched
+    who: Gates Medical Research Institute
+    url: https://research.lstmed.ac.uk/en/publications/design-and-feasibility-considerations-for-a-phase-3-efficacy-tria/
+    note: Phase 3 efficacy trial of M72/AS01E-4 started.
+  - date: '2025-04-16'
+    kind: update
+    who: Gates Medical Research Institute
+    url: https://www.gatesmri.org/the-phase-3-clinical-trial-of-the-m72-aso1e-tuberculosis-tb-vaccine-candidate-has-reached-full-enrollment/
+    note: Trial reached full enrolment of about 20,000 participants, eleven months ahead of schedule.
+  - date: '2026-05-12'
+    kind: update
+    who: Dagnew et al.
+    url: https://research.lstmed.ac.uk/en/publications/design-and-feasibility-considerations-for-a-phase-3-efficacy-tria/
+    note: 'Design paper in Vaccine: simulations project a 90% probability of accruing the 110 events needed for
+      the primary analysis within 3.5 to 4 years.'
+  ai_involvement: none
+  links:
+  - label: CIDRAP on sustained phase 2b protection
+    url: https://www.cidrap.umn.edu/tuberculosis/tb-vaccine-candidate-shows-sustained-protection
+  - label: Phase 3 design paper
+    url: https://research.lstmed.ac.uk/en/publications/design-and-feasibility-considerations-for-a-phase-3-efficacy-tria/
+  - label: Gates MRI on full enrolment
+    url: https://www.gatesmri.org/the-phase-3-clinical-trial-of-the-m72-aso1e-tuberculosis-tb-vaccine-candidate-has-reached-full-enrollment/
+  tags:
+  - tuberculosis
+  - vaccine
+  - global-health
+  confidence: 'Corrected this pass: enrolment finished in April 2025 (Gates MRI release read 2026-11-26), so the
+    earlier "still enrolling in 2026" was wrong. Design paper record and CIDRAP phase 2b article read. The 2024
+    start is from search results (March 2024), not a page read here. One 2026 search found no phase 3 readout. The
+    earlier statement about approval no earlier than 2029 could not be confirmed and was removed.'
+  last_verified: '2026-11-26'
+- id: type-1-diabetes-cure
+  title: A cure for type 1 diabetes
+  aliases:
+  - stem-cell islet replacement
+  - zimislecel
+  domain: biology-medicine
+  subdomain: endocrinology / regenerative medicine
+  kind: problem
+  status: open
+  summary: Type 1 diabetes destroys insulin-producing beta cells, and patients need insulin for life. In a phase
+    1-2 trial of Vertex's stem-cell-derived islets (zimislecel), 10 of 12 participants who received the full dose
+    no longer used insulin at one year (NEJM, June 2025); the trial continued into a phase 3 portion of about 50
+    participants, but in November 2026 Vertex said it would concentrate on a successor, VX-017, which is not limited
+    by blood type and is in a phase 1-2 trial. Recipients need lifelong immunosuppression. In March 2026 Sana Biotechnology
+    reported that gene-edited donor islets kept making insulin for 14 months in one participant without immunosuppression,
+    although that person still injects insulin. No islet therapy that removes both insulin and immunosuppression
+    has been shown.
+  why_it_matters: Millions of people manage type 1 diabetes daily and face long-term complications despite insulin.
+  events:
+  - date: '2025-06-20'
+    kind: partial
+    who: Vertex Pharmaceuticals and trial investigators
+    url: https://www.statnews.com/2025/06/20/stem-cell-therapy-type1-diabetes-study/
+    note: Zimislecel phase 1-2 results; 10 of 12 insulin-independent at day 365 (NEJM, Reichman et al.).
+  - date: 2026-03
+    kind: partial
+    who: Sana Biotechnology and collaborators
+    url: https://breakthrought1d.org.uk/news/positive-14-month-follow-up-data-from-sana-biotechnology-gives-hope-for-people-with-type-1-diabetes/
+    note: Fourteen-month follow-up of one participant given hypoimmune gene-edited islets without immunosuppression,
+      presented at the ATTD conference; the dose was too low to stop insulin injections.
+  - date: '2026-11-02'
+    kind: update
+    who: Vertex Pharmaceuticals
+    url: https://news.vrtx.com/node/35446
+    note: 'Third-quarter results: Vertex said it has decided to focus on accelerating VX-017, an islet cell therapy
+      usable regardless of blood type, over zimislecel, which is designed for blood types A or AB only. It expects
+      VX-017 to enter pivotal development in 2027. The release gives no regulatory filing plan for zimislecel.'
+  ai_involvement: none
+  links:
+  - label: NEJM abstract (Ovid)
+    url: https://www.ovid.com/journals/nejm/abstract/10.1056/nejmoa2506549~stem-cell-derived-fully-differentiated-islets-for-type-1
+  - label: UHN press release
+    url: https://www.uhn.ca/corporate/News/PressReleases/Pages/stem-cell-derived-therapy-enables-insulin-independence-clinical-trial-for-type1-diabetes.aspx
+  - label: Breakthrough T1D UK on the Sana follow-up
+    url: https://breakthrought1d.org.uk/news/positive-14-month-follow-up-data-from-sana-biotechnology-gives-hope-for-people-with-type-1-diabetes/
+  - label: Vertex third-quarter 2026 results (2 Nov 2026)
+    url: https://news.vrtx.com/node/35446
+  tags:
+  - diabetes
+  - stem-cells
+  - islets
+  confidence: NEJM record (Europe PMC), STAT, UHN release and the Breakthrough T1D UK article read 2026-11-26. Vertex's
+    third-quarter 2026 release was read in a browser on 2026-11-26 (type 1 diabetes section only). It does not say
+    whether VX-017 needs immunosuppression, so the entry does not either. An earlier postponement of phase 3 dosing
+    for a manufacturing analysis (late 2025) is known only from search summaries and is not stated in the entry.
+  last_verified: '2026-11-26'
+- id: universal-influenza-vaccine
+  title: Universal influenza vaccine
+  domain: biology-medicine
+  subdomain: infectious disease / vaccinology
+  kind: problem
+  status: open
+  summary: Seasonal flu vaccines must be reformulated each year and protect poorly against mismatched or pandemic
+    strains. Candidates that target conserved parts of the virus, such as the haemagglutinin stalk, have induced
+    broad responses in early trials, but none has shown broad protection in a large efficacy trial. CIDRAP maintains
+    a landscape database of universal and next-generation candidates; on 23 November 2026 it listed 253 candidates,
+    207 of them preclinical.
+  why_it_matters: A vaccine covering all influenza A and B strains would end annual reformulation and blunt future
+    pandemics.
+  events:
+  - date: '2026-01-28'
+    kind: update
+    who: CIDRAP
+    url: https://ivr.cidrap.umn.edu/january-2026-updates-universal-influenza-vaccine-technology-landscape
+    note: 'Landscape update: NIAID began a phase 1 trial of the H1ssF stem nanoparticle candidate; other items concern
+      seasonal mRNA vaccines.'
+  - date: '2026-11-23'
+    kind: update
+    who: CIDRAP
+    url: https://ivr.cidrap.umn.edu/universal-influenza-vaccine-technology-landscape
+    note: 'Database lists 253 candidates: 207 preclinical, 20 in phase 1, 17 in phase 2, 7 in phase 3 and 2 approved.'
+  ai_involvement: none
+  links:
+  - label: CIDRAP universal influenza vaccine landscape
+    url: https://ivr.cidrap.umn.edu/universal-influenza-vaccine-technology-landscape
+  tags:
+  - influenza
+  - vaccine
+  - pandemic-preparedness
+  confidence: CIDRAP landscape (updated 2026-11-23) and its January 2026 update read 2026-11-26. The phase 3 and
+    approved rows were not read in full; the January update describes the phase 3 mRNA candidates as seasonal, not
+    universal. One 2026 search found no credible report of a universal candidate with efficacy results; several
+    low-quality sites claiming such results were disregarded.
+  last_verified: '2026-11-26'
+- id: virtual-cell-challenge
+  title: Arc Institute Virtual Cell Challenge
+  domain: biology-medicine
+  subdomain: single-cell biology / machine learning
+  kind: challenge
+  status: open
+  posed_by: Arc Institute
+  year_posed: 2025
+  summary: An annual competition to predict how cells' gene expression responds to genetic perturbations. In the
+    2025 round BioMap Research's team won the $100,000 first prize and Altos Labs won a $100,000 Generalist Prize.
+    The 2026 round was zero-shot, with no training set released; Arc announced on 19 November 2026 that BioInsight
+    AI Lab (Illumina) won $100,000, FlowState won $50,000 and X-team (Xaira Therapeutics) won $25,000, each paid
+    half in cash and half in NVIDIA compute credits. Arc says the challenge will return in summer 2027.
+  why_it_matters: Accurate perturbation prediction is a step toward virtual cells that could screen drug and gene
+    targets in silico.
+  prize:
+    amount: 100000
+    currency: USD
+    usd_approx: 100000
+    sponsor: Arc Institute with NVIDIA, 10x Genomics and Ultima Genomics
+    active: false
+    deadline: null
+    conditions: 'Annual rounds. 2026: $100,000, $50,000 and $25,000 for the best zero-shot perturbation-response
+      predictions, half cash and half NVIDIA Brev credits; final submissions closed 2026-11-05. No round is open
+      now; the next is announced for summer 2027.'
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up
+  events:
+  - date: '2025-12-06'
+    kind: award
+    who: Arc Institute
+    ai_involved: true
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up
+    note: '2025 winners: BM_xTVC (BioMap Research) $100,000; XLearning Lab (Sichuan University) $50,000; Outlier
+      (University of Chicago, Dartmouth, University of Hong Kong) $25,000; Generalist Prize $100,000 to Altos Labs.
+      Over 300 teams made final submissions.'
+  - date: '2026-08-20'
+    kind: launched
+    who: Arc Institute
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2026
+    note: 2026 zero-shot round opened; final submissions due 5 November 2026.
+  - date: '2026-11-19'
+    kind: award
+    who: Arc Institute
+    ai_involved: true
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up
+    note: '2026 winners: BioInsight AI Lab (Illumina) $100,000; FlowState (independent researchers) $50,000; X-team
+      (Xaira Therapeutics) $25,000. 805 teams made a final entry. Arc reports that the winning team combined human
+      work with LLM-based research agents.'
+  ai_involvement: assisted
+  links:
+  - label: 2026 winners and wrap-up
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up
+  - label: 2026 challenge announcement
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2026
+  - label: 2025 wrap-up
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up
+  tags:
+  - virtual-cell
+  - perturbation
+  - single-cell
+  confidence: All three Arc Institute posts read 2026-11-26. Status is kept open because the competition is annual
+    and Arc says it returns in summer 2027; prize.active is false because no round is accepting entries. ai_involvement
+    is assisted because every entry is a machine-learning model.
+  last_verified: '2026-11-26'
+- id: whole-cell-simulation
+  title: Whole-cell computational model
+  aliases:
+  - virtual cell
+  - whole-cell simulation
+  domain: biology-medicine
+  subdomain: systems biology
+  kind: problem
+  status: partially_resolved
+  summary: The goal is a computer model that reproduces a living cell's full behaviour from its molecular parts.
+    In March 2026 the Luthey-Schulten group and JCVI collaborators published in Cell a 4D spatial and kinetic model
+    of the full cell cycle (about 100 minutes) of the minimal bacterium JCVI-syn3A, which has fewer than 500 genes;
+    the authors report that it recovers measured doubling time, mRNA half-lives, protein distributions and ribosome
+    counts. No comparable model exists for larger bacteria or human cells.
+  why_it_matters: Predictive cell models could replace many experiments in drug discovery and synthetic biology.
+  events:
+  - date: '2022-01-20'
+    kind: partial
+    who: Thornburg et al. (Luthey-Schulten group, JCVI)
+    url: https://www.jcvi.org/publications/fundamental-behaviors-emerge-simulations-living-minimal-cell
+    note: Whole-cell kinetic model of JCVI-syn3A (493 genes) in Cell.
+  - date: '2026-03-09'
+    kind: partial
+    who: Thornburg et al. (Luthey-Schulten group, JCVI)
+    url: https://chemistry.illinois.edu/news/2026-03-09/team-simulates-living-cell-grows-and-divides
+    note: 4D model of a full minimal-cell cycle published in Cell (doi 10.1016/j.cell.2026.02.009).
+  ai_involvement: none
+  links:
+  - label: Illinois news on the 2026 Cell paper
+    url: https://chemistry.illinois.edu/news/2026-03-09/team-simulates-living-cell-grows-and-divides
+  - label: JCVI publication page
+    url: https://www.jcvi.org/publications/bringing-genetically-minimal-cell-life-computer-4d
+  tags:
+  - systems-biology
+  - minimal-cell
+  - simulation
+  confidence: Illinois release, both JCVI publication pages and the 2026 abstract (Europe PMC) read 2026-11-26.
+    The abstract gives a cell cycle of about 100 minutes and the Illinois release says 105. The simulations are
+    physics-based and run on GPUs; no machine learning is described. No separate 2026 search was run.
+  last_verified: '2026-11-26'
+- id: whole-mouse-brain-connectome
+  title: Complete synaptic connectome of a mouse brain
+  domain: biology-medicine
+  subdomain: neuroscience / connectomics
+  kind: problem
+  status: open
+  summary: No mammalian brain has been mapped synapse by synapse. The MICrONS consortium published a cubic millimetre
+    of mouse visual cortex in April 2025, with more than 200,000 cells and about half a billion synapses, which
+    is roughly 0.2% of the brain. The NIH BRAIN CONNECTS programme funds work toward a whole mouse brain. In 2025
+    two Harvard-led grants in that programme, worth more than $4 million and aimed at a 10 cubic millimetre volume,
+    were terminated along with other federal grants to Harvard.
+  why_it_matters: A full mammalian wiring diagram would let neuroscientists test circuit theories directly against
+    anatomy.
+  events:
+  - date: '2025-04-09'
+    kind: partial
+    who: MICrONS consortium (Allen Institute, Princeton, Baylor and others)
+    url: https://doi.org/10.1038/s41586-025-08790-w
+    note: Nature and Nature Methods papers with a 1 mm^3 functional connectome of mouse visual cortex; machine-learning
+      algorithms were used to annotate neurons and synapses.
+  - date: '2025-05-28'
+    kind: update
+    url: https://www.thetransmitter.org/funding/multisite-connectome-teams-lose-federal-funding-as-result-of-harvard-cuts/
+    note: The Transmitter reports that two BRAIN Initiative connectomics grants led by Jeff Lichtman and Aravinthan
+      Samuel at Harvard were cancelled.
+  ai_involvement: none
+  links:
+  - label: MICrONS flagship paper (Nature 2025)
+    url: https://doi.org/10.1038/s41586-025-08790-w
+  - label: NIH release on MICrONS
+    url: https://www.nih.gov/news-events/news-releases/scientists-map-unprecedented-detail-connections-visual-perception-mouse-brain
+  - label: Allen Institute connectomics
+    url: https://alleninstitute.org/brain-science/connectomics
+  - label: Scientific American coverage
+    url: https://www.scientificamerican.com/article/biggest-brain-map-ever-shows-mouse-neurons-in-stunning-detail/
+  - label: The Transmitter on the cancelled grants
+    url: https://www.thetransmitter.org/funding/multisite-connectome-teams-lose-federal-funding-as-result-of-harvard-cuts/
+  tags:
+  - connectome
+  - mouse
+  - microns
+  - brain-connects
+  confidence: 'MICrONS abstract (Europe PMC), Scientific American and The Transmitter read 2026-11-26. Corrected
+    this pass: more than 200,000 cells (about 82,000 neurons per Scientific American), not 120,000. The NIH release
+    returns 403 to automated fetches. Two searches found no 2026 statement on BRAIN CONNECTS funding or on whether
+    the Harvard grants were restored. ai_involvement is none: machine learning was used as an instrument here, which
+    the catalog does not count as AI involvement.'
+  last_verified: '2026-11-26'
+- id: xprize-feed-the-next-billion
+  title: XPRIZE Feed the Next Billion
+  domain: biology-medicine
+  subdomain: food technology
+  kind: challenge
+  status: prize_closed
+  posed_by: XPRIZE Foundation
+  year_posed: 2020
+  summary: A $15 million competition to produce chicken-breast or fish-fillet alternatives that match conventional
+    meat on taste, texture and nutrition with a lower environmental footprint. Six finalists were named in May 2023
+    and competed in Abu Dhabi in July 2024. In October 2024 XPRIZE said that no grand prize winner was declared;
+    $3 million had been paid to teams in the semifinal phase. Four of the finalists said in a joint statement that
+    the decision surprised them.
+  why_it_matters: It is a recent example of a large inducement prize closing with its main goal unmet.
+  prize:
+    amount: 15000000
+    amount_paid: 3000000
+    currency: USD
+    usd_approx: 15000000
+    sponsor: XPRIZE Foundation
+    active: false
+    url: https://www.xprize.org/news/update-on-xprize-feed-the-next-billion
+    conditions: 'Planned purse: $7M first, $2M second, $1M third, a $2M bonus for animal-free growth media, and
+      $3M shared among semifinalists. Only the $3M semifinal money was paid.'
+  events:
+  - date: 2023-05
+    kind: update
+    who: XPRIZE Foundation
+    url: https://thespoon.tech/xprize-announces-finalists-for-15m-competition-to-develop-more-sustainable-protein
+    note: 'Six finalists named: CellX, Eternal, The PlantEat, ProFillet, Revo Foods and TFTAK.'
+  - date: '2024-10-10'
+    kind: closed
+    who: XPRIZE Foundation
+    url: https://www.xprize.org/news/update-on-xprize-feed-the-next-billion
+    note: 'XPRIZE statement: "no grand prize winner was declared".'
+  - date: '2024-11-25'
+    kind: update
+    url: https://agfundernews.com/xprize-feed-the-next-billion-finalists-learn-there-is-no-10m-grand-prize-it-feels-dishonest
+    note: AgFunderNews reports criticism from finalists and a joint statement by CellX, Revo Foods, TFTAK and Eternal;
+      XPRIZE and a judge replied that no team met the minimum scoring requirements.
+  ai_involvement: none
+  links:
+  - label: XPRIZE update
+    url: https://www.xprize.org/news/update-on-xprize-feed-the-next-billion
+  - label: AgFunderNews on the outcome
+    url: https://agfundernews.com/xprize-feed-the-next-billion-finalists-learn-there-is-no-10m-grand-prize-it-feels-dishonest
+  - label: The Spoon on the finalists (2023)
+    url: https://thespoon.tech/xprize-announces-finalists-for-15m-competition-to-develop-more-sustainable-protein
+  in_catalogs:
+  - xprize
+  - ai-impacts-inducement-prizes
+  tags:
+  - alternative-protein
+  - food
+  - unawarded
+  confidence: XPRIZE statement (2024-10-10), AgFunderNews (2024-11-25) and The Spoon (2023-05-11) read 2026-11-26.
+    The purse breakdown is from AgFunderNews; the XPRIZE statement confirms only the $3M semifinal payout and the
+    absence of a grand prize winner.
+  last_verified: '2026-11-26'
+- id: xprize-healthspan
+  title: XPRIZE Healthspan
+  domain: biology-medicine
+  subdomain: geroscience
+  kind: challenge
+  status: open
+  posed_by: XPRIZE Foundation
+  year_posed: 2023
+  summary: A $101 million, seven-year competition for therapies that restore muscle, cognitive and immune function
+    in older adults by the equivalent of at least ten years, with a goal of twenty, within one year of treatment.
+    One hundred semifinalist teams were named in May 2025, and the top 40 received $250,000 each. On 11 August 2026
+    XPRIZE named 20 finalists, ten of which received $1 million Milestone 2 awards. Finalists run clinical trials
+    from 2026 to 2029, and XPRIZE plans to award up to $81 million in 2030.
+  why_it_matters: The prize is the largest inducement prize aimed at slowing human ageing and is pushing longevity
+    claims into controlled trials.
+  prize:
+    amount: 101000000
+    currency: USD
+    usd_approx: 101000000
+    sponsor: XPRIZE Foundation, Hevolution Foundation and others
+    active: true
+    deadline: '2030'
+    conditions: Restore muscle, cognition and immune function by at least 10 years (goal 20) with a treatment lasting
+      one year or less; grand prize up to $81M after $20M in milestone awards.
+    url: https://xprize.org/competitions/healthspan
+  events:
+  - date: '2023-11-29'
+    kind: launched
+    who: XPRIZE Foundation
+    url: https://www.technologyreview.com/2023/11/29/1084052/x-prize-aging-101-million-award/amp/
+    note: $101M prize announced; Hevolution Foundation contributes $40M.
+  - date: '2025-05-12'
+    kind: update
+    who: XPRIZE Foundation
+    url: https://longevity.technology/news/xprize-healthspan-names-top-100-teams-advancing-healthy-aging/
+    note: 100 semifinalist teams named; the top 40 each received $250,000 (Milestone 1).
+  - date: '2026-08-11'
+    kind: update
+    who: XPRIZE Foundation
+    url: https://www.xprize.org/news/20-healthspan-finalist-teams-advance-in-the-race-to-extend-healthy-aging
+    note: 20 finalists named; 10 receive $1M Milestone 2 awards. University of Utah runs the data coordinating centre
+      and the UC San Diego Stein Institute coordinates shared laboratories.
+  ai_involvement: none
+  links:
+  - label: XPRIZE Healthspan
+    url: https://xprize.org/competitions/healthspan
+  - label: Finalists announcement
+    url: https://www.xprize.org/news/20-healthspan-finalist-teams-advance-in-the-race-to-extend-healthy-aging
+  - label: Fortune on the semifinalists (2025)
+    url: https://fortune.com/well/2025/05/12/xprize-longevity-semifinalists/
+  in_catalogs:
+  - xprize
+  tags:
+  - xprize
+  - longevity
+  - healthspan
+  - ageing
+  - clinical-trials
+  confidence: 'XPRIZE competition page and finalists post (dated 2026-08-11), MIT Technology Review, Fortune and
+    Longevity.Technology read 2026-11-26. Corrected this pass: finalists date is 11 August, duplicate events merged,
+    and "UC San Diego testing hub" replaced with what the post says. XPRIZE gives the participant age range as 50-80
+    on the competition page and 50-90 in the finalists post, so the summary says "older adults". The Hevolution
+    $40M figure is from MIT Technology Review, not XPRIZE.'
+  last_verified: '2026-11-26'
