@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-11-30",
  "repo": "https://github.com/thirtysix/awesome-open-problems",
  "site": "https://thirtysix.github.io/awesome-open-problems/",
  "entries": [
@@ -20095,6 +20095,28 @@
    "maintainer": "ARC Prize Foundation",
    "kind": "dataset",
    "last_checked": "2026-11-25"
+  },
+  {
+   "id": "ai-science-tracker-open-problems",
+   "name": "AI Science Tracker open research problems",
+   "url": "https://aisciencetracker.org/research-problems.html",
+   "scope": "Open questions and untested next steps extracted by a language model from recent papers, by field, each linked to its source paper. Only part were screened against citing papers; \"open\" means no answer was found.",
+   "fields": [
+    "biology",
+    "medicine",
+    "chemistry",
+    "materials",
+    "physics",
+    "mathematics",
+    "earth-science",
+    "astronomy"
+   ],
+   "size": "~67,000 questions in 12 fields (about 12,800 screened against citing papers, 28 Nov 2026)",
+   "machine_readable": "yes (CSV and JSON on Hugging Face, CC BY 4.0)",
+   "maintainer": "Marcello Pichini",
+   "kind": "dataset",
+   "notes": "Part of AI Science Tracker, a catalog of AI-enabled scientific discoveries. Questions are model-extracted and not curated one by one.",
+   "last_checked": "2026-11-30"
   }
  ]
 }

@@ -25,7 +25,7 @@ If an entry is wrong, out of date or unfair to you, please
 
 <!-- BEGIN GENERATED: scripts/build.py writes this section -->
 
-**369 entries** in 12 fields: 237 open, 46 with a claim not yet accepted, 35 active prizes worth about $300M, and 46 linked catalogs. Entries last verified between 2026-11-26 and 2026-11-26.
+**369 entries** in 12 fields: 237 open, 46 with a claim not yet accepted, 35 active prizes worth about $300M, and 47 linked catalogs. Entries last verified between 2026-11-26 and 2026-11-26.
 
 ## Claims awaiting acceptance
 
