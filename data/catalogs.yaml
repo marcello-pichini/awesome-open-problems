@@ -472,7 +472,7 @@
   name: AI Science Tracker open research problems
   url: https://aisciencetracker.org/research-problems.html
   scope: Open questions and untested next steps extracted by a language model from recent papers, by field, each linked to its source paper. Only part were screened against citing papers; "open" means no answer was found.
-  fields: [biology, medicine, chemistry, materials, physics, mathematics, earth-science, astronomy]
+  fields: [biology-medicine, chemistry-materials, physics, mathematics, earth-climate-energy, astronomy-space]
   size: ~67,000 questions in 12 fields (about 12,800 screened against citing papers, 28 Nov 2026)
   machine_readable: yes (CSV and JSON on Hugging Face, CC BY 4.0)
   maintainer: Marcello Pichini
